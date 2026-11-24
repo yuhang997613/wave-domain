@@ -1,5 +1,9 @@
 # Wave-Domain Runtime & Bridges
 
+[![CI](https://github.com/yuhang997613/wave-domain/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/wave-domain/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> One repository, one subproject — part of a [29-repository research portfolio](https://github.com/yuhang997613?tab=repositories).
+
 Wave-domain data model and runtime (`wave_domain`), cross-subsystem bridge layer
 (`weave_bridge`), string-theory simulation world (`string_world`), continuous
 neural/quantum layer (`nn_continuum`), and branch/LSU RTL testbenches (`sim_brh`).
