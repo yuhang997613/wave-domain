@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WaveDomain Viz Dashboard</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #0a0a0f; color: #c0c8d8; font-family: 'Segoe UI', system-ui, sans-serif;
+  overflow: hidden; height: 100vh;
+}
+#header {
+  background: #12121a; padding: 8px 16px; display: flex; align-items: center;
+  justify-content: space-between; border-bottom: 1px solid #222;
+}
+#header h1 { font-size: 16px; color: #7eb8ff; letter-spacing: 1px; }
+#controls { display: flex; gap: 8px; align-items: center; }
+#controls button {
+  background: #1e1e2e; color: #c0c8d8; border: 1px solid #333; padding: 4px 12px;
+  border-radius: 4px; cursor: pointer; font-size: 12px;
+}
+#controls button:hover { background: #2a2a3e; }
+#controls button.active { background: #7eb8ff; color: #0a0a0f; border-color: #7eb8ff; }
+#status { font-size: 12px; color: #888; }
+#status.connected { color: #4caf50; }
+#status.disconnected { color: #f44336; }
+#grid {
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+  gap: 4px; height: calc(100vh - 42px); padding: 4px;
+}
+.panel {
+  background: #12121a; border: 1px solid #222; border-radius: 6px;
+  overflow: hidden; position: relative;
+}
+.panel-title {
+  position: absolute; top: 6px; left: 10px; font-size: 11px; color: #666;
+  text-transform: uppercase; letter-spacing: 1px; z-index: 10;
+  background: rgba(18,18,26,0.8); padding: 2px 6px; border-radius: 3px;
+}
+#panel-3d { grid-row: 1; grid-column: 1; }
+#panel-emergence { grid-row: 1; grid-column: 2; }
+#panel-heatmap { grid-row: 2; grid-column: 1; }
+#panel-stats { grid-row: 2; grid-column: 2; }
+canvas { display: block; width: 100%; height: 100%; }
+#stats-content {
+  padding: 32px 16px 16px; display: flex; flex-direction: column; gap: 8px;
+  font-size: 14px; font-family: 'Consolas', 'Courier New', monospace;
+}
+.stat-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #1a1a24; }
+.stat-label { color: #888; }
+.stat-value { color: #7eb8ff; font-weight: bold; }
+</style>
+</head>
+<body>
+<div id="header">
+  <h1>WAVE DOMAIN VIZ</h1>
+  <div id="controls">
+    <button id="btn-play" class="active" onclick="togglePlay()">▶ Pause</button>
+    <button id="btn-step" onclick="stepOnce()">⏭ Step</button>
+    <span style="color:#666;font-size:12px;">Speed:</span>
+    <input type="range" id="speed" min="0.25" max="4" step="0.25" value="1"
+      style="width:80px;" oninput="updateSpeed(this.value)">
+    <span id="speed-label" style="color:#888;font-size:12px;width:28px;">1x</span>
+    <span id="status" class="disconnected">● Disconnected</span>
+  </div>
+</div>
+<div id="grid">
+  <div class="panel" id="panel-3d">
+    <div class="panel-title">3D Wave Function</div>
+  </div>
+  <div class="panel" id="panel-emergence">
+    <div class="panel-title">Emergence Metrics</div>
+    <canvas id="canvas-emergence"></canvas>
+  </div>
+  <div class="panel" id="panel-heatmap">
+    <div class="panel-title">Emotion Heatmap</div>
+    <canvas id="canvas-heatmap"></canvas>
+  </div>
+  <div class="panel" id="panel-stats">
+    <div class="panel-title">System Stats</div>
+    <div id="stats-content">
+      <div class="stat-row"><span class="stat-label">FPS</span><span class="stat-value" id="stat-fps">0</span></div>
+      <div class="stat-row"><span class="stat-label">Agent Count</span><span class="stat-value" id="stat-agents">0</span></div>
+      <div class="stat-row"><span class="stat-label">Step</span><span class="stat-value" id="stat-step">0</span></div>
+      <div class="stat-row"><span class="stat-label">Sync Order</span><span class="stat-value" id="stat-sync">0.000</span></div>
+      <div class="stat-row"><span class="stat-label">Emergence</span><span class="stat-value" id="stat-emergence">0.000</span></div>
+      <div class="stat-row"><span class="stat-label">Polarization</span><span class="stat-value" id="stat-polarization">0.000</span></div>
+      <div class="stat-row"><span class="stat-label">Behavior Mode</span><span class="stat-value" id="stat-behavior">-</span></div>
+      <div class="stat-row"><span class="stat-label">Elapsed/Step</span><span class="stat-value" id="stat-elapsed">0ms</span></div>
+    </div>
+  </div>
+</div>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+
+// ── State ──
+let playing = true;
+let speed = 1.0;
+let frameQueue = [];
+let frameIndex = 0;
+let ws = null;
+let reconnectTimer = null;
+let lastFrameTime = 0;
+let fpsCounter = 0, fpsTime = 0, currentFps = 0;
+let agentPoints = null;
+let scene, camera, renderer, spheresGroup;
+
+// ── History for charts ──
+const MAX_HISTORY = 200;
+const emergenceHistory = [];
+const syncHistory = [];
+const emotionValenceGrid = [];
+
+// ── 3D Scene ──
+function initThreeJS() {
+  const panel = document.getElementById('panel-3d');
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(60, panel.clientWidth / panel.clientHeight, 0.1, 100);
+  camera.position.set(0, 0, 8);
+  camera.lookAt(0, 0, 0);
+
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setSize(panel.clientWidth, panel.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  panel.appendChild(renderer.domElement);
+
+  // Ambient light
+  const ambient = new THREE.AmbientLight(0x333355);
+  scene.add(ambient);
+
+  // Point light
+  const light = new THREE.PointLight(0x7eb8ff, 1.5, 20);
+  light.position.set(5, 5, 5);
+  scene.add(light);
+
+  // Wireframe sphere
+  const sphereGeo = new THREE.SphereGeometry(3.5, 32, 32);
+  const sphereWire = new THREE.LineBasicMaterial({ color: 0x222244, transparent: true, opacity: 0.3 });
+  const wireframe = new THREE.LineSegments(
+    new THREE.WireframeGeometry(sphereGeo), sphereWire
+  );
+  scene.add(wireframe);
+
+  // Group for agent points
+  spheresGroup = new THREE.Group();
+  scene.add(spheresGroup);
+
+  // Start render loop
+  animate();
+}
+
+function updateAgentPoints(agents) {
+  if (!agents || !agents.length) return;
+
+  // Clear old points
+  while (spheresGroup.children.length > 0) {
+    const child = spheresGroup.children[0];
+    if (child.geometry) child.geometry.dispose();
+    if (child.material) child.material.dispose();
+    spheresGroup.remove(child);
+  }
+
+  const count = agents.length;
+  const radius = 3.5;
+
+  for (let i = 0; i < count; i++) {
+    const agent = agents[i];
+    const phase = agent.phase || 0;
+    const amplitude = agent.emotion ? (agent.emotion.norm || 0.5) : 0.5;
+
+    // Position on sphere using Fibonacci sphere
+    const phi = Math.acos(1 - 2 * (i + 0.5) / count);
+    const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+    const x = radius * Math.sin(phi) * Math.cos(theta);
+    const y = radius * Math.sin(phi) * Math.sin(theta);
+    const z = radius * Math.cos(phi);
+
+    // Color by phase (HSL)
+    const hue = ((phase % (2 * Math.PI)) / (2 * Math.PI) + 1) % 1;
+    const color = new THREE.Color().setHSL(hue, 0.8, 0.5 + amplitude * 0.3);
+
+    // Size by amplitude
+    const size = 0.04 + Math.min(amplitude, 1.0) * 0.08;
+
+    const geo = new THREE.SphereGeometry(size, 8, 8);
+    const mat = new THREE.MeshPhongMaterial({ color, emissive: color, emissiveIntensity: 0.5 });
+    const sphere = new THREE.Mesh(geo, mat);
+    sphere.position.set(x, y, z);
+    spheresGroup.add(sphere);
+  }
+}
+
+function animate() {
+  requestAnimationFrame(animate);
+  spheresGroup.rotation.y += 0.002 * speed;
+  spheresGroup.rotation.x += 0.001 * speed;
+  renderer.render(scene, camera);
+}
+
+// ── Emergence Chart ──
+function drawEmergenceChart() {
+  const canvas = document.getElementById('canvas-emergence');
+  const panel = document.getElementById('panel-emergence');
+  canvas.width = panel.clientWidth;
+  canvas.height = panel.clientHeight;
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width, h = canvas.height;
+  const pad = { top: 30, right: 20, bottom: 25, left: 45 };
+  const pw = w - pad.left - pad.right;
+  const ph = h - pad.top - pad.bottom;
+
+  ctx.clearRect(0, 0, w, h);
+
+  // Background
+  ctx.fillStyle = '#12121a';
+  ctx.fillRect(0, 0, w, h);
+
+  // Grid
+  ctx.strokeStyle = '#1a1a2a';
+  ctx.lineWidth = 0.5;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.top + (ph / 4) * i;
+    ctx.beginPath(); ctx.moveTo(pad.left, y); ctx.lineTo(w - pad.right, y); ctx.stroke();
+    ctx.fillStyle = '#555'; ctx.font = '10px monospace';
+    ctx.fillText((1 - i * 0.25).toFixed(2), 2, y + 4);
+  }
+
+  // Legend
+  ctx.fillStyle = '#7eb8ff'; ctx.fillRect(pad.left + 10, 8, 10, 3);
+  ctx.fillStyle = '#888'; ctx.font = '10px monospace';
+  ctx.fillText('Emergence', pad.left + 24, 12);
+  ctx.fillStyle = '#ff7eb8'; ctx.fillRect(pad.left + 100, 8, 10, 3);
+  ctx.fillText('Sync Order', pad.left + 114, 12);
+
+  if (emergenceHistory.length < 2) return;
+
+  const drawLine = (data, color, lineWidth) => {
+    ctx.strokeStyle = color;
+    ctx.lineWidth = lineWidth;
+    ctx.beginPath();
+    for (let i = 0; i < data.length; i++) {
+      const x = pad.left + (i / MAX_HISTORY) * pw;
+      const y = pad.top + ph - data[i] * ph;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  };
+
+  drawLine(emergenceHistory, '#7eb8ff', 1.5);
+  drawLine(syncHistory, '#ff7eb8', 1.5);
+}
+
+// ── Emotion Heatmap ──
+function drawHeatmap(valenceGrid) {
+  const canvas = document.getElementById('canvas-heatmap');
+  const panel = document.getElementById('panel-heatmap');
+  canvas.width = panel.clientWidth;
+  canvas.height = panel.clientHeight;
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width, h = canvas.height;
+  const pad = { top: 30, right: 10, bottom: 10, left: 10 };
+  const pw = w - pad.left - pad.right;
+  const ph = h - pad.top - pad.bottom;
+
+  ctx.fillStyle = '#12121a';
+  ctx.fillRect(0, 0, w, h);
+
+  if (!valenceGrid || !valenceGrid.length) return;
+
+  const rows = valenceGrid.length;
+  const cols = valenceGrid[0] ? valenceGrid[0].length : 0;
+  if (rows === 0 || cols === 0) return;
+
+  const cellW = pw / cols;
+  const cellH = ph / rows;
+
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const v = valenceGrid[r][c];
+      // Red for negative, blue for positive, gray for neutral
+      let color;
+      if (v > 0) {
+        const intensity = Math.min(v, 1);
+        color = `rgb(${Math.floor(64 + 191 * intensity)}, ${Math.floor(64)}, ${Math.floor(64)})`;
+      } else if (v < 0) {
+        const intensity = Math.min(-v, 1);
+        color = `rgb(${Math.floor(64)}, ${Math.floor(64)}, ${Math.floor(64 + 191 * intensity)})`;
+      } else {
+        color = '#1a1a2a';
+      }
+      ctx.fillStyle = color;
+      ctx.fillRect(pad.left + c * cellW, pad.top + r * cellH, cellW - 1, cellH - 1);
+    }
+  }
+}
+
+// ── Stats ──
+function updateStats(data) {
+  const setVal = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+
+  if (data.agent_states) {
+    setVal('stat-agents', data.agent_states.length);
+  }
+  if (data.system_metrics) {
+    setVal('stat-step', data.system_metrics.step || 0);
+    const et = data.system_metrics.elapsed_time || 0;
+    setVal('stat-elapsed', (et * 1000).toFixed(1) + 'ms');
+  }
+  if (data.sync_metrics) {
+    setVal('stat-sync', data.sync_metrics.order_parameter.toFixed(3));
+  }
+  if (data.emergence_metrics) {
+    setVal('stat-emergence', (data.emergence_metrics.emergence_strength || 0).toFixed(3));
+    setVal('stat-polarization', (data.emergence_metrics.polarization_degree || 0).toFixed(3));
+    setVal('stat-behavior', data.emergence_metrics.behavior_mode || '-');
+  }
+
+  setVal('stat-fps', currentFps);
+}
+
+// ── Process Frame Data ──
+function processFrame(frameData) {
+  const data = frameData.data || frameData;
+
+  // Update 3D
+  if (data.agent_states) {
+    updateAgentPoints(data.agent_states);
+  }
+
+  // Update emergence chart
+  if (data.emergence_metrics) {
+    const es = data.emergence_metrics.emergence_strength || 0;
+    emergenceHistory.push(es);
+    if (emergenceHistory.length > MAX_HISTORY) emergenceHistory.shift();
+  } else {
+    emergenceHistory.push(emergenceHistory.length > 0 ? emergenceHistory[emergenceHistory.length - 1] : 0);
+    if (emergenceHistory.length > MAX_HISTORY) emergenceHistory.shift();
+  }
+
+  if (data.sync_metrics) {
+    const so = data.sync_metrics.order_parameter || 0;
+    syncHistory.push(so);
+    if (syncHistory.length > MAX_HISTORY) syncHistory.shift();
+  } else {
+    syncHistory.push(syncHistory.length > 0 ? syncHistory[syncHistory.length - 1] : 0);
+    if (syncHistory.length > MAX_HISTORY) syncHistory.shift();
+  }
+
+  drawEmergenceChart();
+
+  // Build emotion heatmap grid from agent states
+  if (data.agent_states && data.agent_states.length > 0) {
+    const size = Math.ceil(Math.sqrt(data.agent_states.length));
+    const grid = [];
+    for (let r = 0; r < size; r++) {
+      const row = [];
+      for (let c = 0; c < size; c++) {
+        const idx = r * size + c;
+        if (idx < data.agent_states.length) {
+          row.push(data.agent_states[idx].valence || 0);
+        } else {
+          row.push(0);
+        }
+      }
+      grid.push(row);
+    }
+    drawHeatmap(grid);
+  }
+
+  // Update stats
+  updateStats(data);
+
+  // FPS counter
+  fpsCounter++;
+  const now = performance.now();
+  if (now - fpsTime > 1000) {
+    currentFps = Math.round(fpsCounter / ((now - fpsTime) / 1000));
+    fpsCounter = 0;
+    fpsTime = now;
+  }
+}
+
+// ── WebSocket ──
+function connectWebSocket() {
+  const statusEl = document.getElementById('status');
+  statusEl.textContent = '● Connecting...';
+  statusEl.className = '';
+
+  try {
+    ws = new WebSocket('ws://localhost:8765');
+  } catch (e) {
+    scheduleReconnect();
+    return;
+  }
+
+  ws.onopen = () => {
+    statusEl.textContent = '● Connected';
+    statusEl.className = 'connected';
+    if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; }
+  };
+
+  ws.onmessage = (event) => {
+    try {
+      const msg = JSON.parse(event.data);
+
+      if (msg.type === 'ping') {
+        ws.send(JSON.stringify({ type: 'pong' }));
+        return;
+      }
+
+      if (msg.type === 'init') {
+        if (msg.data && Object.keys(msg.data).length > 0) {
+          processFrame(msg);
+        }
+        return;
+      }
+
+      if (playing) {
+        processFrame(msg);
+      } else {
+        // Queue frames when paused
+        frameQueue.push(msg);
+        if (frameQueue.length > 500) frameQueue.shift();
+      }
+    } catch (e) {
+      // ignore parse errors
+    }
+  };
+
+  ws.onclose = () => {
+    statusEl.textContent = '● Disconnected';
+    statusEl.className = 'disconnected';
+    scheduleReconnect();
+  };
+
+  ws.onerror = () => {
+    // will trigger onclose
+  };
+}
+
+function scheduleReconnect() {
+  if (reconnectTimer) return;
+  reconnectTimer = setTimeout(() => {
+    reconnectTimer = null;
+    connectWebSocket();
+  }, 2000);
+}
+
+// ── Controls ──
+function togglePlay() {
+  playing = !playing;
+  const btn = document.getElementById('btn-play');
+  btn.textContent = playing ? '▶ Pause' : '▶ Play';
+  btn.classList.toggle('active', playing);
+  if (playing) {
+    // Process queued frames
+    while (frameQueue.length > 0) {
+      processFrame(frameQueue.shift());
+    }
+  }
+}
+
+function stepOnce() {
+  if (playing) {
+    togglePlay();
+  }
+  if (frameQueue.length > 0) {
+    processFrame(frameQueue.shift());
+  }
+}
+
+function updateSpeed(val) {
+  speed = parseFloat(val);
+  document.getElementById('speed-label').textContent = speed + 'x';
+}
+
+// ── Init ──
+window.togglePlay = togglePlay;
+window.stepOnce = stepOnce;
+window.updateSpeed = updateSpeed;
+
+initThreeJS();
+connectWebSocket();
+
+// Handle resize
+window.addEventListener('resize', () => {
+  const panel = document.getElementById('panel-3d');
+  if (camera && renderer) {
+    camera.aspect = panel.clientWidth / panel.clientHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(panel.clientWidth, panel.clientHeight);
+  }
+  drawEmergenceChart();
+});
+</script>
+</body>
+</html>

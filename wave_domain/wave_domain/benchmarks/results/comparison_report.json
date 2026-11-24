@@ -1,0 +1,139 @@
+{
+  "title": "Test Report",
+  "created_at": "2026-08-14T23:30:42",
+  "entries": [
+    {
+      "name": "numpy",
+      "category": "baseline",
+      "metrics": {
+        "init_time_s": 0.0008785999962128699,
+        "step_time_s": 0.0005091499770060182,
+        "total_time_s": 0.0010240999981760979,
+        "memory_bytes": 543216,
+        "throughput_eps": 1999804.710133237,
+        "problem_size": 32,
+        "steps": 2
+      },
+      "extras": {
+        "tracemalloc_peak": 543216,
+        "teardown_time": 5.800044164061546e-06
+      }
+    },
+    {
+      "name": "pytorch",
+      "category": "baseline",
+      "metrics": {
+        "init_time_s": 0.0004799999878741801,
+        "step_time_s": 0.0002673499984666705,
+        "total_time_s": 0.0005404000403359532,
+        "memory_bytes": 1158,
+        "throughput_eps": 3789785.061316445,
+        "problem_size": 32,
+        "steps": 2
+      },
+      "extras": {
+        "tracemalloc_peak": 1158,
+        "teardown_time": 5.700043402612209e-06
+      }
+    },
+    {
+      "name": "wave_domain",
+      "category": "baseline",
+      "metrics": {
+        "init_time_s": 0.010528900020290166,
+        "step_time_s": 0.0005096499808132648,
+        "total_time_s": 0.001025899953674525,
+        "memory_bytes": 36939,
+        "throughput_eps": 1996296.0254209586,
+        "problem_size": 32,
+        "steps": 2
+      },
+      "extras": {
+        "tracemalloc_peak": 36939,
+        "teardown_time": 6.599992047995329e-06
+      }
+    },
+    {
+      "name": "cpu_vs_gpu",
+      "category": "gpu",
+      "metrics": {
+        "cpu_time_s": 0.0006599000189453363,
+        "gpu_time_s": 0.0012972160577774047,
+        "speedup": 0.5087047874476525,
+        "efficiency": 0.10174095748953049,
+        "cpu_memory_bytes": 55632,
+        "gpu_memory_bytes": 8683520,
+        "gpu_device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "problem_size": 32,
+        "steps": 2
+      },
+      "extras": {
+        "torch_device": "cuda:0",
+        "theoretical_max_speedup": 5.0,
+        "cuda_info": "torch.cuda.is_available() = True\ntorch.cuda.device_count   = 1\nnvidia-smi                 = True\ncupy available             = False\noverall CUDA available     = True\ndiagnostics:\n  - cupy not installed"
+      }
+    },
+    {
+      "name": "TPU",
+      "category": "hardware",
+      "metrics": {
+        "hardware": "TPU",
+        "config": "TPU-v4-like",
+        "peak_flops": 1.76160768e+16,
+        "effective_flops": 8808038400000000.0,
+        "compute_time_s": 2.390252976190476e-10,
+        "memory_time_s": 1.0922666666666666e-07,
+        "latency_s": 1.0922666666666666e-07,
+        "throughput_flops": 19275000000000.0,
+        "power_w": 170.0,
+        "perf_per_w": 113382352941.17647,
+        "hbm_bandwidth_gbs": 1200.0,
+        "compute_bound": false
+      },
+      "extras": {}
+    },
+    {
+      "name": "FPGA",
+      "category": "hardware",
+      "metrics": {
+        "hardware": "FPGA",
+        "config": "FPGA-Versal-like",
+        "luts": 1000000,
+        "dsps": 3000,
+        "bram_mb": 100.0,
+        "frequency_mhz": 300.0,
+        "macs_per_cycle": 3000,
+        "tile_size": 54,
+        "cycles_compute": 419,
+        "cycles_memory": 4096,
+        "cycles_total": 4515,
+        "latency_s": 1.505e-05,
+        "throughput_flops": 139889966777.40863,
+        "power_w": 75.0,
+        "perf_per_w": 1865199557.032115
+      },
+      "extras": {}
+    },
+    {
+      "name": "ASIC",
+      "category": "hardware",
+      "metrics": {
+        "hardware": "ASIC",
+        "config": "ASIC-WeaveSummer",
+        "parallel_units": 1024,
+        "frequency_ghz": 1.0,
+        "peak_flops": 2048000000000.0,
+        "effective_flops": 512000000000.0,
+        "compute_time_s": 4.112e-06,
+        "memory_time_s": 2.62144e-07,
+        "latency_s": 4.112e-06,
+        "throughput_flops": 512000000000.0,
+        "power_w": 60.0,
+        "perf_per_w": 8533333333.333333,
+        "on_chip_memory_mb": 64.0,
+        "compute_bound": true
+      },
+      "extras": {}
+    }
+  ]
+}

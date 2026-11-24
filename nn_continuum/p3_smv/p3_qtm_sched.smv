@@ -1,0 +1,150 @@
+-- =====================================================================
+-- p3_qtm_sched.smv   (track P3, owner p3_*)
+-- Simplified QTM scheduler model: 2 PCU x 2 domains {A,B}.
+--
+-- Mirror of the exhaustive BFS model in python/p3_safety.py, restricted to
+-- 2 PCUs / 2 domains so the reachable state space stays finite and small:
+--   clock  : 0..16   (horizon; absorbing at 16)
+--   qA,qB  : 0..2    (per-domain queue length, cap 2)
+--   dlA,dlB: 0..3    (head-job deadline countdown; the head expires at 0)
+--   b0,b1  : 0..4    (per-PCU remaining busy ticks)
+--   miss   : 0..8    (missed-job counter, monotone)
+--   dsp    : 0..2    (scheduler choice per step: 0 wait, 1 dispatch A, 2 B)
+--
+-- One SMV transition = one tick (same event order as p3_safety):
+--   1. deterministic arrivals at fixed ticks (A: t=0,3 ; B: t=1,4), accepted
+--      only while the target queue has room (cap 2);
+--   2. a queued head whose countdown reaches 0 without being dispatched
+--      expires -> miss++ (only heads can expire, cf. FIFO-by-deadline);
+--   3. scheduler choice dsp: an idle PCU takes the head of the chosen
+--      non-empty, unexpired domain -> q--, busy := 3 (fixed service time),
+--      the next head (if any) receives a fresh countdown 3;
+--   4. busy counters and head countdowns decrement by 1.
+-- dsp is a free (nondeterministic) input; invalid choices reduce to "wait",
+-- so every path of every scheduler is explored - the same upper-reachability
+-- semantics as the BFS A1/A2 checks in p3_safety.py.
+--
+-- Property correspondence (see docs/RESEARCH_P3.md, section "SMV"):
+--   P1, P1b <=> BFS A1 (no deadlock / always a useful action before H)
+--   P2      <=> BFS A1b (no stuck state with pending work and no free PCU)
+--   P3      <=> BFS A2 (a dispatch sequence with miss == 0 exists)
+-- =====================================================================
+MODULE main
+VAR
+  reset : boolean;
+  clock : 0..16;
+  qA    : 0..2;
+  qB    : 0..2;
+  dlA   : 0..3;
+  dlB   : 0..3;
+  b0    : 0..4;
+  b1    : 0..4;
+  miss  : 0..8;
+  dsp   : 0..2;
+
+DEFINE
+  arrA := (clock = 0 | clock = 3);
+  arrB := (clock = 1 | clock = 4);
+  pendA := qA > 0 & dlA > 0;
+  pendB := qB > 0 & dlB > 0;
+  anypend := pendA | pendB;
+  anyidle := (b0 = 0) | (b1 = 0);
+  expA := qA > 0 & dlA = 1 & dsp != 1;
+  expB := qB > 0 & dlB = 1 & dsp != 2;
+  dspA := dsp = 1 & pendA & anyidle;
+  dspB := dsp = 2 & pendB & anyidle;
+
+ASSIGN
+  init(reset) := TRUE;
+  init(clock) := 0;
+  init(qA) := 0;  init(qB) := 0;
+  init(dlA) := 0; init(dlB) := 0;
+  init(b0) := 0;  init(b1) := 0;
+  init(miss) := 0;
+  init(dsp) := 0;
+
+  next(reset) := FALSE;
+  next(clock) := case
+    reset          : 0;
+    clock < 16     : clock + 1;
+    TRUE           : 16;
+  esac;
+
+  -- arrival accepted only if the queue has room after this step's dispatch
+  next(qA) := case
+    reset            : 0;
+    dspA             : qA - 1;    -- head dispatched this step (priority)
+    expA             : qA - 1;    -- head expired this step
+    arrA & qA < 2    : qA + 1;
+    TRUE             : qA;
+  esac;
+  next(qB) := case
+    reset            : 0;
+    dspB             : qB - 1;
+    expB             : qB - 1;
+    arrB & qB < 2    : qB + 1;
+    TRUE             : qB;
+  esac;
+
+  -- head deadline: fresh 3 when a job arrives on (or after dispatch/expiry of)
+  -- the previous head; otherwise the head's countdown ticks down.
+  next(dlA) := case
+    reset            : 0;
+    dspA | expA      : 3;
+    arrA & qA < 2    : 3;
+    qA > 0 & dlA > 0 : dlA - 1;
+    TRUE             : 0;
+  esac;
+  next(dlB) := case
+    reset            : 0;
+    dspB | expB      : 3;
+    arrB & qB < 2    : 3;
+    qB > 0 & dlB > 0 : dlB - 1;
+    TRUE             : 0;
+  esac;
+
+  -- a dispatched job runs on whichever PCU is idle (pcu0 preferred); busy
+  -- counters count down otherwise.
+  next(b0) := case
+    reset          : 0;
+    b0 > 0         : b0 - 1;
+    dspA | dspB    : 3;
+    TRUE           : b0;
+  esac;
+  next(b1) := case
+    reset                      : 0;
+    b1 > 0                     : b1 - 1;
+    b0 > 0 & (dspA | dspB)     : 3;   -- pcu0 busy: the job goes to pcu1
+    TRUE                       : b1;
+  esac;
+
+  next(miss) := case
+    reset         : 0;
+    expA | expB   : miss + 1;
+    TRUE          : miss;
+  esac;
+
+-- ---------------------------------------------------------------------
+-- Properties (CTL; BFS counterparts in p3_safety.py are in brackets)
+-- ---------------------------------------------------------------------
+-- P1 [BFS A1]: before the horizon, time can always advance -> no deadlock /
+-- livelock sink anywhere on the reachable state graph.
+CTLSPEC AG ( (clock < 16) -> EX (clock = clock + 1) )
+
+-- P1b [BFS A1a]: pending unexpired work + an idle PCU always admits a
+-- dispatch action in the next step (the scheduler may always choose it).
+CTLSPEC AG ( (anypend & anyidle & clock < 16) -> EX (dspA | dspB) )
+
+-- P2 [BFS A1b]: pending work never co-exists with "all PCUs busy and none
+-- freeing before the horizon" on this feasible demo schedule.
+CTLSPEC AG ( clock < 16 -> (anypend -> EF anyidle) )
+
+-- P3 [BFS A2]: some dispatch sequence reaches the horizon with miss == 0 and
+-- empty queues (upper reachability / schedulability check).  On the demo
+-- schedule (A at 0,3 / B at 1,4 with service time 3) this is reachable, so
+-- the property is expected TRUE, matching min_miss = 0 in the BFS.
+CTLSPEC EF ( clock = 16 & miss = 0 & qA = 0 & qB = 0 & b0 = 0 & b1 = 0 )
+
+-- Counterpart of the overloaded BFS instance: shifting the B arrivals to
+-- t=0,2 overloads both PCUs and P3 is expected FALSE (BFS overload_C:
+-- min_miss = 3 -> no zero-miss schedule exists).

@@ -1,0 +1,46 @@
+{
+  "name": "demo_workflow",
+  "description": "演示工作流",
+  "created_at": "2026-05-22T18:14:29.761316",
+  "tasks": {
+    "task1": {
+      "name": "task1",
+      "func_name": "sample_task",
+      "args": [
+        1,
+        0.1
+      ],
+      "kwargs": {},
+      "dependencies": []
+    },
+    "task2": {
+      "name": "task2",
+      "func_name": "sample_task",
+      "args": [
+        2,
+        0.1
+      ],
+      "kwargs": {},
+      "dependencies": [
+        "task1"
+      ]
+    },
+    "task3": {
+      "name": "task3",
+      "func_name": "sample_task",
+      "args": [
+        3,
+        0.1
+      ],
+      "kwargs": {},
+      "dependencies": [
+        "task2"
+      ]
+    }
+  },
+  "version": "1.0",
+  "metadata": {
+    "exported_at": "2026-05-22T18:14:29.761933",
+    "exporter": "WorkflowSerializer v1.0"
+  }
+}

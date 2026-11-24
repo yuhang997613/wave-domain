@@ -1,0 +1,68 @@
+# 弦理论模拟世界 - 依赖项清单
+
+# 核心数值计算
+numpy>=1.24.0
+scipy>=1.10.0
+symPy>=1.11.0
+
+# GPU 加速
+cupy-cuda12x>=12.0.0  # NVIDIA GPU
+# 或使用 AMD GPU:
+# cupy-rocm>=5.5.0
+
+# 机器学习框架
+torch>=2.0.0
+# tensorflow>=2.12.0  # 可选
+
+# 拓扑数据分析
+gudhi>=3.8.0
+ripser>=0.6.0
+
+# 可视化
+matplotlib>=3.7.0
+plotly>=5.14.0
+mayavi>=4.8.0
+bokeh>=3.0.0
+
+# 量子计算
+pennylane>=0.30.0
+qiskit>=0.40.0
+qutip>=4.7.0
+
+# 异步网络
+aiohttp>=3.8.0
+websockets>=11.0.0
+
+# 高性能计算
+mpi4py>=3.1.0
+pyzmq>=25.0.0
+
+# 数据存储
+h5py>=3.8.0
+netcdf4>=1.6.0
+
+# 配置管理
+pyyaml>=6.0
+pydantic>=2.0.0
+
+# 测试
+pytest>=7.3.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.21.0
+hypothesis>=6.70.0
+
+# 代码质量
+pylint>=2.17.0
+flake8>=6.0.0
+black>=23.0.0
+mypy>=1.0.0
+
+# 文档
+sphinx>=6.0.0
+numpydoc>=1.5.0
+jupyter>=1.0.0
+
+# 工具
+tqdm>=4.65.0  # 进度条
+click>=8.1.0   # 命令行接口
+python-dotenv>=1.0.0  # 环境变量

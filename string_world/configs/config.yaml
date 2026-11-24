@@ -1,0 +1,77 @@
+# 弦理论模拟世界 - 默认配置文件
+
+# 模拟参数
+simulation:
+  grid_size: [100, 100, 100]  # 空间网格大小
+  time_step: 1.0e-18  # 时间步长 (秒)
+  total_time: 1.0e-15  # 总模拟时间 (秒)
+  precision: "double"  # single, double, 或 extended
+  gpu_accelerate: true
+  
+# 量子参数
+quantum:
+  planck_constant: 1.054571817e-34  # 约化普朗克常数 (J·s)
+  particle_mass: 9.10938356e-31  # 电子质量 (kg)
+  initial_state: "ground"  # ground, excited, superposition
+  
+# 弦参数
+string:
+  tension: 1.0e-7  # 弦张力 (N)
+  length: 1.0e-35  # 弦长度 (m), Planck 长度量级
+  boundary_conditions: "fixed"  # fixed, periodic, free
+  max_modes: 100  # 最大振动模式数
+  
+# 通信参数
+communication:
+  wavelength: 1550.0e-9  # 波长 (m), 1550nm
+  pulse_duration: 1.0e-15  # 脉冲持续时间 (s), 1fs
+  repetition_rate: 10.0e9  # 重复频率 (Hz), 10GHz
+  max_bandwidth: 10.0e9  # 最大带宽 (bps), 10Gbps
+  coding_scheme: "reed_solomon"  # reed_solomon, ldpc, turbo
+  coding_rate: 0.875  # 编码效率
+  
+# TDA 参数
+tda:
+  max_dimension: 2  # 最大同调维度
+  epsilon_range: [0.01, 1.0]  # 过滤参数范围
+  num_samples: 1000  # 采样点数
+  
+# 混沌控制参数
+chaos:
+  lyapunov_threshold: 0.1  # Lyapunov 指数阈值
+  equilibrium_tolerance: 1.0e-6  # 平衡容差
+  sampling_rate: 1000.0  # 采样率 (Hz), 1kHz
+  control_method: "adaptive"  # pid, adaptive, robust
+  
+# 可视化参数
+visualization:
+  output_format: "interactive"  # static, interactive, vr
+  fps: 60  # 帧率
+  resolution: [1920, 1080]  # 分辨率
+  color_map: "viridis"  # 颜色映射
+  
+# 日志参数
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "string_world.log"
+  max_size: "10MB"
+  backup_count: 5
+  
+# 网络拓扑
+network:
+  topology: "star"  # star, mesh, ring, tree
+  num_core_nodes: 1
+  num_edge_nodes: 10
+  num_sub_nodes: 100
+  
+# 性能参数
+performance:
+  num_threads: -1  # -1 表示使用所有可用核心
+  memory_limit: "8GB"  # 内存限制
+  checkpoint_interval: 300  # 检查点间隔 (秒)
+  
+# 调试参数
+debug:
+  enable_profiling: false
+  enable_memory_trace: false
+  validate_physics: true

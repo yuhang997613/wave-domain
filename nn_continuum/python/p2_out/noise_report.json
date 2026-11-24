@@ -1,0 +1,35 @@
+{
+ "breakpoint": {
+  "lam": 0.0,
+  "kap": 0.04,
+  "delta": 0.01855,
+  "dev_max": 0.05855,
+  "reason": "dev_ideal"
+ },
+ "per_exp": {
+  "A_H": {
+   "lam": 0.0,
+   "kap": 0.12,
+   "delta": 0.0,
+   "dev_max": 0.06,
+   "reason": "dev_ideal"
+  },
+  "B_RabiPi": {
+   "lam": 0.0,
+   "kap": 0.04,
+   "delta": 0.01855,
+   "dev_max": 0.05855,
+   "reason": "dev_ideal"
+  }
+ },
+ "grid": {
+  "lam_max": 0.2,
+  "kap_max": 0.2,
+  "step": 0.02
+ },
+ "criteria": {
+  "delta": 0.03,
+  "dev_ideal": 0.05
+ },
+ "table_rows": 242
+}

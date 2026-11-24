@@ -1,0 +1,2761 @@
+{
+ "repo": "wave-domain",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-25T00:48:21+0800",
+ "file_count": 393,
+ "total_bytes": 4275206,
+ "files": [
+  {
+   "path": "nn_continuum/.gitignore",
+   "source_path": "nn_continuum/.gitignore",
+   "size": 104,
+   "source_sha256": "ca2badfb4a7adac760a5b6e00044af77e4510b125ebccd71b090f2659dacf78d",
+   "sha256": "ca2badfb4a7adac760a5b6e00044af77e4510b125ebccd71b090f2659dacf78d"
+  },
+  {
+   "path": "nn_continuum/README.md",
+   "source_path": "nn_continuum/README.md",
+   "size": 13379,
+   "source_sha256": "1bb016c839a5eea26b972049ce8253f61151163c3caef0f489a8f231b6a06225",
+   "sha256": "1bb016c839a5eea26b972049ce8253f61151163c3caef0f489a8f231b6a06225"
+  },
+  {
+   "path": "nn_continuum/run_verify.ps1",
+   "source_path": "nn_continuum/run_verify.ps1",
+   "size": 1429,
+   "source_sha256": "fa7c43072f1c2dc33c17a89e0bb49c1194f50f9854235642bda10073d94f7043",
+   "sha256": "fa7c43072f1c2dc33c17a89e0bb49c1194f50f9854235642bda10073d94f7043"
+  },
+  {
+   "path": "nn_continuum/verify_results.json",
+   "source_path": "nn_continuum/verify_results.json",
+   "size": 20859,
+   "source_sha256": "69967457ee123a0665068e265f2ebc1b26f3655a597667c72d5bf1fa9107d19c",
+   "sha256": "7c4324073b6ca2b346befd2361a01dbcfc2086d7d4561346d6398d4ae391f5a5"
+  },
+  {
+   "path": "nn_continuum/docs/ARCHITECTURE.md",
+   "source_path": "nn_continuum/docs/ARCHITECTURE.md",
+   "size": 6828,
+   "source_sha256": "696c671cdb5a26703a3c5ef7584c32ad9fde347cc8e00b21334e2b863c83aacd",
+   "sha256": "696c671cdb5a26703a3c5ef7584c32ad9fde347cc8e00b21334e2b863c83aacd"
+  },
+  {
+   "path": "nn_continuum/docs/GRAMMAR.md",
+   "source_path": "nn_continuum/docs/GRAMMAR.md",
+   "size": 5352,
+   "source_sha256": "55c4b38ded26013c0f8815cabacc523cfba39b5c39d707e95c4181039ed82022",
+   "sha256": "55c4b38ded26013c0f8815cabacc523cfba39b5c39d707e95c4181039ed82022"
+  },
+  {
+   "path": "nn_continuum/docs/MAPPING.md",
+   "source_path": "nn_continuum/docs/MAPPING.md",
+   "size": 4878,
+   "source_sha256": "a69e50ea6324d994cfabb4a0aeabf93eb0d1a83aa2e7d9bac3de863d94176ad0",
+   "sha256": "a69e50ea6324d994cfabb4a0aeabf93eb0d1a83aa2e7d9bac3de863d94176ad0"
+  },
+  {
+   "path": "nn_continuum/docs/P3_SAMPLING_BOUND_DERIVATION.md",
+   "source_path": "nn_continuum/docs/P3_SAMPLING_BOUND_DERIVATION.md",
+   "size": 2894,
+   "source_sha256": "2829f3de8ec235bcdd1342ef6c4d800d15976aa21d151227c3b043fdc8a7b09e",
+   "sha256": "2829f3de8ec235bcdd1342ef6c4d800d15976aa21d151227c3b043fdc8a7b09e"
+  },
+  {
+   "path": "nn_continuum/docs/PAPER_DRAFT.md",
+   "source_path": "nn_continuum/docs/PAPER_DRAFT.md",
+   "size": 6208,
+   "source_sha256": "35279d66ba7ee4c017c0ae1522f7fa418a64f83826b4557dc0d591e47e2ee106",
+   "sha256": "35279d66ba7ee4c017c0ae1522f7fa418a64f83826b4557dc0d591e47e2ee106"
+  },
+  {
+   "path": "nn_continuum/docs/PROPOSAL_ACT_CU.md",
+   "source_path": "nn_continuum/docs/PROPOSAL_ACT_CU.md",
+   "size": 2140,
+   "source_sha256": "28209d32abcc941be8cf5e6337b4bb8493883da4609b44212de1564be80164bc",
+   "sha256": "28209d32abcc941be8cf5e6337b4bb8493883da4609b44212de1564be80164bc"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_P0.md",
+   "source_path": "nn_continuum/docs/RESEARCH_P0.md",
+   "size": 21450,
+   "source_sha256": "344ca6f6876f48e994ed5e92823697c2520d47b138c67dd7341f444b77615f77",
+   "sha256": "344ca6f6876f48e994ed5e92823697c2520d47b138c67dd7341f444b77615f77"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_P1.md",
+   "source_path": "nn_continuum/docs/RESEARCH_P1.md",
+   "size": 9645,
+   "source_sha256": "5d9ea2fd6e62b73255eb648aa89118aa7b66eb248f54778b18554f3a173b4ac2",
+   "sha256": "5d9ea2fd6e62b73255eb648aa89118aa7b66eb248f54778b18554f3a173b4ac2"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_P2.md",
+   "source_path": "nn_continuum/docs/RESEARCH_P2.md",
+   "size": 6569,
+   "source_sha256": "5005704e7c19f616e0ef52e35129859c4d8aa26323a8a4d610f56e7e4e9767ac",
+   "sha256": "5005704e7c19f616e0ef52e35129859c4d8aa26323a8a4d610f56e7e4e9767ac"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_P3.md",
+   "source_path": "nn_continuum/docs/RESEARCH_P3.md",
+   "size": 9718,
+   "source_sha256": "7755627a711c548eb8dd378ce3a148de23749fe255d7c02358a801c68b64d64e",
+   "sha256": "7755627a711c548eb8dd378ce3a148de23749fe255d7c02358a801c68b64d64e"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_T2.md",
+   "source_path": "nn_continuum/docs/RESEARCH_T2.md",
+   "size": 8877,
+   "source_sha256": "fc8e2263f44ef63ddd70d104616f37a542989fedc9a51439b8b6a67138eef1c9",
+   "sha256": "fc8e2263f44ef63ddd70d104616f37a542989fedc9a51439b8b6a67138eef1c9"
+  },
+  {
+   "path": "nn_continuum/docs/RESEARCH_T4.md",
+   "source_path": "nn_continuum/docs/RESEARCH_T4.md",
+   "size": 7102,
+   "source_sha256": "b27fa09d8df0f751c46305e7033bdcd591baeaf96a0dd1a8b9116c9362d6a89b",
+   "sha256": "b27fa09d8df0f751c46305e7033bdcd591baeaf96a0dd1a8b9116c9362d6a89b"
+  },
+  {
+   "path": "nn_continuum/docs/ROADMAP_P0P3.md",
+   "source_path": "nn_continuum/docs/ROADMAP_P0P3.md",
+   "size": 5900,
+   "source_sha256": "368c3a1e341c8efed2a7167e6b1bf6a48dbec781fdfdf614808b8201795c19d0",
+   "sha256": "368c3a1e341c8efed2a7167e6b1bf6a48dbec781fdfdf614808b8201795c19d0"
+  },
+  {
+   "path": "nn_continuum/docs/SELF_REFERENCE.md",
+   "source_path": "nn_continuum/docs/SELF_REFERENCE.md",
+   "size": 4114,
+   "source_sha256": "94c9b052b2d862e0c3b72732c8636530660621b48323f2afb2f240698f65f058",
+   "sha256": "94c9b052b2d862e0c3b72732c8636530660621b48323f2afb2f240698f65f058"
+  },
+  {
+   "path": "nn_continuum/docs/TECH_REPORT.md",
+   "source_path": "nn_continuum/docs/TECH_REPORT.md",
+   "size": 9267,
+   "source_sha256": "7bfb81da905c9c90457117ac1c87f81db65f3828c38c27364f2d7223c454a7a7",
+   "sha256": "7bfb81da905c9c90457117ac1c87f81db65f3828c38c27364f2d7223c454a7a7"
+  },
+  {
+   "path": "nn_continuum/docs/WAVE_NN_SCHEDULER.md",
+   "source_path": "nn_continuum/docs/WAVE_NN_SCHEDULER.md",
+   "size": 3545,
+   "source_sha256": "63c94b391628c0e652b5b87de3c46b57ebc43a8fbace7a8674645a471b66acf0",
+   "sha256": "63c94b391628c0e652b5b87de3c46b57ebc43a8fbace7a8674645a471b66acf0"
+  },
+  {
+   "path": "nn_continuum/p3_smv/p3_qtm_sched.smv",
+   "source_path": "nn_continuum/p3_smv/p3_qtm_sched.smv",
+   "size": 5642,
+   "source_sha256": "543514fb62b94406b222e9c12dc0e384ae3f718e08a9f6e375f5da7cc6a48a83",
+   "sha256": "543514fb62b94406b222e9c12dc0e384ae3f718e08a9f6e375f5da7cc6a48a83"
+  },
+  {
+   "path": "nn_continuum/python/bloch_string.py",
+   "source_path": "nn_continuum/python/bloch_string.py",
+   "size": 8030,
+   "source_sha256": "b342e228bf55201cbb6366737f53f5725c67b64421295a7859d38c2a3c6b8af9",
+   "sha256": "b342e228bf55201cbb6366737f53f5725c67b64421295a7859d38c2a3c6b8af9"
+  },
+  {
+   "path": "nn_continuum/python/complex_act.py",
+   "source_path": "nn_continuum/python/complex_act.py",
+   "size": 5629,
+   "source_sha256": "4a05507897359a1ca3ac0b168572402f79c6dcf155e0094244833cd223bd4fa6",
+   "sha256": "4a05507897359a1ca3ac0b168572402f79c6dcf155e0094244833cd223bd4fa6"
+  },
+  {
+   "path": "nn_continuum/python/kernel_os.py",
+   "source_path": "nn_continuum/python/kernel_os.py",
+   "size": 9020,
+   "source_sha256": "1e282ec111dbc5d73899791c8cd19eb4654968efb0f4f5924209b172f84e1b2b",
+   "sha256": "1e282ec111dbc5d73899791c8cd19eb4654968efb0f4f5924209b172f84e1b2b"
+  },
+  {
+   "path": "nn_continuum/python/p0_ablation.py",
+   "source_path": "nn_continuum/python/p0_ablation.py",
+   "size": 16913,
+   "source_sha256": "f5ff1b8d2dd16a81d92f47642ac93942ebfe16a142ebf9d89e4f6fef5f9dd186",
+   "sha256": "f5ff1b8d2dd16a81d92f47642ac93942ebfe16a142ebf9d89e4f6fef5f9dd186"
+  },
+  {
+   "path": "nn_continuum/python/p0_baselines.py",
+   "source_path": "nn_continuum/python/p0_baselines.py",
+   "size": 8510,
+   "source_sha256": "0cdc60e294ddbc5486ade67f3e87122e2f7e78a1fc186bc7cbbdd1244357f73f",
+   "sha256": "0cdc60e294ddbc5486ade67f3e87122e2f7e78a1fc186bc7cbbdd1244357f73f"
+  },
+  {
+   "path": "nn_continuum/python/p0_common.py",
+   "source_path": "nn_continuum/python/p0_common.py",
+   "size": 12783,
+   "source_sha256": "d5a95b44a82a2bd3fa7f688b06ecb2de179e6be6973e1e250c7a18a90ef11171",
+   "sha256": "d5a95b44a82a2bd3fa7f688b06ecb2de179e6be6973e1e250c7a18a90ef11171"
+  },
+  {
+   "path": "nn_continuum/python/p0_primitives_seeds.py",
+   "source_path": "nn_continuum/python/p0_primitives_seeds.py",
+   "size": 8320,
+   "source_sha256": "3014852e9f72c5d7519a14dd0f0c8a384d05d07133667339c52d23554027e3d3",
+   "sha256": "3014852e9f72c5d7519a14dd0f0c8a384d05d07133667339c52d23554027e3d3"
+  },
+  {
+   "path": "nn_continuum/python/p0_stats.py",
+   "source_path": "nn_continuum/python/p0_stats.py",
+   "size": 8749,
+   "source_sha256": "0cef80ed108a7abcb99306bb190270c78dc454660f591514552d1f26fe48c01c",
+   "sha256": "0cef80ed108a7abcb99306bb190270c78dc454660f591514552d1f26fe48c01c"
+  },
+  {
+   "path": "nn_continuum/python/p1_compare.py",
+   "source_path": "nn_continuum/python/p1_compare.py",
+   "size": 3656,
+   "source_sha256": "a103e92aa91fbbe81416a2fd65d06045a7fd3cb9ebe8668be6d7c1862391da12",
+   "sha256": "a103e92aa91fbbe81416a2fd65d06045a7fd3cb9ebe8668be6d7c1862391da12"
+  },
+  {
+   "path": "nn_continuum/python/p1_rl.py",
+   "source_path": "nn_continuum/python/p1_rl.py",
+   "size": 25788,
+   "source_sha256": "27c16910c7e35c7f000c20c8049bea2782a8c592c4dbda6e5c5e38fae6498c2a",
+   "sha256": "27c16910c7e35c7f000c20c8049bea2782a8c592c4dbda6e5c5e38fae6498c2a"
+  },
+  {
+   "path": "nn_continuum/python/p1_temporal.py",
+   "source_path": "nn_continuum/python/p1_temporal.py",
+   "size": 8756,
+   "source_sha256": "970fee7980986bdc2270e1fe74cab66b172122be47b2fd43f4e859eed4b84402",
+   "sha256": "970fee7980986bdc2270e1fe74cab66b172122be47b2fd43f4e859eed4b84402"
+  },
+  {
+   "path": "nn_continuum/python/p2_cosim.py",
+   "source_path": "nn_continuum/python/p2_cosim.py",
+   "size": 8288,
+   "source_sha256": "dcd6045c59afd7ff91f30ce3ed857935186f08c955a67f22b38e44c9ef597260",
+   "sha256": "dcd6045c59afd7ff91f30ce3ed857935186f08c955a67f22b38e44c9ef597260"
+  },
+  {
+   "path": "nn_continuum/python/p2_noise.py",
+   "source_path": "nn_continuum/python/p2_noise.py",
+   "size": 6936,
+   "source_sha256": "f7aed187632504e6b0a2301b5a8b1f74df7dfb2d98d31f15a3b9b1cca8824883",
+   "sha256": "f7aed187632504e6b0a2301b5a8b1f74df7dfb2d98d31f15a3b9b1cca8824883"
+  },
+  {
+   "path": "nn_continuum/python/p3m_chord_check.py",
+   "source_path": "nn_continuum/python/p3m_chord_check.py",
+   "size": 3320,
+   "source_sha256": "9c14dc20d8c99e0c54ff912f502a4446043d0279468ea7e7a31566155976166e",
+   "sha256": "9c14dc20d8c99e0c54ff912f502a4446043d0279468ea7e7a31566155976166e"
+  },
+  {
+   "path": "nn_continuum/python/p3m_q17_check.py",
+   "source_path": "nn_continuum/python/p3m_q17_check.py",
+   "size": 2893,
+   "source_sha256": "d7fba5f8868db4c96124759feae4458d1b7bd019907c43a33a08f440a41773f3",
+   "sha256": "d7fba5f8868db4c96124759feae4458d1b7bd019907c43a33a08f440a41773f3"
+  },
+  {
+   "path": "nn_continuum/python/p3_bounds.py",
+   "source_path": "nn_continuum/python/p3_bounds.py",
+   "size": 6933,
+   "source_sha256": "25dee40cbbcbbc1c2dd96d0dc0fd2d917bfe4655217e9c2b5fb725159af22b76",
+   "sha256": "25dee40cbbcbbc1c2dd96d0dc0fd2d917bfe4655217e9c2b5fb725159af22b76"
+  },
+  {
+   "path": "nn_continuum/python/p3_safety.py",
+   "source_path": "nn_continuum/python/p3_safety.py",
+   "size": 14548,
+   "source_sha256": "7e1b2b83920916b3c8706222ad6fd117253cc1e30776a087522abb9cd4ed294e",
+   "sha256": "7e1b2b83920916b3c8706222ad6fd117253cc1e30776a087522abb9cd4ed294e"
+  },
+  {
+   "path": "nn_continuum/python/pcu_env_v2.py",
+   "source_path": "nn_continuum/python/pcu_env_v2.py",
+   "size": 15046,
+   "source_sha256": "2fca7a36e89f3114d66c2e509cd1648fe62b5da734863d1b11ed8b66fef477eb",
+   "sha256": "2fca7a36e89f3114d66c2e509cd1648fe62b5da734863d1b11ed8b66fef477eb"
+  },
+  {
+   "path": "nn_continuum/python/pcu_virtual_env.py",
+   "source_path": "nn_continuum/python/pcu_virtual_env.py",
+   "size": 21590,
+   "source_sha256": "0730f1fc1f08e00d201dcbaf0eedda882d2cb510557f222159ec6fb99166570f",
+   "sha256": "0730f1fc1f08e00d201dcbaf0eedda882d2cb510557f222159ec6fb99166570f"
+  },
+  {
+   "path": "nn_continuum/python/phenomenology.py",
+   "source_path": "nn_continuum/python/phenomenology.py",
+   "size": 7123,
+   "source_sha256": "fb8eed96f092515d58f13493266e2edc751f054c47599c185c2fad60c10e44f9",
+   "sha256": "fb8eed96f092515d58f13493266e2edc751f054c47599c185c2fad60c10e44f9"
+  },
+  {
+   "path": "nn_continuum/python/qtm_dual.py",
+   "source_path": "nn_continuum/python/qtm_dual.py",
+   "size": 10335,
+   "source_sha256": "388ea14167f765a90b3809d8ff41156886d4503cf1650e759f5146a83eb4f4a5",
+   "sha256": "388ea14167f765a90b3809d8ff41156886d4503cf1650e759f5146a83eb4f4a5"
+  },
+  {
+   "path": "nn_continuum/python/selfref.py",
+   "source_path": "nn_continuum/python/selfref.py",
+   "size": 4790,
+   "source_sha256": "ec4b187013ab2b737ae0d88973edc940a32e194902b282c20367ff198454ea55",
+   "sha256": "ec4b187013ab2b737ae0d88973edc940a32e194902b282c20367ff198454ea55"
+  },
+  {
+   "path": "nn_continuum/python/t2_exp.py",
+   "source_path": "nn_continuum/python/t2_exp.py",
+   "size": 13703,
+   "source_sha256": "d3acb51e32443748e0afe99bf3a8e360c73e9df4a6f6ee96769b558b24cdad57",
+   "sha256": "d3acb51e32443748e0afe99bf3a8e360c73e9df4a6f6ee96769b558b24cdad57"
+  },
+  {
+   "path": "nn_continuum/python/t2_wavenet_v2.py",
+   "source_path": "nn_continuum/python/t2_wavenet_v2.py",
+   "size": 9498,
+   "source_sha256": "5a4902691176d836e666bedbc21b63390989b5256d926e024e2664fa00c0db36",
+   "sha256": "5a4902691176d836e666bedbc21b63390989b5256d926e024e2664fa00c0db36"
+  },
+  {
+   "path": "nn_continuum/python/t4_inner.py",
+   "source_path": "nn_continuum/python/t4_inner.py",
+   "size": 14405,
+   "source_sha256": "aeb36b373c16ab417e320288be03013fb5fc26787ef8444be5bc0f239663e840",
+   "sha256": "aeb36b373c16ab417e320288be03013fb5fc26787ef8444be5bc0f239663e840"
+  },
+  {
+   "path": "nn_continuum/python/toolchain.py",
+   "source_path": "nn_continuum/python/toolchain.py",
+   "size": 24018,
+   "source_sha256": "9193ca3e19c7522e156a88008abe801ab2138f2d370c1042fbc6ae33c9d53cc3",
+   "sha256": "9193ca3e19c7522e156a88008abe801ab2138f2d370c1042fbc6ae33c9d53cc3"
+  },
+  {
+   "path": "nn_continuum/python/train_par.py",
+   "source_path": "nn_continuum/python/train_par.py",
+   "size": 7585,
+   "source_sha256": "c919b8bd0dcb1b18f45aaf702df3c32edd2830c7cc7968d5cfdacc04139ee892",
+   "sha256": "48bfa50b162d30aa1dac69b5b4c6bb0dd0381012b1ebe979604dc432901362bd"
+  },
+  {
+   "path": "nn_continuum/python/train_wave_scheduler.py",
+   "source_path": "nn_continuum/python/train_wave_scheduler.py",
+   "size": 17420,
+   "source_sha256": "f64635302fe189dc9ef0d15292c509884dc8ce24c7142529ea2bf4a0c302c1f8",
+   "sha256": "f64635302fe189dc9ef0d15292c509884dc8ce24c7142529ea2bf4a0c302c1f8"
+  },
+  {
+   "path": "nn_continuum/python/ucmw.py",
+   "source_path": "nn_continuum/python/ucmw.py",
+   "size": 7819,
+   "source_sha256": "326a0b1c48d2fd0dcf3ff07af20b242a8d01334a96eb05f8026d700b32efda28",
+   "sha256": "f71f7de6a0106bba1d348cd23ba12a69dcbb024af38458bf20286e62c1b616e2"
+  },
+  {
+   "path": "nn_continuum/python/verify.py",
+   "source_path": "nn_continuum/python/verify.py",
+   "size": 12043,
+   "source_sha256": "01fb0ac89d0a3003d9d5d589395e257eb39dd7e2a89c5de7c218414dac19b37a",
+   "sha256": "01fb0ac89d0a3003d9d5d589395e257eb39dd7e2a89c5de7c218414dac19b37a"
+  },
+  {
+   "path": "nn_continuum/python/wavefield.py",
+   "source_path": "nn_continuum/python/wavefield.py",
+   "size": 5516,
+   "source_sha256": "9eedf76f60292f17f1646df42cf028025b2c03b550794a8a88b439af648c2fc3",
+   "sha256": "9eedf76f60292f17f1646df42cf028025b2c03b550794a8a88b439af648c2fc3"
+  },
+  {
+   "path": "nn_continuum/python/wave_net.py",
+   "source_path": "nn_continuum/python/wave_net.py",
+   "size": 7271,
+   "source_sha256": "a01650bd065773b3899b947f541c569ae515e3d88af01ea8a78c0d983da8bc77",
+   "sha256": "a01650bd065773b3899b947f541c569ae515e3d88af01ea8a78c0d983da8bc77"
+  },
+  {
+   "path": "nn_continuum/python/weave_check.py",
+   "source_path": "nn_continuum/python/weave_check.py",
+   "size": 3288,
+   "source_sha256": "747b25555ab527d0465f54c72c8617551fac395967f304c27b98351c71d45465",
+   "sha256": "747b25555ab527d0465f54c72c8617551fac395967f304c27b98351c71d45465"
+  },
+  {
+   "path": "nn_continuum/python/_e2.py",
+   "source_path": "nn_continuum/python/_e2.py",
+   "size": 552,
+   "source_sha256": "162b54e28ebd90cacdc007ae7c1b29143a5f96a89634cb4c490a48093d1897a4",
+   "sha256": "162b54e28ebd90cacdc007ae7c1b29143a5f96a89634cb4c490a48093d1897a4"
+  },
+  {
+   "path": "nn_continuum/python/p2_out/noise_report.json",
+   "source_path": "nn_continuum/python/p2_out/noise_report.json",
+   "size": 507,
+   "source_sha256": "e3b6cca8dff60f88eea118e1233fc6d897573b36a3cac7a40419415a97a24922",
+   "sha256": "494fe2684277b115a1865fc4de9bd1cdbfd2b4cd8be04582dfc37c8c8956e46d"
+  },
+  {
+   "path": "nn_continuum/python/p2_out/noise_table.csv",
+   "source_path": "nn_continuum/python/p2_out/noise_table.csv",
+   "size": 12893,
+   "source_sha256": "fa88651b7122a11cb4cc4d60cdfe80f95f75904901391810413740151c3432ea",
+   "sha256": "c105e548da04d85f8b9c762ce4381f5d3ea5898c2c96e0d25827e3fd582775df"
+  },
+  {
+   "path": "nn_continuum/python/p2_out/p2_replay.mem",
+   "source_path": "nn_continuum/python/p2_out/p2_replay.mem",
+   "size": 1490,
+   "source_sha256": "b64f1507dca0b9d4a9bd5b43e777dc5fab6f520e2ea5b1ea560c9bee505b0046",
+   "sha256": "eac85f8a856c9c744a7585a124196834f36a76ee2b2eda4277808b0d97bb3040"
+  },
+  {
+   "path": "nn_continuum/python/p2_out/policy_trace.csv",
+   "source_path": "nn_continuum/python/p2_out/policy_trace.csv",
+   "size": 3448,
+   "source_sha256": "1f19d959d00b29e3a14d06771fe708a2e97d61cb79ba4e3444fd55181f0853e4",
+   "sha256": "8ac695fc129db841da08fe0e6da45b9a392f519fcc0b9177e38291fb95e8e961"
+  },
+  {
+   "path": "nn_continuum/python/p2_out/trace.qis2",
+   "source_path": "nn_continuum/python/p2_out/trace.qis2",
+   "size": 6883,
+   "source_sha256": "6b26ae59a3184e3f41597ee5ec0afb5ac8998ed59784bd5ed6756aa845b361e4",
+   "sha256": "6b26ae59a3184e3f41597ee5ec0afb5ac8998ed59784bd5ed6756aa845b361e4"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/cfg.mem",
+   "source_path": "nn_continuum/python/t4_out/cfg.mem",
+   "size": 58,
+   "source_sha256": "4f12c04af6a426f5f84d0aaf8ee952760b6b33367fc0bce384ed1f72f3c87619",
+   "sha256": "f0cc0a277c27821c3521e51fd0fb98e584b18bf484d352e0a524dea802baa57a"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/exp_s1_wconv.mem",
+   "source_path": "nn_continuum/python/t4_out/exp_s1_wconv.mem",
+   "size": 510,
+   "source_sha256": "1e3afc39d758158d9cd34700f9f5826291aad7753d806c6039cdbda91e964032",
+   "sha256": "1b1097aea84d67caa94bc4737281eba49df94f3fd0c206ed2c4c16ea8d60f8f4"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/exp_s2_act.mem",
+   "source_path": "nn_continuum/python/t4_out/exp_s2_act.mem",
+   "size": 508,
+   "source_sha256": "b020b85dcc5f77cf15193f5e55c044070a8a229c3f21dfbcc074e87bcb9af925",
+   "sha256": "53c7a6291c90fa1a966e4859824a18342ec538da712ffcd2164dd71572f06cba"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/exp_s3_pool.mem",
+   "source_path": "nn_continuum/python/t4_out/exp_s3_pool.mem",
+   "size": 509,
+   "source_sha256": "0c8f6ffdf9b1b2956f23843170a18fa183b8f4d23c756e07059adaed365b37ea",
+   "sha256": "44aac5959bf2ea395150849304f0e0495e3d21c40647eca943ef898f411d802e"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/exp_s4_norm.mem",
+   "source_path": "nn_continuum/python/t4_out/exp_s4_norm.mem",
+   "size": 509,
+   "source_sha256": "6bc1061552bf8b60eb8f6b27511f5fc918d856ef2877957ef832b968d3694f56",
+   "sha256": "43037a243aa9afbc175d51592f280de80b042c1fab3e7832b5b024ac853d831b"
+  },
+  {
+   "path": "nn_continuum/python/t4_out/frames.mem",
+   "source_path": "nn_continuum/python/t4_out/frames.mem",
+   "size": 530,
+   "source_sha256": "4e7fba969d70e090f714bab0b922275ae7212772aa4e10bd8ddfe666c6575d0e",
+   "sha256": "15e89019c0234b2d8dae79725294d5b898e5ef0be6d2e24d679ed1b19b7b1257"
+  },
+  {
+   "path": "nn_continuum/python/weights/deep_summary.json",
+   "source_path": "nn_continuum/python/weights/deep_summary.json",
+   "size": 2656,
+   "source_sha256": "05aac0a40ca2b84023fa203903ad127c9f2c031a76e08e42ea1a0cd1d18af49e",
+   "sha256": "232f074d412aa8622dcee4ab3153364be0ab960c99680aa327c8e86af0eb9ca7"
+  },
+  {
+   "path": "nn_continuum/python/weights/envv2_summary.json",
+   "source_path": "nn_continuum/python/weights/envv2_summary.json",
+   "size": 2880,
+   "source_sha256": "ad98d7ed7b38ca8f4707d0edb45da967e1dda84b8281ca0e2fc53ee854cb0335",
+   "sha256": "5d35f2ff4a07f3a37c35bc5e17d31c6568d11760ca26dc185f4b83aae7ce0ca7"
+  },
+  {
+   "path": "nn_continuum/python/weights/p0_report_quick.json",
+   "source_path": "nn_continuum/python/weights/p0_report_quick.json",
+   "size": 30287,
+   "source_sha256": "5ece5c1a893171eebd7bd96984337898305c276ed56a79b9a62867f2e14d424e",
+   "sha256": "2c1ceb67607d2614f275e38ed4dc9a399b0f876a916b58598fad37214ae6edbb"
+  },
+  {
+   "path": "nn_continuum/python/weights/p1_report_quick.json",
+   "source_path": "nn_continuum/python/weights/p1_report_quick.json",
+   "size": 2635,
+   "source_sha256": "9d9bb87bcbd05e4cd46d2b8f6146d881ac442c7003250a3a232f3e1e274151ae",
+   "sha256": "da6070d0179ffb03da2d58abc17cea55de53fbaa2bd2d9b302f64d80bdd9873f"
+  },
+  {
+   "path": "nn_continuum/python/weights/p1_rl_raw.json",
+   "source_path": "nn_continuum/python/weights/p1_rl_raw.json",
+   "size": 61623,
+   "source_sha256": "b5092a9c7963de1b4c93d8eaf000190c097552f59a36b173e84b79b136c5b79b",
+   "sha256": "7d47a8d1e1364ffebea530974929ab4d44b135fcd9c3da658716375276336a98"
+  },
+  {
+   "path": "nn_continuum/python/weights/p1_temporal_raw.json",
+   "source_path": "nn_continuum/python/weights/p1_temporal_raw.json",
+   "size": 26458,
+   "source_sha256": "53354cb888a7fd993cbcfa4fa8770e11dfb691394f194a6096ba21a3d798fc8d",
+   "sha256": "87a80092b5f7f47b6b00515b2dc15335d78fd94665459544af82a6a5e304d848"
+  },
+  {
+   "path": "nn_continuum/python/weights/p2_report_quick.json",
+   "source_path": "nn_continuum/python/weights/p2_report_quick.json",
+   "size": 840,
+   "source_sha256": "6438b0c3554f2edf3d1c060f117979d082895dd9167445af5b18f8ae0b43c9bc",
+   "sha256": "5e5554853d3d0cb16754164f08b6b9e3a8409bc00af49825ae026ce93c50d761"
+  },
+  {
+   "path": "nn_continuum/python/weights/p3m_chord.json",
+   "source_path": "nn_continuum/python/weights/p3m_chord.json",
+   "size": 287,
+   "source_sha256": "2ecc7c2d665389e00b87dc8371759aa6eedcdec1bee8808f339b294520c7a399",
+   "sha256": "5fc1c31ff2f738654f6ac886d1038bf5a03dc8c172c2ab40ec5d2be4e2655b8e"
+  },
+  {
+   "path": "nn_continuum/python/weights/p3m_q17.json",
+   "source_path": "nn_continuum/python/weights/p3m_q17.json",
+   "size": 399,
+   "source_sha256": "b305eb97fa8f555467e78238022681e9cfc8b735c31063e599253797f5930b38",
+   "sha256": "f58cced3b59af2f2d8b6dfcf449f1514082f389227b7b3e1657b2cd27909b4d8"
+  },
+  {
+   "path": "nn_continuum/python/weights/p3_bounds.json",
+   "source_path": "nn_continuum/python/weights/p3_bounds.json",
+   "size": 1284,
+   "source_sha256": "fa0855c5f714fc8ae941fd8358f0b2f785011e776b007584b6f0105d553f732e",
+   "sha256": "f0219063848f145334574f004c82f5300e3b2504f0c4b795255fa544fc3f151a"
+  },
+  {
+   "path": "nn_continuum/python/weights/p3_report_quick.json",
+   "source_path": "nn_continuum/python/weights/p3_report_quick.json",
+   "size": 3368,
+   "source_sha256": "9f241182536f8bbf7c633514aa98a218ed998560e14b73a40ebd09d1261092f0",
+   "sha256": "a26a8c8b55af2c2d2b79af0d06663c4e75fd5d21f562588dfce90fc32e072391"
+  },
+  {
+   "path": "nn_continuum/python/weights/t2_report_quick.json",
+   "source_path": "nn_continuum/python/weights/t2_report_quick.json",
+   "size": 12171,
+   "source_sha256": "9c5ce016b7162b89baa5991eb3456d37ba8d269aa775c32f7099d432ffc52205",
+   "sha256": "ffe0081533096461e2a855272f9eb11a6f2c933edf845428488ac89cd58b3c23"
+  },
+  {
+   "path": "nn_continuum/python/weights/t4_report_quick.json",
+   "source_path": "nn_continuum/python/weights/t4_report_quick.json",
+   "size": 1880,
+   "source_sha256": "fd4cebb21817f43fdc41519cd3f19414e77dd0854af790388164c7ee5076fe17",
+   "sha256": "f7d8955f5626029484d1783542881ef0df36f6733f48da581a69020ccb7c2fcc"
+  },
+  {
+   "path": "nn_continuum/python/weights/train_summary.json",
+   "source_path": "nn_continuum/python/weights/train_summary.json",
+   "size": 6965,
+   "source_sha256": "2f2b7eb929315ddfa691aa0ac9cd0bf227772724ce245368f4aacacb9aa63b73",
+   "sha256": "2dbef3df59677ac90b9750402c353d42ea39c46c6e58435b639673ba3f422391"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_cont_lane.v",
+   "source_path": "nn_continuum/rtl/cn_cont_lane.v",
+   "size": 4213,
+   "source_sha256": "9f429678394443478c8df1f8b631e51728a074975dae13d2407dc21a686e532b",
+   "sha256": "9f429678394443478c8df1f8b631e51728a074975dae13d2407dc21a686e532b"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_gate_lane.v",
+   "source_path": "nn_continuum/rtl/cn_gate_lane.v",
+   "size": 4574,
+   "source_sha256": "e6774be7419c3e2deb343d38079957ecd42e98e63c3409fa2ed98d3307822f4d",
+   "sha256": "e6774be7419c3e2deb343d38079957ecd42e98e63c3409fa2ed98d3307822f4d"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_pkg.vh",
+   "source_path": "nn_continuum/rtl/cn_pkg.vh",
+   "size": 1248,
+   "source_sha256": "e042a67a5fb5837051b8df5eef017ed6aeca459f7e90c74da9800f9c4df9ee29",
+   "sha256": "e042a67a5fb5837051b8df5eef017ed6aeca459f7e90c74da9800f9c4df9ee29"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_qtm_sched.v",
+   "source_path": "nn_continuum/rtl/cn_qtm_sched.v",
+   "size": 5054,
+   "source_sha256": "8eb92d50e3f20316dc55538b14acfde153ceeb66078cf3212d9226713f187d52",
+   "sha256": "8eb92d50e3f20316dc55538b14acfde153ceeb66078cf3212d9226713f187d52"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_wave_accel.v",
+   "source_path": "nn_continuum/rtl/cn_wave_accel.v",
+   "size": 4007,
+   "source_sha256": "6d3395f6ec3a8ecce8dc521796dcca34f6699b2b2a4bd806a29fbb9be4fabda6",
+   "sha256": "6d3395f6ec3a8ecce8dc521796dcca34f6699b2b2a4bd806a29fbb9be4fabda6"
+  },
+  {
+   "path": "nn_continuum/rtl/cn_wave_accel12.v",
+   "source_path": "nn_continuum/rtl/cn_wave_accel12.v",
+   "size": 7009,
+   "source_sha256": "efdf8b69abcd256b21c892a352c1c5c6c52a1f7c8d4923395414db1a2c86690e",
+   "sha256": "efdf8b69abcd256b21c892a352c1c5c6c52a1f7c8d4923395414db1a2c86690e"
+  },
+  {
+   "path": "nn_continuum/rtl/tb_cn.v",
+   "source_path": "nn_continuum/rtl/tb_cn.v",
+   "size": 5489,
+   "source_sha256": "3908ca529c656a5513a521f6b7eb3b6e3d15ad000ca5a9f36d57b407dabd8e5e",
+   "sha256": "3908ca529c656a5513a521f6b7eb3b6e3d15ad000ca5a9f36d57b407dabd8e5e"
+  },
+  {
+   "path": "nn_continuum/rtl/tb_p2_inner.v",
+   "source_path": "nn_continuum/rtl/tb_p2_inner.v",
+   "size": 5285,
+   "source_sha256": "a33f0d70303caafc4aa9c709575cdf48626214ea9f16a6e07d85ec7bcb8d6c6e",
+   "sha256": "a33f0d70303caafc4aa9c709575cdf48626214ea9f16a6e07d85ec7bcb8d6c6e"
+  },
+  {
+   "path": "nn_continuum/rtl/tb_p2_replay.v",
+   "source_path": "nn_continuum/rtl/tb_p2_replay.v",
+   "size": 4048,
+   "source_sha256": "947fa6fc019c27ef7aa1e12ce6086865aebaee16456d48c52122327b9ec539f8",
+   "sha256": "947fa6fc019c27ef7aa1e12ce6086865aebaee16456d48c52122327b9ec539f8"
+  },
+  {
+   "path": "nn_continuum/rtl/tb_wave_accel.v",
+   "source_path": "nn_continuum/rtl/tb_wave_accel.v",
+   "size": 3682,
+   "source_sha256": "2b132bbad7ad586253fe6d9fde6ecf71f047717a0f520a122d8768c366fef160",
+   "sha256": "2b132bbad7ad586253fe6d9fde6ecf71f047717a0f520a122d8768c366fef160"
+  },
+  {
+   "path": "nn_continuum/rtl/tb_wave_accel12.v",
+   "source_path": "nn_continuum/rtl/tb_wave_accel12.v",
+   "size": 6038,
+   "source_sha256": "958e592e41a063863a0af226b292d75e04e872ad3eb5160073d14083c28c1b6c",
+   "sha256": "958e592e41a063863a0af226b292d75e04e872ad3eb5160073d14083c28c1b6c"
+  },
+  {
+   "path": "nn_continuum/rust/Cargo.toml",
+   "source_path": "nn_continuum/rust/Cargo.toml",
+   "size": 407,
+   "source_sha256": "b4a156429a3d0e2967e6e01913d6f6361d8f7b51d599664f3902f91806d925db",
+   "sha256": "b4a156429a3d0e2967e6e01913d6f6361d8f7b51d599664f3902f91806d925db"
+  },
+  {
+   "path": "nn_continuum/rust/rust_out.json",
+   "source_path": "nn_continuum/rust/rust_out.json",
+   "size": 345,
+   "source_sha256": "9786195822e182b432e368e9038744c4f7505f157bb116ee4ed33a9b9453e798",
+   "sha256": "9786195822e182b432e368e9038744c4f7505f157bb116ee4ed33a9b9453e798"
+  },
+  {
+   "path": "nn_continuum/rust/src/bloch.rs",
+   "source_path": "nn_continuum/rust/src/bloch.rs",
+   "size": 6069,
+   "source_sha256": "cb03d8c8319af50abffda14da98fcb1ac402290811b03836764a4e6c56aca795",
+   "sha256": "cb03d8c8319af50abffda14da98fcb1ac402290811b03836764a4e6c56aca795"
+  },
+  {
+   "path": "nn_continuum/rust/src/dsl.rs",
+   "source_path": "nn_continuum/rust/src/dsl.rs",
+   "size": 9758,
+   "source_sha256": "a7e523390651f0217ff66c9e3ba461b75c22c8cd7ab1ea7b74c7eb9c05731c3c",
+   "sha256": "a7e523390651f0217ff66c9e3ba461b75c22c8cd7ab1ea7b74c7eb9c05731c3c"
+  },
+  {
+   "path": "nn_continuum/rust/src/field.rs",
+   "source_path": "nn_continuum/rust/src/field.rs",
+   "size": 2758,
+   "source_sha256": "747b5ab05da5540aafe62472e7d59206ac2b9a16bba39fc33b06c06ca4156e6e",
+   "sha256": "747b5ab05da5540aafe62472e7d59206ac2b9a16bba39fc33b06c06ca4156e6e"
+  },
+  {
+   "path": "nn_continuum/rust/src/kernel.rs",
+   "source_path": "nn_continuum/rust/src/kernel.rs",
+   "size": 2370,
+   "source_sha256": "4248a7ee0a3f07e7cf540826fe081f66201a1127edadfab8e4c840f157ab9641",
+   "sha256": "4248a7ee0a3f07e7cf540826fe081f66201a1127edadfab8e4c840f157ab9641"
+  },
+  {
+   "path": "nn_continuum/rust/src/lib.rs",
+   "source_path": "nn_continuum/rust/src/lib.rs",
+   "size": 2589,
+   "source_sha256": "871680abc6145f5796ce0ed010172ffef6f2c37d96bffdc5f9b70b13b6f05bf9",
+   "sha256": "871680abc6145f5796ce0ed010172ffef6f2c37d96bffdc5f9b70b13b6f05bf9"
+  },
+  {
+   "path": "nn_continuum/rust/src/main.rs",
+   "source_path": "nn_continuum/rust/src/main.rs",
+   "size": 2660,
+   "source_sha256": "51c416accc9920b5fe18e51de6eb738a8f306dbaf52dd9d695f386543ce39f6d",
+   "sha256": "51c416accc9920b5fe18e51de6eb738a8f306dbaf52dd9d695f386543ce39f6d"
+  },
+  {
+   "path": "nn_continuum/rust/src/phenom.rs",
+   "source_path": "nn_continuum/rust/src/phenom.rs",
+   "size": 3513,
+   "source_sha256": "06155ff2657e97ce39a3d957f51a181f60f42ba994043cb81a9f6b2a4087543d",
+   "sha256": "06155ff2657e97ce39a3d957f51a181f60f42ba994043cb81a9f6b2a4087543d"
+  },
+  {
+   "path": "nn_continuum/rust/src/qtm.rs",
+   "source_path": "nn_continuum/rust/src/qtm.rs",
+   "size": 6720,
+   "source_sha256": "9ce70dba4cd0662ebdc08dcc78f108ce5b2a17c4919be5c7f74c9cd917ead9c3",
+   "sha256": "9ce70dba4cd0662ebdc08dcc78f108ce5b2a17c4919be5c7f74c9cd917ead9c3"
+  },
+  {
+   "path": "sim_brh/tb_branch.v",
+   "source_path": "sim_brh/tb_branch.v",
+   "size": 13278,
+   "source_sha256": "3714fc4224a5bb0e7cc40b3a9c60ef40bb47679e671d8fa440094b7ae331f785",
+   "sha256": "3714fc4224a5bb0e7cc40b3a9c60ef40bb47679e671d8fa440094b7ae331f785"
+  },
+  {
+   "path": "sim_brh/tb_brh_e2e.v",
+   "source_path": "sim_brh/tb_brh_e2e.v",
+   "size": 9037,
+   "source_sha256": "77762436d7689a627516f251fbb49f213c2a76e5f48a46333ebfe9acbbb7533f",
+   "sha256": "77762436d7689a627516f251fbb49f213c2a76e5f48a46333ebfe9acbbb7533f"
+  },
+  {
+   "path": "sim_brh/tb_lsu_e2e.v",
+   "source_path": "sim_brh/tb_lsu_e2e.v",
+   "size": 7005,
+   "source_sha256": "59e0848d40967c7eea1bcdc15f5cc0f99d1018babcc6f71806314d1dc6940a90",
+   "sha256": "59e0848d40967c7eea1bcdc15f5cc0f99d1018babcc6f71806314d1dc6940a90"
+  },
+  {
+   "path": "string_world/ACADEMIC_ORIGINALITY_ANALYSIS.md",
+   "source_path": "string_world/ACADEMIC_ORIGINALITY_ANALYSIS.md",
+   "size": 20100,
+   "source_sha256": "772accf0710c4059b5869b38d93a3d2e3789ab0a50b7eb1e307cdac00e1fae25",
+   "sha256": "772accf0710c4059b5869b38d93a3d2e3789ab0a50b7eb1e307cdac00e1fae25"
+  },
+  {
+   "path": "string_world/ADVANCED_TOPICS_REFERENCE.md",
+   "source_path": "string_world/ADVANCED_TOPICS_REFERENCE.md",
+   "size": 26939,
+   "source_sha256": "7e932f17d3c5ba38ebaa1b2f5d56dfe56dc3d00015972c5da5b10d9f7c750494",
+   "sha256": "7e932f17d3c5ba38ebaa1b2f5d56dfe56dc3d00015972c5da5b10d9f7c750494"
+  },
+  {
+   "path": "string_world/ARCHITECTURE_ANALYSIS.md",
+   "source_path": "string_world/ARCHITECTURE_ANALYSIS.md",
+   "size": 13448,
+   "source_sha256": "185a03ae8117b316318660a324e0f8361ca8beea33a9ad9d378f295462d35779",
+   "sha256": "185a03ae8117b316318660a324e0f8361ca8beea33a9ad9d378f295462d35779"
+  },
+  {
+   "path": "string_world/COMPREHENSIVE_SUMMARY.md",
+   "source_path": "string_world/COMPREHENSIVE_SUMMARY.md",
+   "size": 15482,
+   "source_sha256": "b1b75d0ce6c478f238015edbc62ea1905c7f760d5a7775b268eee4d90f951e2e",
+   "sha256": "b1b75d0ce6c478f238015edbc62ea1905c7f760d5a7775b268eee4d90f951e2e"
+  },
+  {
+   "path": "string_world/DETAILED_9CHAPTER_WRITING_PLAN.md",
+   "source_path": "string_world/DETAILED_9CHAPTER_WRITING_PLAN.md",
+   "size": 17610,
+   "source_sha256": "4bf0638133d70834c0ed8ee134bc2b5dbc22e713b6ced0333187f2a288df7f47",
+   "sha256": "4bf0638133d70834c0ed8ee134bc2b5dbc22e713b6ced0333187f2a288df7f47"
+  },
+  {
+   "path": "string_world/ENTANGLED_STATE_IMPLEMENTATION.md",
+   "source_path": "string_world/ENTANGLED_STATE_IMPLEMENTATION.md",
+   "size": 4767,
+   "source_sha256": "8585e943a3e5fb7eb2d37a2f26ddec6c3d2fdbbfbadcacc168838f603cd520db",
+   "sha256": "8585e943a3e5fb7eb2d37a2f26ddec6c3d2fdbbfbadcacc168838f603cd520db"
+  },
+  {
+   "path": "string_world/FEASIBILITY_ANALYSIS.md",
+   "source_path": "string_world/FEASIBILITY_ANALYSIS.md",
+   "size": 20173,
+   "source_sha256": "1f4a48c2626521e4c82931ac784330c884183ca5f0c1c3e9fbddd349b98d8177",
+   "sha256": "1f4a48c2626521e4c82931ac784330c884183ca5f0c1c3e9fbddd349b98d8177"
+  },
+  {
+   "path": "string_world/FINAL_REPORT.md",
+   "source_path": "string_world/FINAL_REPORT.md",
+   "size": 12409,
+   "source_sha256": "08b421d1f0daf627dbbeac73d887d0f5791e11d7b0f7b7d061cabd62a47ccb96",
+   "sha256": "08b421d1f0daf627dbbeac73d887d0f5791e11d7b0f7b7d061cabd62a47ccb96"
+  },
+  {
+   "path": "string_world/IMPLEMENTATION_PLAN.md",
+   "source_path": "string_world/IMPLEMENTATION_PLAN.md",
+   "size": 7738,
+   "source_sha256": "79f7ffca33014dc698f1b4571c7d028db46b933c39cdecb0e33319c58e178173",
+   "sha256": "79f7ffca33014dc698f1b4571c7d028db46b933c39cdecb0e33319c58e178173"
+  },
+  {
+   "path": "string_world/INSTALL_MPI_GPU.md",
+   "source_path": "string_world/INSTALL_MPI_GPU.md",
+   "size": 5835,
+   "source_sha256": "8443be314d8d04f1f826b02c4d3d9dcf6ebd1f9625dcfd4e264483e73d62e219",
+   "sha256": "8443be314d8d04f1f826b02c4d3d9dcf6ebd1f9625dcfd4e264483e73d62e219"
+  },
+  {
+   "path": "string_world/MODULES_COMPLETE.md",
+   "source_path": "string_world/MODULES_COMPLETE.md",
+   "size": 10451,
+   "source_sha256": "5c1f58e546b9ca4f65e19e0e5fb7584b49380a894509caea9ed5c25a4b453fa7",
+   "sha256": "5c1f58e546b9ca4f65e19e0e5fb7584b49380a894509caea9ed5c25a4b453fa7"
+  },
+  {
+   "path": "string_world/MODULE_CONNECTIONS.md",
+   "source_path": "string_world/MODULE_CONNECTIONS.md",
+   "size": 11141,
+   "source_sha256": "6293934ed1a90415efbbf0a6b449aee91d02be0c3aa376297a3842e357b16275",
+   "sha256": "6293934ed1a90415efbbf0a6b449aee91d02be0c3aa376297a3842e357b16275"
+  },
+  {
+   "path": "string_world/PHASE1_COMPLETION_REPORT.md",
+   "source_path": "string_world/PHASE1_COMPLETION_REPORT.md",
+   "size": 7077,
+   "source_sha256": "5accbe5fb80ddf6c6175165e8e64f6dbc90910fce94890076dd29b1d3a842e56",
+   "sha256": "5accbe5fb80ddf6c6175165e8e64f6dbc90910fce94890076dd29b1d3a842e56"
+  },
+  {
+   "path": "string_world/PHYSICS_VALIDATION_REPORT.md",
+   "source_path": "string_world/PHYSICS_VALIDATION_REPORT.md",
+   "size": 7692,
+   "source_sha256": "c00c876bfef8c605a4e9ac4b4d6cffb0e714ef7a48fe38553ce0f9e5576bcb4d",
+   "sha256": "c00c876bfef8c605a4e9ac4b4d6cffb0e714ef7a48fe38553ce0f9e5576bcb4d"
+  },
+  {
+   "path": "string_world/README.md",
+   "source_path": "string_world/README.md",
+   "size": 5342,
+   "source_sha256": "333266da59ced1f804ca554e7bdd5652a1bae7b65378cf075ce3106163fc676d",
+   "sha256": "333266da59ced1f804ca554e7bdd5652a1bae7b65378cf075ce3106163fc676d"
+  },
+  {
+   "path": "string_world/requirements.txt",
+   "source_path": "string_world/requirements.txt",
+   "size": 945,
+   "source_sha256": "5a2b3d135469a8095ec568ffcc1439e2d8a8c699a5313df722c43b4d3a5b269f",
+   "sha256": "5a2b3d135469a8095ec568ffcc1439e2d8a8c699a5313df722c43b4d3a5b269f"
+  },
+  {
+   "path": "string_world/setup_mpi_gpu.bat",
+   "source_path": "string_world/setup_mpi_gpu.bat",
+   "size": 4593,
+   "source_sha256": "a42ee7a1225e8adcd6ff59576553ec3953ce8b3170d24a5fda6123f653d59218",
+   "sha256": "a42ee7a1225e8adcd6ff59576553ec3953ce8b3170d24a5fda6123f653d59218"
+  },
+  {
+   "path": "string_world/THESIS_WRITING_PLAN.md",
+   "source_path": "string_world/THESIS_WRITING_PLAN.md",
+   "size": 25948,
+   "source_sha256": "088736243ad2659b76b93bff678316475e31753075040625200673b41aa8d315",
+   "sha256": "088736243ad2659b76b93bff678316475e31753075040625200673b41aa8d315"
+  },
+  {
+   "path": "string_world/validation_report.md",
+   "source_path": "string_world/validation_report.md",
+   "size": 4962,
+   "source_sha256": "3a7130808ed44f8adbddb1f2ad0d299c0edbf3521dc54e658c45a651fe280908",
+   "sha256": "4346603db9a5eee3f2f98fe70794f50e055463a01a0a8627f3378cecb760c51c"
+  },
+  {
+   "path": "string_world/VISUALIZATION_MODULE.md",
+   "source_path": "string_world/VISUALIZATION_MODULE.md",
+   "size": 5931,
+   "source_sha256": "d4796cbc7d7f21059c477156a696d25c3f44858d44aa89a47373a65d8b42f651",
+   "sha256": "d4796cbc7d7f21059c477156a696d25c3f44858d44aa89a47373a65d8b42f651"
+  },
+  {
+   "path": "string_world/configs/config.yaml",
+   "source_path": "string_world/configs/config.yaml",
+   "size": 2179,
+   "source_sha256": "6d84d4875f526636f6e4e428d1d1a1af9b0a04b3286e80e8611823387c026850",
+   "sha256": "6d84d4875f526636f6e4e428d1d1a1af9b0a04b3286e80e8611823387c026850"
+  },
+  {
+   "path": "string_world/examples/advanced_experiments_implementation.py",
+   "source_path": "string_world/examples/advanced_experiments_implementation.py",
+   "size": 38157,
+   "source_sha256": "a3d225ecba841afceb24c0af3bc3a2558c95a920cc9e717d694860cec9a754ad",
+   "sha256": "a3d225ecba841afceb24c0af3bc3a2558c95a920cc9e717d694860cec9a754ad"
+  },
+  {
+   "path": "string_world/examples/ADVANCED_FEATURES_SUMMARY.md",
+   "source_path": "string_world/examples/ADVANCED_FEATURES_SUMMARY.md",
+   "size": 11036,
+   "source_sha256": "3639f61de3804ef082aa9082760ea0e844e2b967c1a1dde55be61be9b957e4a1",
+   "sha256": "3639f61de3804ef082aa9082760ea0e844e2b967c1a1dde55be61be9b957e4a1"
+  },
+  {
+   "path": "string_world/examples/advanced_physics_platform.py",
+   "source_path": "string_world/examples/advanced_physics_platform.py",
+   "size": 31379,
+   "source_sha256": "8756519ee63d15c453594d794dfd7d096709bd001a647a6e0fa947d8a888abc3",
+   "sha256": "8756519ee63d15c453594d794dfd7d096709bd001a647a6e0fa947d8a888abc3"
+  },
+  {
+   "path": "string_world/examples/automation_workflow.py",
+   "source_path": "string_world/examples/automation_workflow.py",
+   "size": 22079,
+   "source_sha256": "2de1f847d45b5fc7b4f9da3be16e274648493e2e0f95c33260baacb6f8533ee6",
+   "sha256": "2de1f847d45b5fc7b4f9da3be16e274648493e2e0f95c33260baacb6f8533ee6"
+  },
+  {
+   "path": "string_world/examples/basic_example.py",
+   "source_path": "string_world/examples/basic_example.py",
+   "size": 5315,
+   "source_sha256": "f12849fb8fcbca3d755231704520b0c1728eab5631e3b49eaf3a956866cb7d34",
+   "sha256": "f12849fb8fcbca3d755231704520b0c1728eab5631e3b49eaf3a956866cb7d34"
+  },
+  {
+   "path": "string_world/examples/bayesian_analysis.py",
+   "source_path": "string_world/examples/bayesian_analysis.py",
+   "size": 17520,
+   "source_sha256": "07f786fae8b77f2cf0ee235a0f25330ba9446cdc16086c7c5d355a6ec2ab1081",
+   "sha256": "07f786fae8b77f2cf0ee235a0f25330ba9446cdc16086c7c5d355a6ec2ab1081"
+  },
+  {
+   "path": "string_world/examples/comprehensive_test_suite.py",
+   "source_path": "string_world/examples/comprehensive_test_suite.py",
+   "size": 14485,
+   "source_sha256": "38c3c229fad24b8398b8e0580dda0fbe85bd87b0fbc18e5a2d44765949b03037",
+   "sha256": "38c3c229fad24b8398b8e0580dda0fbe85bd87b0fbc18e5a2d44765949b03037"
+  },
+  {
+   "path": "string_world/examples/cpc_2027_experiments.py",
+   "source_path": "string_world/examples/cpc_2027_experiments.py",
+   "size": 19470,
+   "source_sha256": "2058ea827f3db38a33fe66d2edd74dedc8438ebe154ddfad3a24b71e4cd04687",
+   "sha256": "2058ea827f3db38a33fe66d2edd74dedc8438ebe154ddfad3a24b71e4cd04687"
+  },
+  {
+   "path": "string_world/examples/demo_advanced_physics.py",
+   "source_path": "string_world/examples/demo_advanced_physics.py",
+   "size": 8243,
+   "source_sha256": "7f90e2d719f82416b29fe8b27a80477f4663af12cd702d819a7299a9c7c6756a",
+   "sha256": "7f90e2d719f82416b29fe8b27a80477f4663af12cd702d819a7299a9c7c6756a"
+  },
+  {
+   "path": "string_world/examples/demo_all_advanced_features.py",
+   "source_path": "string_world/examples/demo_all_advanced_features.py",
+   "size": 8171,
+   "source_sha256": "df40a15a2e3d37ca26475843b4e86d2df84805d16927e879d0343459063417e6",
+   "sha256": "df40a15a2e3d37ca26475843b4e86d2df84805d16927e879d0343459063417e6"
+  },
+  {
+   "path": "string_world/examples/demo_v2.1_improvements.py",
+   "source_path": "string_world/examples/demo_v2.1_improvements.py",
+   "size": 8303,
+   "source_sha256": "b3a99cc91452db2c8903809d2104ced98918d1648ae70917eba7facf9f7746c0",
+   "sha256": "b3a99cc91452db2c8903809d2104ced98918d1648ae70917eba7facf9f7746c0"
+  },
+  {
+   "path": "string_world/examples/demo_workflow.json",
+   "source_path": "string_world/examples/demo_workflow.json",
+   "size": 822,
+   "source_sha256": "d7af0b89349d1e25fcd97e7faecb01ac27799661b20cf3fa2930bdf19d8e4d0f",
+   "sha256": "3cc0ebe9695faeebcdf652ddbd98239258f4509d8e1f1353765a9b87107902f3"
+  },
+  {
+   "path": "string_world/examples/demo_workflow.yaml",
+   "source_path": "string_world/examples/demo_workflow.yaml",
+   "size": 568,
+   "source_sha256": "50e349f693649e41243a48e77689cd22be97c108a86a05ad787c6ca578f445a5",
+   "sha256": "2db150218cff8310785d81721069b44ffdb19e2c4d301e1a7404dd320c456c9a"
+  },
+  {
+   "path": "string_world/examples/experimental_data_comparison.py",
+   "source_path": "string_world/examples/experimental_data_comparison.py",
+   "size": 25159,
+   "source_sha256": "b62e151585e93ad9fee77567dd108aea499254c0b1a7d4baedee7f0788961bc2",
+   "sha256": "b62e151585e93ad9fee77567dd108aea499254c0b1a7d4baedee7f0788961bc2"
+  },
+  {
+   "path": "string_world/examples/external_tools_integration.py",
+   "source_path": "string_world/examples/external_tools_integration.py",
+   "size": 19455,
+   "source_sha256": "1b1fb2b0563ae1a9889a95ddbe650c5a70c1c631d7daf747c3c889e36a873383",
+   "sha256": "1b1fb2b0563ae1a9889a95ddbe650c5a70c1c631d7daf747c3c889e36a873383"
+  },
+  {
+   "path": "string_world/examples/gpu_acceleration_enhanced.py",
+   "source_path": "string_world/examples/gpu_acceleration_enhanced.py",
+   "size": 21586,
+   "source_sha256": "aa792c61fdb439f154518a79f63508464fc8918f70db1816cd6455b036187f24",
+   "sha256": "aa792c61fdb439f154518a79f63508464fc8918f70db1816cd6455b036187f24"
+  },
+  {
+   "path": "string_world/examples/gpu_acceleration_module.py",
+   "source_path": "string_world/examples/gpu_acceleration_module.py",
+   "size": 19523,
+   "source_sha256": "4b19185478e0c8b917fa06fad9cc1de17eb4b7f190ede8e6d7383ed82943a7f7",
+   "sha256": "4b19185478e0c8b917fa06fad9cc1de17eb4b7f190ede8e6d7383ed82943a7f7"
+  },
+  {
+   "path": "string_world/examples/gpu_setup_checker.py",
+   "source_path": "string_world/examples/gpu_setup_checker.py",
+   "size": 9724,
+   "source_sha256": "4f0cc1471885b64f9e83d0afb134c1fda9cc64d40b9f11c9da311e36dff6e409",
+   "sha256": "4f0cc1471885b64f9e83d0afb134c1fda9cc64d40b9f11c9da311e36dff6e409"
+  },
+  {
+   "path": "string_world/examples/IMPROVEMENTS_v2.1.md",
+   "source_path": "string_world/examples/IMPROVEMENTS_v2.1.md",
+   "size": 13971,
+   "source_sha256": "96cc4142caee7616d7d985ab4c67ba6aefcf3817ffd94265e252870b6eb9533f",
+   "sha256": "96cc4142caee7616d7d985ab4c67ba6aefcf3817ffd94265e252870b6eb9533f"
+  },
+  {
+   "path": "string_world/examples/IMPROVEMENTS_v2.2.md",
+   "source_path": "string_world/examples/IMPROVEMENTS_v2.2.md",
+   "size": 10189,
+   "source_sha256": "e66e710a6546b981f8a19355c49484f64abd3b37af9d05c109875ad28fda0164",
+   "sha256": "e66e710a6546b981f8a19355c49484f64abd3b37af9d05c109875ad28fda0164"
+  },
+  {
+   "path": "string_world/examples/ml_integration_wavelm.py",
+   "source_path": "string_world/examples/ml_integration_wavelm.py",
+   "size": 15704,
+   "source_sha256": "bbc817f5888872e5d6daa4d1f73738faae0915f92eff50c0a2f0a8bd52785fb3",
+   "sha256": "bbc817f5888872e5d6daa4d1f73738faae0915f92eff50c0a2f0a8bd52785fb3"
+  },
+  {
+   "path": "string_world/examples/mpi_parallel_computing.py",
+   "source_path": "string_world/examples/mpi_parallel_computing.py",
+   "size": 18389,
+   "source_sha256": "c4e8f9a54f0e6ced5fd1c1f72bf6b88ab0bb6069bd0201fd50b7a5a878fe55be",
+   "sha256": "c4e8f9a54f0e6ced5fd1c1f72bf6b88ab0bb6069bd0201fd50b7a5a878fe55be"
+  },
+  {
+   "path": "string_world/examples/new_physics_modules.py",
+   "source_path": "string_world/examples/new_physics_modules.py",
+   "size": 22091,
+   "source_sha256": "224d926497f32f18c6c5c338672b1db74fdb9e1b5975c677ec34895f7415d492",
+   "sha256": "224d926497f32f18c6c5c338672b1db74fdb9e1b5975c677ec34895f7415d492"
+  },
+  {
+   "path": "string_world/examples/OBJECTIVE_EVALUATION.md",
+   "source_path": "string_world/examples/OBJECTIVE_EVALUATION.md",
+   "size": 14382,
+   "source_sha256": "903412700cc5bdb314ddecf33f12adfcbd24a516f99e5291f26b1b8439c3c3b4",
+   "sha256": "903412700cc5bdb314ddecf33f12adfcbd24a516f99e5291f26b1b8439c3c3b4"
+  },
+  {
+   "path": "string_world/examples/parallel_workflow_executor.py",
+   "source_path": "string_world/examples/parallel_workflow_executor.py",
+   "size": 14358,
+   "source_sha256": "3073a82364758200cb099491fdb53a21e68dd25d93e8dd10d951a6ecef4f31ab",
+   "sha256": "3073a82364758200cb099491fdb53a21e68dd25d93e8dd10d951a6ecef4f31ab"
+  },
+  {
+   "path": "string_world/examples/performance_optimization.py",
+   "source_path": "string_world/examples/performance_optimization.py",
+   "size": 23478,
+   "source_sha256": "18a352fd06ebe9a404d43b8e9f91e06d819c14370dc8edcc34c33354f5ef950b",
+   "sha256": "18a352fd06ebe9a404d43b8e9f91e06d819c14370dc8edcc34c33354f5ef950b"
+  },
+  {
+   "path": "string_world/examples/physics_validation.py",
+   "source_path": "string_world/examples/physics_validation.py",
+   "size": 21149,
+   "source_sha256": "cc26f69fa9f5e101cc6ef6519390d8a4b60cc225229e685b33e9811ecb613b89",
+   "sha256": "cc26f69fa9f5e101cc6ef6519390d8a4b60cc225229e685b33e9811ecb613b89"
+  },
+  {
+   "path": "string_world/examples/platform_benchmarks.md",
+   "source_path": "string_world/examples/platform_benchmarks.md",
+   "size": 5680,
+   "source_sha256": "0d9f8124ae3fdee9eb7d3456879a58e60da56acb09b6c5f21d52a4218cd82c8f",
+   "sha256": "0d9f8124ae3fdee9eb7d3456879a58e60da56acb09b6c5f21d52a4218cd82c8f"
+  },
+  {
+   "path": "string_world/examples/PLATFORM_SUMMARY.md",
+   "source_path": "string_world/examples/PLATFORM_SUMMARY.md",
+   "size": 8933,
+   "source_sha256": "bf10a155136b7abacc35633d8157b8ea2262aec90c958c95ede6d30c8b6f313c",
+   "sha256": "bf10a155136b7abacc35633d8157b8ea2262aec90c958c95ede6d30c8b6f313c"
+  },
+  {
+   "path": "string_world/examples/qcd_holographic_experiments.py",
+   "source_path": "string_world/examples/qcd_holographic_experiments.py",
+   "size": 35687,
+   "source_sha256": "3fe508a7569f11fc699a035d2da9919be2fdccfb124ea66f3b5d381d398041f5",
+   "sha256": "3fe508a7569f11fc699a035d2da9919be2fdccfb124ea66f3b5d381d398041f5"
+  },
+  {
+   "path": "string_world/examples/QCD_HOLOGRAPHIC_EXPERIMENT_REPORT.md",
+   "source_path": "string_world/examples/QCD_HOLOGRAPHIC_EXPERIMENT_REPORT.md",
+   "size": 13438,
+   "source_sha256": "48837468a907804ea15714cc9843f9ebbfd83dab203d0be5520bc370bbe4d241",
+   "sha256": "48837468a907804ea15714cc9843f9ebbfd83dab203d0be5520bc370bbe4d241"
+  },
+  {
+   "path": "string_world/examples/quantum_computing_integration.py",
+   "source_path": "string_world/examples/quantum_computing_integration.py",
+   "size": 22009,
+   "source_sha256": "639b9b3f91a5f0269590bebb5bcf309ffe18e0b45b5fea653d06e259872463e0",
+   "sha256": "639b9b3f91a5f0269590bebb5bcf309ffe18e0b45b5fea653d06e259872463e0"
+  },
+  {
+   "path": "string_world/examples/quantum_noise_models.py",
+   "source_path": "string_world/examples/quantum_noise_models.py",
+   "size": 23518,
+   "source_sha256": "28f602f35525292ef15a0e15ab2d94dd3c3bb96eb098f1070412ff3bdfb185bb",
+   "sha256": "28f602f35525292ef15a0e15ab2d94dd3c3bb96eb098f1070412ff3bdfb185bb"
+  },
+  {
+   "path": "string_world/examples/quick_install_guide.py",
+   "source_path": "string_world/examples/quick_install_guide.py",
+   "size": 2492,
+   "source_sha256": "5c163d120ee28b967c3e479734ec214b24cb1c1337ef496d45d0e93a5394881b",
+   "sha256": "5c163d120ee28b967c3e479734ec214b24cb1c1337ef496d45d0e93a5394881b"
+  },
+  {
+   "path": "string_world/examples/QUICK_START.md",
+   "source_path": "string_world/examples/QUICK_START.md",
+   "size": 8561,
+   "source_sha256": "176ea61eb98e2e508aad67ddf05bf02126516621fb2e176e2e1fe20bcab08402",
+   "sha256": "176ea61eb98e2e508aad67ddf05bf02126516621fb2e176e2e1fe20bcab08402"
+  },
+  {
+   "path": "string_world/examples/README_advanced_physics.md",
+   "source_path": "string_world/examples/README_advanced_physics.md",
+   "size": 10805,
+   "source_sha256": "19b6c184c565ea751241edc0358a9f2b5b9cd628adc117affec582524bf54feb",
+   "sha256": "19b6c184c565ea751241edc0358a9f2b5b9cd628adc117affec582524bf54feb"
+  },
+  {
+   "path": "string_world/examples/scientific_data_api.py",
+   "source_path": "string_world/examples/scientific_data_api.py",
+   "size": 23080,
+   "source_sha256": "c61dd2082386eb13185b88f089a144f776db6c4ea167c52a63cd6805bda66bf0",
+   "sha256": "c61dd2082386eb13185b88f089a144f776db6c4ea167c52a63cd6805bda66bf0"
+  },
+  {
+   "path": "string_world/examples/symbolic_computing_interface.py",
+   "source_path": "string_world/examples/symbolic_computing_interface.py",
+   "size": 18124,
+   "source_sha256": "473222ae4fbf90d1ee48268467ace577debc8a159fb64722099c8bd01b112a67",
+   "sha256": "473222ae4fbf90d1ee48268467ace577debc8a159fb64722099c8bd01b112a67"
+  },
+  {
+   "path": "string_world/examples/tensor_calculus_complete.py",
+   "source_path": "string_world/examples/tensor_calculus_complete.py",
+   "size": 18500,
+   "source_sha256": "acf94032ba0dcd40c7fd7dc1d376fa68f8bd32abba48a51e3b0a400897feefb3",
+   "sha256": "acf94032ba0dcd40c7fd7dc1d376fa68f8bd32abba48a51e3b0a400897feefb3"
+  },
+  {
+   "path": "string_world/examples/test_advanced_physics_platform.py",
+   "source_path": "string_world/examples/test_advanced_physics_platform.py",
+   "size": 12385,
+   "source_sha256": "3b64a38758d2a824921139f771ac5e7869f9eac226634810b61b129128b48620",
+   "sha256": "3b64a38758d2a824921139f771ac5e7869f9eac226634810b61b129128b48620"
+  },
+  {
+   "path": "string_world/examples/test_all_modules.py",
+   "source_path": "string_world/examples/test_all_modules.py",
+   "size": 9187,
+   "source_sha256": "efab2ce747a44f57b828902514660b17752a2eb7f3b968e6692e5a7c02c4832a",
+   "sha256": "efab2ce747a44f57b828902514660b17752a2eb7f3b968e6692e5a7c02c4832a"
+  },
+  {
+   "path": "string_world/examples/test_calabi_yau.py",
+   "source_path": "string_world/examples/test_calabi_yau.py",
+   "size": 8976,
+   "source_sha256": "8573a29afec69d12fcadffd5e554f2b5a3f80c0c4814ae9f6516d05f6f46a1ab",
+   "sha256": "8573a29afec69d12fcadffd5e554f2b5a3f80c0c4814ae9f6516d05f6f46a1ab"
+  },
+  {
+   "path": "string_world/examples/test_compactification.py",
+   "source_path": "string_world/examples/test_compactification.py",
+   "size": 5711,
+   "source_sha256": "bde29eae33c63ce4e0bbe5a2ada82ac1efd7f44df80b87aae39246186b9e7f8b",
+   "sha256": "bde29eae33c63ce4e0bbe5a2ada82ac1efd7f44df80b87aae39246186b9e7f8b"
+  },
+  {
+   "path": "string_world/examples/test_differential_geometry.py",
+   "source_path": "string_world/examples/test_differential_geometry.py",
+   "size": 10785,
+   "source_sha256": "9955e66e1406e45cc1c11fbff783d912fe7e956eee54eb8c5465e0c643cf22b7",
+   "sha256": "9955e66e1406e45cc1c11fbff783d912fe7e956eee54eb8c5465e0c643cf22b7"
+  },
+  {
+   "path": "string_world/examples/test_dimensional_reduction.py",
+   "source_path": "string_world/examples/test_dimensional_reduction.py",
+   "size": 6200,
+   "source_sha256": "62ced6008115b0216ea2b4eaf1c1d1e822ba49314ddd1a189d2e25eb04a30104",
+   "sha256": "62ced6008115b0216ea2b4eaf1c1d1e822ba49314ddd1a189d2e25eb04a30104"
+  },
+  {
+   "path": "string_world/examples/test_integration.py",
+   "source_path": "string_world/examples/test_integration.py",
+   "size": 7211,
+   "source_sha256": "7c6487667bda1201c28c8f2de67a0b456226cbc1d50d32839661f59b30caf43b",
+   "sha256": "7c6487667bda1201c28c8f2de67a0b456226cbc1d50d32839661f59b30caf43b"
+  },
+  {
+   "path": "string_world/examples/test_m_theory.py",
+   "source_path": "string_world/examples/test_m_theory.py",
+   "size": 9905,
+   "source_sha256": "5bf503f1622ad7bfc9ccb736f98e16d0cd3e6050d4bab139c2550575858b9279",
+   "sha256": "5bf503f1622ad7bfc9ccb736f98e16d0cd3e6050d4bab139c2550575858b9279"
+  },
+  {
+   "path": "string_world/examples/test_new_modules.py",
+   "source_path": "string_world/examples/test_new_modules.py",
+   "size": 7390,
+   "source_sha256": "a540574dca66c44ceeecfde4878a0e1a5310da1173e76a5894b04f29db509e3e",
+   "sha256": "a540574dca66c44ceeecfde4878a0e1a5310da1173e76a5894b04f29db509e3e"
+  },
+  {
+   "path": "string_world/examples/test_physics_validation.py",
+   "source_path": "string_world/examples/test_physics_validation.py",
+   "size": 10054,
+   "source_sha256": "cb8e0ff4592c738411016eed9803b0dceaba2029f2e0770f84f90e73b611159c",
+   "sha256": "cb8e0ff4592c738411016eed9803b0dceaba2029f2e0770f84f90e73b611159c"
+  },
+  {
+   "path": "string_world/examples/test_string_theory.py",
+   "source_path": "string_world/examples/test_string_theory.py",
+   "size": 7701,
+   "source_sha256": "bb1c0f0d54e51cdf216968215534f7f0f4cc3a4b1b66022c07277702c8563b8f",
+   "sha256": "bb1c0f0d54e51cdf216968215534f7f0f4cc3a4b1b66022c07277702c8563b8f"
+  },
+  {
+   "path": "string_world/examples/test_tda_optimization.py",
+   "source_path": "string_world/examples/test_tda_optimization.py",
+   "size": 4975,
+   "source_sha256": "d6615c87e07a2029de7ca4f29f44d6a0e375b6006616aa2a105b8128d7b1616e",
+   "sha256": "d6615c87e07a2029de7ca4f29f44d6a0e375b6006616aa2a105b8128d7b1616e"
+  },
+  {
+   "path": "string_world/examples/test_visualization.py",
+   "source_path": "string_world/examples/test_visualization.py",
+   "size": 5158,
+   "source_sha256": "7c8f77f4dfcf24f1eb16027da1db71717bb40dbaaf58c53af6ceaf7b0a9ab771",
+   "sha256": "7c8f77f4dfcf24f1eb16027da1db71717bb40dbaaf58c53af6ceaf7b0a9ab771"
+  },
+  {
+   "path": "string_world/examples/verify_installation.py",
+   "source_path": "string_world/examples/verify_installation.py",
+   "size": 7769,
+   "source_sha256": "dfc9705b93f91007fa09cb1bf6b4bab594fcd9b4d5fe364b8753556a0f3fc1ef",
+   "sha256": "dfc9705b93f91007fa09cb1bf6b4bab594fcd9b4d5fe364b8753556a0f3fc1ef"
+  },
+  {
+   "path": "string_world/examples/workflow_persistence.py",
+   "source_path": "string_world/examples/workflow_persistence.py",
+   "size": 14224,
+   "source_sha256": "f7be437034a3380e30664491f9276d2181681a16d0779329ba4097c237e33388",
+   "sha256": "f7be437034a3380e30664491f9276d2181681a16d0779329ba4097c237e33388"
+  },
+  {
+   "path": "string_world/examples/data_cache/pdg_rho_dataset.json",
+   "source_path": "string_world/examples/data_cache/pdg_rho_dataset.json",
+   "size": 2535,
+   "source_sha256": "d68bb3f1911542224a3b72f488b81c44a8a7573ab77571f66e6c90185efc0e59",
+   "sha256": "d68bb3f1911542224a3b72f488b81c44a8a7573ab77571f66e6c90185efc0e59"
+  },
+  {
+   "path": "string_world/examples/output/cpc_2027/cpc_2027_results.json",
+   "source_path": "string_world/examples/output/cpc_2027/cpc_2027_results.json",
+   "size": 8451,
+   "source_sha256": "72efb54bd4fea27ac99e0619ec41b77cdb678c16d9c72560281e2227476f3fea",
+   "sha256": "20199f22dd61d2c927908239ef9e80a20e12a5a537f49018997c07e0d4ac7b3e"
+  },
+  {
+   "path": "string_world/examples/output/cpc_2027/results_summary.md",
+   "source_path": "string_world/examples/output/cpc_2027/results_summary.md",
+   "size": 2176,
+   "source_sha256": "672394e595458ce6002cefb5977fc5bfc2d0b9f4df0ff10728c01566566f2137",
+   "sha256": "97c77a1fec76dbb3388304e92695e2c1fcef30c2114548c5ea0efc1fe2c84723"
+  },
+  {
+   "path": "string_world/examples/workflow_templates/batch_processing.meta.json",
+   "source_path": "string_world/examples/workflow_templates/batch_processing.meta.json",
+   "size": 136,
+   "source_sha256": "006cdae117b3cf4c1133be517eadb065270145bffca627a1fcd0fbfe1c0b8f9d",
+   "sha256": "6ea67746fb0003c141ddd9c7b9671471b1f83d7aef704c95c0c3c806422ad8b5"
+  },
+  {
+   "path": "string_world/examples/workflow_templates/batch_processing.yaml",
+   "source_path": "string_world/examples/workflow_templates/batch_processing.yaml",
+   "size": 684,
+   "source_sha256": "cb8dccae6557632d909796ca16e8eb8369bd7f9f2aef3c4724b392bb1c7d40d3",
+   "sha256": "d747befa6054716723c3a96958758c1a1588a70b06dbf93a575a43e778f7b7be"
+  },
+  {
+   "path": "string_world/examples/workflow_versions/demo_workflow_initial.meta.json",
+   "source_path": "string_world/examples/workflow_versions/demo_workflow_initial.meta.json",
+   "size": 220,
+   "source_sha256": "d7952cff6aa06e89ddb08be0737b8885ba9cb5c66d60de3d2c4535781f928ee6",
+   "sha256": "e444130a07c42d1e9c0df920ec4c8143a7ed3708665a4bdae384902bb7d1e0c8"
+  },
+  {
+   "path": "string_world/examples/workflow_versions/demo_workflow_initial.yaml",
+   "source_path": "string_world/examples/workflow_versions/demo_workflow_initial.yaml",
+   "size": 568,
+   "source_sha256": "0bd03f00ad506a4797eb5dbd095b1bce137e64fae8c3ef90ad95d87979b2c5ac",
+   "sha256": "f55c5de4861fb3c20d01bfb7cf89e985abaedceb24b0000b8f39686e4b17130d"
+  },
+  {
+   "path": "string_world/examples/workflow_versions/demo_workflow_updated.meta.json",
+   "source_path": "string_world/examples/workflow_versions/demo_workflow_updated.meta.json",
+   "size": 220,
+   "source_sha256": "d35499490d3f2d16c237ba69c82f4e9f8a822e3d73171617dda03cdd475e41bf",
+   "sha256": "4ffa6fc3c91e3b2a8733d598874ab7bddc430d97b3b474c6d8f897f4df895c2a"
+  },
+  {
+   "path": "string_world/examples/workflow_versions/demo_workflow_updated.yaml",
+   "source_path": "string_world/examples/workflow_versions/demo_workflow_updated.yaml",
+   "size": 684,
+   "source_sha256": "9ad88590992021b5d6e2ed27d4efb3d99ff6d1bb74075de6d39725a43fe463d2",
+   "sha256": "6866f9f69c6c98881015e393d5b1522dfb2d553d8becd73b8b0c148c6067bf0d"
+  },
+  {
+   "path": "string_world/spec/calabi_yau_model_spec.md",
+   "source_path": "string_world/spec/calabi_yau_model_spec.md",
+   "size": 9011,
+   "source_sha256": "b6c0b69756b63f7d091cd0c9f5f9172ecda95062e0031c1be30cc4f130e6c37b",
+   "sha256": "b6c0b69756b63f7d091cd0c9f5f9172ecda95062e0031c1be30cc4f130e6c37b"
+  },
+  {
+   "path": "string_world/spec/checklist.md",
+   "source_path": "string_world/spec/checklist.md",
+   "size": 7810,
+   "source_sha256": "17e8977389ef70f2046b448dd78f715a589f23d268a832efe4088478c9c17e6f",
+   "sha256": "17e8977389ef70f2046b448dd78f715a589f23d268a832efe4088478c9c17e6f"
+  },
+  {
+   "path": "string_world/spec/PROJECT_SUMMARY.md",
+   "source_path": "string_world/spec/PROJECT_SUMMARY.md",
+   "size": 8233,
+   "source_sha256": "91c7ae7d18bcfd2660fc8975a45f5b00d4dce8652774e3f0332e7f168f6fe12c",
+   "sha256": "91c7ae7d18bcfd2660fc8975a45f5b00d4dce8652774e3f0332e7f168f6fe12c"
+  },
+  {
+   "path": "string_world/spec/tasks_breakdown.md",
+   "source_path": "string_world/spec/tasks_breakdown.md",
+   "size": 8308,
+   "source_sha256": "79890848a3d68f4f46a34483c64a443121e55158af7dba5487afb5e08d5dc0d0",
+   "sha256": "79890848a3d68f4f46a34483c64a443121e55158af7dba5487afb5e08d5dc0d0"
+  },
+  {
+   "path": "string_world/src/calabi_yau/cy_manifold.py",
+   "source_path": "string_world/src/calabi_yau/cy_manifold.py",
+   "size": 9519,
+   "source_sha256": "6d3d9e13c65f23bd30c77d720225c600c16483c43732a7b07e36979ef5de539a",
+   "sha256": "6d3d9e13c65f23bd30c77d720225c600c16483c43732a7b07e36979ef5de539a"
+  },
+  {
+   "path": "string_world/src/calabi_yau/mirror_symmetry.py",
+   "source_path": "string_world/src/calabi_yau/mirror_symmetry.py",
+   "size": 9509,
+   "source_sha256": "c5a5902a6ec678024620cb1b1711cc93b5f99093512f637750fbc14aab632a0d",
+   "sha256": "c5a5902a6ec678024620cb1b1711cc93b5f99093512f637750fbc14aab632a0d"
+  },
+  {
+   "path": "string_world/src/calabi_yau/quintic_threefold.py",
+   "source_path": "string_world/src/calabi_yau/quintic_threefold.py",
+   "size": 9754,
+   "source_sha256": "e00496723e1d16840692fd7fa9ac3d5d968d171f262a3af4f869f5c81f9818fb",
+   "sha256": "e00496723e1d16840692fd7fa9ac3d5d968d171f262a3af4f869f5c81f9818fb"
+  },
+  {
+   "path": "string_world/src/calabi_yau/topology.py",
+   "source_path": "string_world/src/calabi_yau/topology.py",
+   "size": 10938,
+   "source_sha256": "1b8891ac59eff4e51983daae7d22d331ae8532862606691922bf130814888436",
+   "sha256": "1b8891ac59eff4e51983daae7d22d331ae8532862606691922bf130814888436"
+  },
+  {
+   "path": "string_world/src/calabi_yau/__init__.py",
+   "source_path": "string_world/src/calabi_yau/__init__.py",
+   "size": 1015,
+   "source_sha256": "c9785cc325a1463f8e7ac022972ab0f1f695fbe94dac9797f518b8e5ff8a43c7",
+   "sha256": "c9785cc325a1463f8e7ac022972ab0f1f695fbe94dac9797f518b8e5ff8a43c7"
+  },
+  {
+   "path": "string_world/src/chaos/chaos_control.py",
+   "source_path": "string_world/src/chaos/chaos_control.py",
+   "size": 23457,
+   "source_sha256": "c147d279a7c1a6a5d50dcc9ab8ad4b7ce8a7956e96ec4db8c92278314e5f716f",
+   "sha256": "c147d279a7c1a6a5d50dcc9ab8ad4b7ce8a7956e96ec4db8c92278314e5f716f"
+  },
+  {
+   "path": "string_world/src/chaos/__init__.py",
+   "source_path": "string_world/src/chaos/__init__.py",
+   "size": 509,
+   "source_sha256": "e5eeec29c87d6519f3f9fbb10b8dec1ef9d1e23852f8fe11ca0f3e88d113e5aa",
+   "sha256": "e5eeec29c87d6519f3f9fbb10b8dec1ef9d1e23852f8fe11ca0f3e88d113e5aa"
+  },
+  {
+   "path": "string_world/src/comm/optical_comm.py",
+   "source_path": "string_world/src/comm/optical_comm.py",
+   "size": 21853,
+   "source_sha256": "6a8b8d761eebea4d6b32008683abaeb4e15fd39c8493b65cbde243d5d1b1193e",
+   "sha256": "6a8b8d761eebea4d6b32008683abaeb4e15fd39c8493b65cbde243d5d1b1193e"
+  },
+  {
+   "path": "string_world/src/comm/__init__.py",
+   "source_path": "string_world/src/comm/__init__.py",
+   "size": 479,
+   "source_sha256": "778d4b9ad8e09f9bb10240b695cdff8d6b1f07a909996ae74ab86049060bfb18",
+   "sha256": "778d4b9ad8e09f9bb10240b695cdff8d6b1f07a909996ae74ab86049060bfb18"
+  },
+  {
+   "path": "string_world/src/compactification/flux_compactification.py",
+   "source_path": "string_world/src/compactification/flux_compactification.py",
+   "size": 8529,
+   "source_sha256": "d775ce2d79f10202e7f86bdd2e16407f59cb5774a0180d614fe5bdb0e409bddf",
+   "sha256": "d775ce2d79f10202e7f86bdd2e16407f59cb5774a0180d614fe5bdb0e409bddf"
+  },
+  {
+   "path": "string_world/src/compactification/moduli_space.py",
+   "source_path": "string_world/src/compactification/moduli_space.py",
+   "size": 12037,
+   "source_sha256": "4e892e4a8cd1c3c3fd5d92896af83b2001d007ec0715d93759420ea18d495200",
+   "sha256": "4e892e4a8cd1c3c3fd5d92896af83b2001d007ec0715d93759420ea18d495200"
+  },
+  {
+   "path": "string_world/src/compactification/ricci_flat.py",
+   "source_path": "string_world/src/compactification/ricci_flat.py",
+   "size": 14254,
+   "source_sha256": "e85605afeabff54c90095c32fd5cd8b0a3f50a271592f0283dd0a80b0fd37566",
+   "sha256": "e85605afeabff54c90095c32fd5cd8b0a3f50a271592f0283dd0a80b0fd37566"
+  },
+  {
+   "path": "string_world/src/compactification/stability.py",
+   "source_path": "string_world/src/compactification/stability.py",
+   "size": 12304,
+   "source_sha256": "2f7b604807c2c3cb0578a98ce26fe67d3dfc4bb438966668d9c46f65c56a8247",
+   "sha256": "2f7b604807c2c3cb0578a98ce26fe67d3dfc4bb438966668d9c46f65c56a8247"
+  },
+  {
+   "path": "string_world/src/compactification/__init__.py",
+   "source_path": "string_world/src/compactification/__init__.py",
+   "size": 1215,
+   "source_sha256": "d9ebe5b1ababcc319183c7e181b95792e942cae9163c3683aad12ebaf347f86c",
+   "sha256": "d9ebe5b1ababcc319183c7e181b95792e942cae9163c3683aad12ebaf347f86c"
+  },
+  {
+   "path": "string_world/src/core/data_structures.py",
+   "source_path": "string_world/src/core/data_structures.py",
+   "size": 14640,
+   "source_sha256": "6e61d16383234846aca32c63b0fa8b4746740348f244e5bdbb47c671ea4f08b0",
+   "sha256": "6e61d16383234846aca32c63b0fa8b4746740348f244e5bdbb47c671ea4f08b0"
+  },
+  {
+   "path": "string_world/src/core/__init__.py",
+   "source_path": "string_world/src/core/__init__.py",
+   "size": 448,
+   "source_sha256": "f0b6c937a7544c5e5653a2448cfc24144bf7f6d1a9ee9614cd927ebdda4bc4e0",
+   "sha256": "f0b6c937a7544c5e5653a2448cfc24144bf7f6d1a9ee9614cd927ebdda4bc4e0"
+  },
+  {
+   "path": "string_world/src/differential_geometry/covariant_derivative.py",
+   "source_path": "string_world/src/differential_geometry/covariant_derivative.py",
+   "size": 12926,
+   "source_sha256": "707d59b13b52e136a4ad33a4d9777d50b9bce9ecd0b0c615b05a5504896b2367",
+   "sha256": "707d59b13b52e136a4ad33a4d9777d50b9bce9ecd0b0c615b05a5504896b2367"
+  },
+  {
+   "path": "string_world/src/differential_geometry/forms.py",
+   "source_path": "string_world/src/differential_geometry/forms.py",
+   "size": 14935,
+   "source_sha256": "47b024e48a20f108c62854c94e61d651b433f015f7d5a6e2e23671c474532e50",
+   "sha256": "47b024e48a20f108c62854c94e61d651b433f015f7d5a6e2e23671c474532e50"
+  },
+  {
+   "path": "string_world/src/differential_geometry/tensors.py",
+   "source_path": "string_world/src/differential_geometry/tensors.py",
+   "size": 15947,
+   "source_sha256": "728c1bfcb4a7131ce9adfcee6ccabb155c16a1f5ad113fe6b2b76e78a633b07f",
+   "sha256": "728c1bfcb4a7131ce9adfcee6ccabb155c16a1f5ad113fe6b2b76e78a633b07f"
+  },
+  {
+   "path": "string_world/src/differential_geometry/__init__.py",
+   "source_path": "string_world/src/differential_geometry/__init__.py",
+   "size": 884,
+   "source_sha256": "754b9ffe70ce7ce9bdd064e57aeeed3534e8e661e20f6b40c5a058adf7599945",
+   "sha256": "754b9ffe70ce7ce9bdd064e57aeeed3534e8e661e20f6b40c5a058adf7599945"
+  },
+  {
+   "path": "string_world/src/dimensional_reduction/effective_action.py",
+   "source_path": "string_world/src/dimensional_reduction/effective_action.py",
+   "size": 13281,
+   "source_sha256": "4e77fd21ab829923fd46a8618901226eb33cbd40f3c312215759e06df724c98e",
+   "sha256": "4e77fd21ab829923fd46a8618901226eb33cbd40f3c312215759e06df724c98e"
+  },
+  {
+   "path": "string_world/src/dimensional_reduction/kk_theory.py",
+   "source_path": "string_world/src/dimensional_reduction/kk_theory.py",
+   "size": 11882,
+   "source_sha256": "c45be89ecabc4e7a0a8e7d72c72d737dc83a6ee5e9e3ac1394da2f8c43d08f74",
+   "sha256": "c45be89ecabc4e7a0a8e7d72c72d737dc83a6ee5e9e3ac1394da2f8c43d08f74"
+  },
+  {
+   "path": "string_world/src/dimensional_reduction/particle_spectrum.py",
+   "source_path": "string_world/src/dimensional_reduction/particle_spectrum.py",
+   "size": 13229,
+   "source_sha256": "33d9c03efb4163a9499f85c6638e31ba04c2a8508bd3d69573918c4e042a34f6",
+   "sha256": "33d9c03efb4163a9499f85c6638e31ba04c2a8508bd3d69573918c4e042a34f6"
+  },
+  {
+   "path": "string_world/src/dimensional_reduction/__init__.py",
+   "source_path": "string_world/src/dimensional_reduction/__init__.py",
+   "size": 847,
+   "source_sha256": "90369cf6d610bae57db1f64a0866e2147611a8b5ac877451e5ab1af4ef05d77a",
+   "sha256": "90369cf6d610bae57db1f64a0866e2147611a8b5ac877451e5ab1af4ef05d77a"
+  },
+  {
+   "path": "string_world/src/integration/system_integrator.py",
+   "source_path": "string_world/src/integration/system_integrator.py",
+   "size": 18860,
+   "source_sha256": "03c4fe47df0260cd58d09616fea64407ba43cb287e471442a1071c4368f030b5",
+   "sha256": "03c4fe47df0260cd58d09616fea64407ba43cb287e471442a1071c4368f030b5"
+  },
+  {
+   "path": "string_world/src/integration/__init__.py",
+   "source_path": "string_world/src/integration/__init__.py",
+   "size": 465,
+   "source_sha256": "38e6939836f19b4ef9f435d890b86d8b3f801ae5c6bbe85f17e0ca15e34750d2",
+   "sha256": "38e6939836f19b4ef9f435d890b86d8b3f801ae5c6bbe85f17e0ca15e34750d2"
+  },
+  {
+   "path": "string_world/src/m_theory/brane.py",
+   "source_path": "string_world/src/m_theory/brane.py",
+   "size": 12376,
+   "source_sha256": "8ff1bf4122ee80f1ff9916dadbc9a190aa2e2e0a740795fc00d6c9605e24d2e7",
+   "sha256": "8ff1bf4122ee80f1ff9916dadbc9a190aa2e2e0a740795fc00d6c9605e24d2e7"
+  },
+  {
+   "path": "string_world/src/m_theory/duality.py",
+   "source_path": "string_world/src/m_theory/duality.py",
+   "size": 13919,
+   "source_sha256": "510850978ef476ae7e9dc6b89330f6ba5e43cb39bc232c211186bde089e07962",
+   "sha256": "510850978ef476ae7e9dc6b89330f6ba5e43cb39bc232c211186bde089e07962"
+  },
+  {
+   "path": "string_world/src/m_theory/m_theory.py",
+   "source_path": "string_world/src/m_theory/m_theory.py",
+   "size": 14007,
+   "source_sha256": "4589d12a11f7aa2ab18c29e7505aecbff963919fcc4eb4f91a9f6c9cde54f44e",
+   "sha256": "4589d12a11f7aa2ab18c29e7505aecbff963919fcc4eb4f91a9f6c9cde54f44e"
+  },
+  {
+   "path": "string_world/src/m_theory/superalgebra.py",
+   "source_path": "string_world/src/m_theory/superalgebra.py",
+   "size": 11476,
+   "source_sha256": "dcd68371d3d355aea9ff7667a501c9915a3c70eb5b3687dc028d67eae3abbfb3",
+   "sha256": "dcd68371d3d355aea9ff7667a501c9915a3c70eb5b3687dc028d67eae3abbfb3"
+  },
+  {
+   "path": "string_world/src/m_theory/supergravity.py",
+   "source_path": "string_world/src/m_theory/supergravity.py",
+   "size": 11806,
+   "source_sha256": "0d14da2663004c0434499386483ca6dea6c3edb798c182cbaadf7e8b449052e0",
+   "sha256": "0d14da2663004c0434499386483ca6dea6c3edb798c182cbaadf7e8b449052e0"
+  },
+  {
+   "path": "string_world/src/m_theory/__init__.py",
+   "source_path": "string_world/src/m_theory/__init__.py",
+   "size": 1162,
+   "source_sha256": "403c8ce9f410ccdf3010afb1d6a0f75844a5f9042c0406c9871a292abfa1dc9e",
+   "sha256": "403c8ce9f410ccdf3010afb1d6a0f75844a5f9042c0406c9871a292abfa1dc9e"
+  },
+  {
+   "path": "string_world/src/phenomenology/analytic_derivations.py",
+   "source_path": "string_world/src/phenomenology/analytic_derivations.py",
+   "size": 10454,
+   "source_sha256": "e0f2bb45aa05234c5e4d93fb3b03fa083e812eb6c0be59c2b109f35c85b9701d",
+   "sha256": "e0f2bb45aa05234c5e4d93fb3b03fa083e812eb6c0be59c2b109f35c85b9701d"
+  },
+  {
+   "path": "string_world/src/phenomenology/bundle_construction.py",
+   "source_path": "string_world/src/phenomenology/bundle_construction.py",
+   "size": 40291,
+   "source_sha256": "5a030333dbb65990f4b9e449deffedda5a4aba57aaa77936b917cf173ff773bd",
+   "sha256": "5a030333dbb65990f4b9e449deffedda5a4aba57aaa77936b917cf173ff773bd"
+  },
+  {
+   "path": "string_world/src/phenomenology/cosmology.py",
+   "source_path": "string_world/src/phenomenology/cosmology.py",
+   "size": 22270,
+   "source_sha256": "04754ec0a3fa021ae27909555902c728370ce3cb6dbf4f018808b6b37199e850",
+   "sha256": "04754ec0a3fa021ae27909555902c728370ce3cb6dbf4f018808b6b37199e850"
+  },
+  {
+   "path": "string_world/src/phenomenology/duality_aware_tda.py",
+   "source_path": "string_world/src/phenomenology/duality_aware_tda.py",
+   "size": 12994,
+   "source_sha256": "0569f25a39ada9d3a13d773bea43f6ae289d52662d3544d917692c70df5f75ea",
+   "sha256": "0569f25a39ada9d3a13d773bea43f6ae289d52662d3544d917692c70df5f75ea"
+  },
+  {
+   "path": "string_world/src/phenomenology/experimental_predictions.py",
+   "source_path": "string_world/src/phenomenology/experimental_predictions.py",
+   "size": 20143,
+   "source_sha256": "4584c0beadf0f3ab4795f3e44eb403430ef6460bdf51d06c0dcccaacc696d2dc",
+   "sha256": "4584c0beadf0f3ab4795f3e44eb403430ef6460bdf51d06c0dcccaacc696d2dc"
+  },
+  {
+   "path": "string_world/src/phenomenology/particle_physics.py",
+   "source_path": "string_world/src/phenomenology/particle_physics.py",
+   "size": 23326,
+   "source_sha256": "e98e844c47b754e375fc78962e8a9324713976120e85a3227111e6cbc84b7187",
+   "sha256": "e98e844c47b754e375fc78962e8a9324713976120e85a3227111e6cbc84b7187"
+  },
+  {
+   "path": "string_world/src/phenomenology/test_phenomenology.py",
+   "source_path": "string_world/src/phenomenology/test_phenomenology.py",
+   "size": 14155,
+   "source_sha256": "366b7c9291b1fccd0d1419deddcfcdb1b81ad1194153d53bf3c20572132ab665",
+   "sha256": "366b7c9291b1fccd0d1419deddcfcdb1b81ad1194153d53bf3c20572132ab665"
+  },
+  {
+   "path": "string_world/src/phenomenology/__init__.py",
+   "source_path": "string_world/src/phenomenology/__init__.py",
+   "size": 1174,
+   "source_sha256": "d127b5d14d413eb34793470fb6619e862e35588edead485a0460327d5a191d83",
+   "sha256": "d127b5d14d413eb34793470fb6619e862e35588edead485a0460327d5a191d83"
+  },
+  {
+   "path": "string_world/src/projection/coordinate_transform.py",
+   "source_path": "string_world/src/projection/coordinate_transform.py",
+   "size": 15450,
+   "source_sha256": "2e22043f1c4f2f141b84b4ca0cdaebbb26a82f02e10d948b5775fb5a17f2a629",
+   "sha256": "2e22043f1c4f2f141b84b4ca0cdaebbb26a82f02e10d948b5775fb5a17f2a629"
+  },
+  {
+   "path": "string_world/src/projection/induced_geometry.py",
+   "source_path": "string_world/src/projection/induced_geometry.py",
+   "size": 19225,
+   "source_sha256": "d053fc7836c019618e951fe75640c2b3a69443a2f7d37fd33a61bbd91b0dbf38",
+   "sha256": "d053fc7836c019618e951fe75640c2b3a69443a2f7d37fd33a61bbd91b0dbf38"
+  },
+  {
+   "path": "string_world/src/projection/projection.py",
+   "source_path": "string_world/src/projection/projection.py",
+   "size": 17145,
+   "source_sha256": "92f3b6cfc1d7b32837c9e762e0892efd5f95878eff4e266661903bda62e54e68",
+   "sha256": "92f3b6cfc1d7b32837c9e762e0892efd5f95878eff4e266661903bda62e54e68"
+  },
+  {
+   "path": "string_world/src/projection/test_projection.py",
+   "source_path": "string_world/src/projection/test_projection.py",
+   "size": 16366,
+   "source_sha256": "7ce934bcbdb42ccb6e62c002670c49ff4a0fae2ecb8f09fc04f55bfc7ba9b40d",
+   "sha256": "7ce934bcbdb42ccb6e62c002670c49ff4a0fae2ecb8f09fc04f55bfc7ba9b40d"
+  },
+  {
+   "path": "string_world/src/projection/__init__.py",
+   "source_path": "string_world/src/projection/__init__.py",
+   "size": 960,
+   "source_sha256": "a61358dcf7e8b2e10240a95d7e76539f6d37a5ff3243c5af136d032faf14248f",
+   "sha256": "a61358dcf7e8b2e10240a95d7e76539f6d37a5ff3243c5af136d032faf14248f"
+  },
+  {
+   "path": "string_world/src/quantum/operators.py",
+   "source_path": "string_world/src/quantum/operators.py",
+   "size": 16522,
+   "source_sha256": "76d394a6765a9a6c4236b939f0f389ebc5957598d1ca373de74e2ab37ebc5ffa",
+   "sha256": "76d394a6765a9a6c4236b939f0f389ebc5957598d1ca373de74e2ab37ebc5ffa"
+  },
+  {
+   "path": "string_world/src/quantum/quantum_core.py",
+   "source_path": "string_world/src/quantum/quantum_core.py",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "string_world/src/quantum/quantum_neural_pair.py",
+   "source_path": "string_world/src/quantum/quantum_neural_pair.py",
+   "size": 16968,
+   "source_sha256": "017e801505b579f4b240d844f81c4033c1de6e41aa9d850e6e2d1d81fe5b4628",
+   "sha256": "b683faceac5851e9160f67929cea8bf981d6cc40559ecdce36d3fcb83c165abe"
+  },
+  {
+   "path": "string_world/src/quantum/__init__.py",
+   "source_path": "string_world/src/quantum/__init__.py",
+   "size": 756,
+   "source_sha256": "0750fee9311329e5f22c65f2d7fa5bad2049e7544950091cf2b783690040c549",
+   "sha256": "0750fee9311329e5f22c65f2d7fa5bad2049e7544950091cf2b783690040c549"
+  },
+  {
+   "path": "string_world/src/string_vib/string_vibration.py",
+   "source_path": "string_world/src/string_vib/string_vibration.py",
+   "size": 21799,
+   "source_sha256": "2a735bf134f2c175158a53c1f4f41e7f4221d212209f46b894f47397336502f5",
+   "sha256": "2a735bf134f2c175158a53c1f4f41e7f4221d212209f46b894f47397336502f5"
+  },
+  {
+   "path": "string_world/src/string_vib/__init__.py",
+   "source_path": "string_world/src/string_vib/__init__.py",
+   "size": 391,
+   "source_sha256": "92c74e64fe885888a6424b45a0ae019f353feb365b7225695a07a25a76a3a88d",
+   "sha256": "92c74e64fe885888a6424b45a0ae019f353feb365b7225695a07a25a76a3a88d"
+  },
+  {
+   "path": "string_world/src/tda/topological_analysis.py",
+   "source_path": "string_world/src/tda/topological_analysis.py",
+   "size": 22214,
+   "source_sha256": "06119ed74186a6a4cc7abdc8aa1c2b226dab8450d7ea6feb746ab3e81c16c3ac",
+   "sha256": "06119ed74186a6a4cc7abdc8aa1c2b226dab8450d7ea6feb746ab3e81c16c3ac"
+  },
+  {
+   "path": "string_world/src/tda/topological_analysis_optimized.py",
+   "source_path": "string_world/src/tda/topological_analysis_optimized.py",
+   "size": 19612,
+   "source_sha256": "3957207bdcddb67189cc8559f26558fda3155fe6e51de4abc0f126d768beb6e6",
+   "sha256": "3957207bdcddb67189cc8559f26558fda3155fe6e51de4abc0f126d768beb6e6"
+  },
+  {
+   "path": "string_world/src/tda/__init__.py",
+   "source_path": "string_world/src/tda/__init__.py",
+   "size": 611,
+   "source_sha256": "affeb61a54651cee4c288e0ac8882e123d1e07fe055d592e278966a4feb7e001",
+   "sha256": "affeb61a54651cee4c288e0ac8882e123d1e07fe055d592e278966a4feb7e001"
+  },
+  {
+   "path": "string_world/src/validation/entangled_state.py",
+   "source_path": "string_world/src/validation/entangled_state.py",
+   "size": 14647,
+   "source_sha256": "267d3c11663763d3f5f03a58e5be4334be6ec3a5abea008e9ada97fcbc54660f",
+   "sha256": "267d3c11663763d3f5f03a58e5be4334be6ec3a5abea008e9ada97fcbc54660f"
+  },
+  {
+   "path": "string_world/src/validation/physics_validation.py",
+   "source_path": "string_world/src/validation/physics_validation.py",
+   "size": 30710,
+   "source_sha256": "e9e77a363300e5612268051e2cca13435bbe3f706c079f634b85e7bba4951e30",
+   "sha256": "e9e77a363300e5612268051e2cca13435bbe3f706c079f634b85e7bba4951e30"
+  },
+  {
+   "path": "string_world/src/validation/__init__.py",
+   "source_path": "string_world/src/validation/__init__.py",
+   "size": 527,
+   "source_sha256": "55de1cd1f7a4c35d64d0e57933635b2b5e61b7753ae19c4b7877eddc7b8671a1",
+   "sha256": "55de1cd1f7a4c35d64d0e57933635b2b5e61b7753ae19c4b7877eddc7b8671a1"
+  },
+  {
+   "path": "string_world/src/visualization/visualizer.py",
+   "source_path": "string_world/src/visualization/visualizer.py",
+   "size": 20257,
+   "source_sha256": "6b9733937a58e70b936f8d82896b6dd7a293fe397f05eaa42db2f9894b65468c",
+   "sha256": "6b9733937a58e70b936f8d82896b6dd7a293fe397f05eaa42db2f9894b65468c"
+  },
+  {
+   "path": "string_world/src/visualization/__init__.py",
+   "source_path": "string_world/src/visualization/__init__.py",
+   "size": 442,
+   "source_sha256": "9f38375341c3be2b8ccfe6c74170882eb67c5877a5fa971db5744ba5c0f98497",
+   "sha256": "9f38375341c3be2b8ccfe6c74170882eb67c5877a5fa971db5744ba5c0f98497"
+  },
+  {
+   "path": "string_world/tools/analyze_dependencies.py",
+   "source_path": "string_world/tools/analyze_dependencies.py",
+   "size": 9784,
+   "source_sha256": "9644fda5a406efaef8712f3415a4eee7de73cf04fd939ee01416f97d446c886f",
+   "sha256": "9644fda5a406efaef8712f3415a4eee7de73cf04fd939ee01416f97d446c886f"
+  },
+  {
+   "path": "wave_domain/pytest.ini",
+   "source_path": "wave_domain/pytest.ini",
+   "size": 80,
+   "source_sha256": "320206ecd15ebd6c5838fbdfbd44962b0acd30a9fec20d3a8544eb6e8a6f4d10",
+   "sha256": "320206ecd15ebd6c5838fbdfbd44962b0acd30a9fec20d3a8544eb6e8a6f4d10"
+  },
+  {
+   "path": "wave_domain/results/cross_paradigm/benchmark_20260618_214111.json",
+   "source_path": "wave_domain/results/cross_paradigm/benchmark_20260618_214111.json",
+   "size": 3588,
+   "source_sha256": "437cc18881c8972b25785f3c52904bc9026b595caf436132b515beda114142de",
+   "sha256": "c098ae2a9f003bbd809f603c52022b3dea6b7ff1a1b5ad41fcabda628ec323bb"
+  },
+  {
+   "path": "wave_domain/results/cross_paradigm/benchmark_20260618_214111.md",
+   "source_path": "wave_domain/results/cross_paradigm/benchmark_20260618_214111.md",
+   "size": 1610,
+   "source_sha256": "051076c0529224612fe34a692105b3c5832ba1595262d185b99e7daaa7141b59",
+   "sha256": "def1cf2a4f615572f5a7a5dba3b71679bbfb58b283f9bb56bf7aa9230433624a"
+  },
+  {
+   "path": "wave_domain/results/cross_paradigm/benchmark_20260618_214137.json",
+   "source_path": "wave_domain/results/cross_paradigm/benchmark_20260618_214137.json",
+   "size": 3594,
+   "source_sha256": "35498ec7b7441b5e6f523c1f49d0afeb5211a3ecbbfe14f62995606bc78dda8f",
+   "sha256": "5a67bc0921d5b2b66a7c1268e64b6ae3fe91bdf52ac89617cfe9d3a12b2168d6"
+  },
+  {
+   "path": "wave_domain/results/cross_paradigm/benchmark_20260618_214137.md",
+   "source_path": "wave_domain/results/cross_paradigm/benchmark_20260618_214137.md",
+   "size": 1610,
+   "source_sha256": "04547089b777dc23efc27e7eda2d6a58608419918be136a0ddc232746ca94be0",
+   "sha256": "f021eef6e33656bdbe53a64b2af253982d38300d4f0966f14ad578d4dd205016"
+  },
+  {
+   "path": "wave_domain/wave_domain/system.py",
+   "source_path": "wave_domain/wave_domain/system.py",
+   "size": 13961,
+   "source_sha256": "75d466a85202b4e58908eca5583d43a48b84ff8d7142e71cb9ab01c359044510",
+   "sha256": "75d466a85202b4e58908eca5583d43a48b84ff8d7142e71cb9ab01c359044510"
+  },
+  {
+   "path": "wave_domain/wave_domain/__init__.py",
+   "source_path": "wave_domain/wave_domain/__init__.py",
+   "size": 484,
+   "source_sha256": "5bdb0974723160b1aeb6f904b5297c15d7bcf7e82e186ceb60747be01791d90e",
+   "sha256": "5bdb0974723160b1aeb6f904b5297c15d7bcf7e82e186ceb60747be01791d90e"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/cognition_layer.py",
+   "source_path": "wave_domain/wave_domain/agent/cognition_layer.py",
+   "size": 8992,
+   "source_sha256": "fa031dc417a7affba8fe573e52d513e2040a0b04dc5e2cbe82722d32e9325220",
+   "sha256": "fa031dc417a7affba8fe573e52d513e2040a0b04dc5e2cbe82722d32e9325220"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/cpbl.py",
+   "source_path": "wave_domain/wave_domain/agent/cpbl.py",
+   "size": 6364,
+   "source_sha256": "f1bce63085b52248839cb691d4479f1b133b1643927856a8342b35d58a46db16",
+   "sha256": "f1bce63085b52248839cb691d4479f1b133b1643927856a8342b35d58a46db16"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/emotion_layer.py",
+   "source_path": "wave_domain/wave_domain/agent/emotion_layer.py",
+   "size": 11802,
+   "source_sha256": "7448cf9aadad28b766b43470b258db43c61754c8ba14d0c89dc683e55c6c0df4",
+   "sha256": "7448cf9aadad28b766b43470b258db43c61754c8ba14d0c89dc683e55c6c0df4"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/meta_layer.py",
+   "source_path": "wave_domain/wave_domain/agent/meta_layer.py",
+   "size": 4452,
+   "source_sha256": "b41b3555dbed0d316dabd717facd79b066479a61eb0bf4f2594be2958edd75a6",
+   "sha256": "b41b3555dbed0d316dabd717facd79b066479a61eb0bf4f2594be2958edd75a6"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/wave_agent.py",
+   "source_path": "wave_domain/wave_domain/agent/wave_agent.py",
+   "size": 10084,
+   "source_sha256": "79e84da41c6458016164af84b30f64b7302ffa67695b828241869705379667bb",
+   "sha256": "79e84da41c6458016164af84b30f64b7302ffa67695b828241869705379667bb"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/wave_state.py",
+   "source_path": "wave_domain/wave_domain/agent/wave_state.py",
+   "size": 6737,
+   "source_sha256": "fef3a24274023f2f1544850da1564d707b4736e9ce0f793073860f1723a4ce8e",
+   "sha256": "fef3a24274023f2f1544850da1564d707b4736e9ce0f793073860f1723a4ce8e"
+  },
+  {
+   "path": "wave_domain/wave_domain/agent/__init__.py",
+   "source_path": "wave_domain/wave_domain/agent/__init__.py",
+   "size": 40,
+   "source_sha256": "19dcf191301ecb0268ac37d4465147b01de2d95a440f047ec4bd8a2f9a06d5d1",
+   "sha256": "19dcf191301ecb0268ac37d4465147b01de2d95a440f047ec4bd8a2f9a06d5d1"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/affective_computing.py",
+   "source_path": "wave_domain/wave_domain/apps/affective_computing.py",
+   "size": 23135,
+   "source_sha256": "e65298b024f0da32f18a5fa17c52113390c46f4d54617e60d61b88a4c1e229ea",
+   "sha256": "e65298b024f0da32f18a5fa17c52113390c46f4d54617e60d61b88a4c1e229ea"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/collaboration.py",
+   "source_path": "wave_domain/wave_domain/apps/collaboration.py",
+   "size": 26146,
+   "source_sha256": "ee53b68ebfe077d96e15e32d29358dd1a1439a0b67db647e06092384febb4958",
+   "sha256": "ee53b68ebfe077d96e15e32d29358dd1a1439a0b67db647e06092384febb4958"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/emotion_computing.py",
+   "source_path": "wave_domain/wave_domain/apps/emotion_computing.py",
+   "size": 22632,
+   "source_sha256": "613292dfc8cbfe8642d81464d0eca47ad71e421fd8c1360ffd2db6fa2b24c627",
+   "sha256": "613292dfc8cbfe8642d81464d0eca47ad71e421fd8c1360ffd2db6fa2b24c627"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/physical_sim.py",
+   "source_path": "wave_domain/wave_domain/apps/physical_sim.py",
+   "size": 19521,
+   "source_sha256": "dd22b3bab86bf04b32c73e4e67e32fce2d199789a5d87ee49c34525c2514d202",
+   "sha256": "dd22b3bab86bf04b32c73e4e67e32fce2d199789a5d87ee49c34525c2514d202"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/physics_simulation.py",
+   "source_path": "wave_domain/wave_domain/apps/physics_simulation.py",
+   "size": 32064,
+   "source_sha256": "80b5460cc6f647cf5c37bb71169b21488f6dd3f9b343145a970a40ea59a6c9a1",
+   "sha256": "80b5460cc6f647cf5c37bb71169b21488f6dd3f9b343145a970a40ea59a6c9a1"
+  },
+  {
+   "path": "wave_domain/wave_domain/apps/__init__.py",
+   "source_path": "wave_domain/wave_domain/apps/__init__.py",
+   "size": 1146,
+   "source_sha256": "8a844e9104471c01d6cd4c530472342ae172e578b656c1b2087fc1f38786aa42",
+   "sha256": "8a844e9104471c01d6cd4c530472342ae172e578b656c1b2087fc1f38786aa42"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/baselines.py",
+   "source_path": "wave_domain/wave_domain/benchmarks/baselines.py",
+   "size": 14967,
+   "source_sha256": "c0337b6029f8e8612011a28a22120cafc0e609ffd0f00b1571b398fbec53c4a6",
+   "sha256": "c0337b6029f8e8612011a28a22120cafc0e609ffd0f00b1571b398fbec53c4a6"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/comparison_report.py",
+   "source_path": "wave_domain/wave_domain/benchmarks/comparison_report.py",
+   "size": 16838,
+   "source_sha256": "ed3f4641f2bc8540410b92f90b5d7226a2fff0a9629e92315985bf1fa6e787b3",
+   "sha256": "ed3f4641f2bc8540410b92f90b5d7226a2fff0a9629e92315985bf1fa6e787b3"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/cuda_validator.py",
+   "source_path": "wave_domain/wave_domain/benchmarks/cuda_validator.py",
+   "size": 13011,
+   "source_sha256": "4397b07b25ada600c789def18cce2e85da6c73dec61e8d65902fd237a7fa53c1",
+   "sha256": "4397b07b25ada600c789def18cce2e85da6c73dec61e8d65902fd237a7fa53c1"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/hardware_compare.py",
+   "source_path": "wave_domain/wave_domain/benchmarks/hardware_compare.py",
+   "size": 9823,
+   "source_sha256": "66c584c20e6e537f38e28ded1ef5d54a32bef37c38d6f296f29b97951c9fd39d",
+   "sha256": "66c584c20e6e537f38e28ded1ef5d54a32bef37c38d6f296f29b97951c9fd39d"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/__init__.py",
+   "source_path": "wave_domain/wave_domain/benchmarks/__init__.py",
+   "size": 1297,
+   "source_sha256": "88effafaad86550fd812d35857a657424941ee91dd7cf2646adf1f326d7cb6b7",
+   "sha256": "88effafaad86550fd812d35857a657424941ee91dd7cf2646adf1f326d7cb6b7"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/results/comparison_report.json",
+   "source_path": "wave_domain/wave_domain/benchmarks/results/comparison_report.json",
+   "size": 4023,
+   "source_sha256": "f68eab5fa1ad32bb2555cea84df9a36b1ac5bf0f0c374b9a6f5d912dffa0e0bc",
+   "sha256": "ca3c4ca5683e6789e56a9d257d7177d127ecdefd119a3e127839349331441e96"
+  },
+  {
+   "path": "wave_domain/wave_domain/benchmarks/results/comparison_report.md",
+   "source_path": "wave_domain/wave_domain/benchmarks/results/comparison_report.md",
+   "size": 7117,
+   "source_sha256": "8ea40ba75d580f17faff3ae17d4e4c341e3645bcb2373cdb63d2711d174afe37",
+   "sha256": "83b2f1dcb067db9aa0048be417c810368ba6b9b41f291fcd26e4013972e47010"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/fdm_router.py",
+   "source_path": "wave_domain/wave_domain/comm/fdm_router.py",
+   "size": 8314,
+   "source_sha256": "8e0bdef4e72ec423615128c768cca4e4f087b096cb26d1b654b2f63893ef591b",
+   "sha256": "8e0bdef4e72ec423615128c768cca4e4f087b096cb26d1b654b2f63893ef591b"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/neurocognitive_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/neurocognitive_bridge.py",
+   "size": 14730,
+   "source_sha256": "1085c74e542125545f7442a076ed6aa5b9f0708de4f1bc317d147a2e0dd2ba0a",
+   "sha256": "1085c74e542125545f7442a076ed6aa5b9f0708de4f1bc317d147a2e0dd2ba0a"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/papercrane_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/papercrane_bridge.py",
+   "size": 14796,
+   "source_sha256": "1e27adc3ccd2de35acfbc2488d294a43a7de23a7850e9152918f21511353c322",
+   "sha256": "1e27adc3ccd2de35acfbc2488d294a43a7de23a7850e9152918f21511353c322"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/qproto_simulator.py",
+   "source_path": "wave_domain/wave_domain/comm/qproto_simulator.py",
+   "size": 21012,
+   "source_sha256": "b2c8dce54664423df1f54057af70d87c56e1d18f1db056b62da9b436b2860852",
+   "sha256": "b2c8dce54664423df1f54057af70d87c56e1d18f1db056b62da9b436b2860852"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/qtx_simulator.py",
+   "source_path": "wave_domain/wave_domain/comm/qtx_simulator.py",
+   "size": 18606,
+   "source_sha256": "86da01813b07805b86efd43b9bb3f881268e46c51522900389c94b42d71cd9b8",
+   "sha256": "86da01813b07805b86efd43b9bb3f881268e46c51522900389c94b42d71cd9b8"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/rtl_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/rtl_bridge.py",
+   "size": 10008,
+   "source_sha256": "41a2f48b208932f5ba9d273688e1357fa8232ed01213547ab960808262bf2e6f",
+   "sha256": "41a2f48b208932f5ba9d273688e1357fa8232ed01213547ab960808262bf2e6f"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/rtl_physics_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/rtl_physics_bridge.py",
+   "size": 28090,
+   "source_sha256": "23296715864b760420d465ca8891fbaa1c0ca5fbfe857eab95157caeda1ec962",
+   "sha256": "23296715864b760420d465ca8891fbaa1c0ca5fbfe857eab95157caeda1ec962"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/rtl_wave_comm.py",
+   "source_path": "wave_domain/wave_domain/comm/rtl_wave_comm.py",
+   "size": 15348,
+   "source_sha256": "9ec4180714ae041fa6330f0c1a871a2e5c97a1e3fbfeeac4f5533ba2e5a6347c",
+   "sha256": "9ec4180714ae041fa6330f0c1a871a2e5c97a1e3fbfeeac4f5533ba2e5a6347c"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/thousand_crane_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/thousand_crane_bridge.py",
+   "size": 10704,
+   "source_sha256": "2686e58c1b19d2bebdf5e7943ecc3e136ec1f84ac1e8e567c4e086af3b3b702a",
+   "sha256": "2686e58c1b19d2bebdf5e7943ecc3e136ec1f84ac1e8e567c4e086af3b3b702a"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/verilator_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/verilator_bridge.py",
+   "size": 41014,
+   "source_sha256": "3dbf6c231b5f546163e33bba0fbefc395f7033488c05733af5b15cec55006d64",
+   "sha256": "3dbf6c231b5f546163e33bba0fbefc395f7033488c05733af5b15cec55006d64"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/wave_comm.py",
+   "source_path": "wave_domain/wave_domain/comm/wave_comm.py",
+   "size": 12675,
+   "source_sha256": "cc9e37f442869f8075ccaf74af25eca4e6f6090aede96896b56c12d0a6c74b5b",
+   "sha256": "cc9e37f442869f8075ccaf74af25eca4e6f6090aede96896b56c12d0a6c74b5b"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/wave_tensor_bridge.py",
+   "source_path": "wave_domain/wave_domain/comm/wave_tensor_bridge.py",
+   "size": 19972,
+   "source_sha256": "58d5948d97f2cfa979a0d12d28120ab9dfcb71a795020d7bf2402cb2c49101dd",
+   "sha256": "58d5948d97f2cfa979a0d12d28120ab9dfcb71a795020d7bf2402cb2c49101dd"
+  },
+  {
+   "path": "wave_domain/wave_domain/comm/__init__.py",
+   "source_path": "wave_domain/wave_domain/comm/__init__.py",
+   "size": 2194,
+   "source_sha256": "8bc9725a1674c44bcf08095cefb1b8d59dd272458c910a0ae17dba99ecb6d2f6",
+   "sha256": "8bc9725a1674c44bcf08095cefb1b8d59dd272458c910a0ae17dba99ecb6d2f6"
+  },
+  {
+   "path": "wave_domain/wave_domain/core/config.py",
+   "source_path": "wave_domain/wave_domain/core/config.py",
+   "size": 6723,
+   "source_sha256": "5d089f0e670cf761187c22604f554b9ee15b64f016241db091a0aa4818c8b792",
+   "sha256": "5d089f0e670cf761187c22604f554b9ee15b64f016241db091a0aa4818c8b792"
+  },
+  {
+   "path": "wave_domain/wave_domain/core/unified_tensor.py",
+   "source_path": "wave_domain/wave_domain/core/unified_tensor.py",
+   "size": 4460,
+   "source_sha256": "c4794f40d679c390d732a634abe482d2576deb0e275d7df6fddec4219fbe773d",
+   "sha256": "c4794f40d679c390d732a634abe482d2576deb0e275d7df6fddec4219fbe773d"
+  },
+  {
+   "path": "wave_domain/wave_domain/core/wave_tensor.py",
+   "source_path": "wave_domain/wave_domain/core/wave_tensor.py",
+   "size": 22841,
+   "source_sha256": "7b47b7f0c8254d51811f63b6f68c74b50d134124d1b3108d77a11023be02bcd1",
+   "sha256": "7b47b7f0c8254d51811f63b6f68c74b50d134124d1b3108d77a11023be02bcd1"
+  },
+  {
+   "path": "wave_domain/wave_domain/core/__init__.py",
+   "source_path": "wave_domain/wave_domain/core/__init__.py",
+   "size": 656,
+   "source_sha256": "3c8a63b9afa06795083b0b185114d415327aa8afafbf426170d9453a78c209cf",
+   "sha256": "3c8a63b9afa06795083b0b185114d415327aa8afafbf426170d9453a78c209cf"
+  },
+  {
+   "path": "wave_domain/wave_domain/emergence/emotion_emergence.py",
+   "source_path": "wave_domain/wave_domain/emergence/emotion_emergence.py",
+   "size": 38801,
+   "source_sha256": "98a607720ccbe04b2376356f68363973cf404bcecdbb4b63a8e286e6c8b39260",
+   "sha256": "98a607720ccbe04b2376356f68363973cf404bcecdbb4b63a8e286e6c8b39260"
+  },
+  {
+   "path": "wave_domain/wave_domain/emergence/__init__.py",
+   "source_path": "wave_domain/wave_domain/emergence/__init__.py",
+   "size": 46,
+   "source_sha256": "28655fccbe51fa0cfca3d82a0ffb173e58796788e32b35fcf41f69e68050b7a8",
+   "sha256": "28655fccbe51fa0cfca3d82a0ffb173e58796788e32b35fcf41f69e68050b7a8"
+  },
+  {
+   "path": "wave_domain/wave_domain/evolution/coevolution.py",
+   "source_path": "wave_domain/wave_domain/evolution/coevolution.py",
+   "size": 19737,
+   "source_sha256": "fc31afbe17c87ceaffe7e4e286706713bf9ef8a30b603bb6e403e4d5d0ceba0e",
+   "sha256": "fc31afbe17c87ceaffe7e4e286706713bf9ef8a30b603bb6e403e4d5d0ceba0e"
+  },
+  {
+   "path": "wave_domain/wave_domain/evolution/genetic.py",
+   "source_path": "wave_domain/wave_domain/evolution/genetic.py",
+   "size": 20180,
+   "source_sha256": "788a0a1890a23aeeecee4e21b4580f2615d8bae21376837dbf1bcd4fb8ac4ec1",
+   "sha256": "788a0a1890a23aeeecee4e21b4580f2615d8bae21376837dbf1bcd4fb8ac4ec1"
+  },
+  {
+   "path": "wave_domain/wave_domain/evolution/neuroevolution.py",
+   "source_path": "wave_domain/wave_domain/evolution/neuroevolution.py",
+   "size": 17910,
+   "source_sha256": "1657eeb21f5b7e12ca106df254171838c1f568f3252270414bd8f13a22d5b196",
+   "sha256": "1657eeb21f5b7e12ca106df254171838c1f568f3252270414bd8f13a22d5b196"
+  },
+  {
+   "path": "wave_domain/wave_domain/evolution/speciation.py",
+   "source_path": "wave_domain/wave_domain/evolution/speciation.py",
+   "size": 11632,
+   "source_sha256": "a92555a80f0bb760fc5db3939aead4ac8b24e70ec00b5fa4ca46a6edffbc03a7",
+   "sha256": "a92555a80f0bb760fc5db3939aead4ac8b24e70ec00b5fa4ca46a6edffbc03a7"
+  },
+  {
+   "path": "wave_domain/wave_domain/evolution/__init__.py",
+   "source_path": "wave_domain/wave_domain/evolution/__init__.py",
+   "size": 1459,
+   "source_sha256": "70608fca9139244c162b2dd2de6e4c1c620c6f9dca053b9e893a52ece02a1201",
+   "sha256": "70608fca9139244c162b2dd2de6e4c1c620c6f9dca053b9e893a52ece02a1201"
+  },
+  {
+   "path": "wave_domain/wave_domain/federated/client.py",
+   "source_path": "wave_domain/wave_domain/federated/client.py",
+   "size": 17732,
+   "source_sha256": "0859ecc5f9d66b6a4ee2f9851e44b3e60e79a3592feb343a67028267d7925657",
+   "sha256": "0859ecc5f9d66b6a4ee2f9851e44b3e60e79a3592feb343a67028267d7925657"
+  },
+  {
+   "path": "wave_domain/wave_domain/federated/communication.py",
+   "source_path": "wave_domain/wave_domain/federated/communication.py",
+   "size": 18483,
+   "source_sha256": "537dea23e471b97b0c43c21878e1d76d15f7dba28defff88c7510deb9551d5ae",
+   "sha256": "537dea23e471b97b0c43c21878e1d76d15f7dba28defff88c7510deb9551d5ae"
+  },
+  {
+   "path": "wave_domain/wave_domain/federated/secure_agg.py",
+   "source_path": "wave_domain/wave_domain/federated/secure_agg.py",
+   "size": 21774,
+   "source_sha256": "60f99b2018758cea8335a00d5cfcb3e83ac4591406b5535db499f4096301da3e",
+   "sha256": "60f99b2018758cea8335a00d5cfcb3e83ac4591406b5535db499f4096301da3e"
+  },
+  {
+   "path": "wave_domain/wave_domain/federated/server.py",
+   "source_path": "wave_domain/wave_domain/federated/server.py",
+   "size": 22868,
+   "source_sha256": "5b70d674add8f57c75968284c220080823f6c4122a3bcb3273ae7ff1029b55ae",
+   "sha256": "5b70d674add8f57c75968284c220080823f6c4122a3bcb3273ae7ff1029b55ae"
+  },
+  {
+   "path": "wave_domain/wave_domain/federated/__init__.py",
+   "source_path": "wave_domain/wave_domain/federated/__init__.py",
+   "size": 1624,
+   "source_sha256": "4d7870a12d850e160c51c6843fc8ca444a66f3ab4e69d6be8da22164aaeb01de",
+   "sha256": "4d7870a12d850e160c51c6843fc8ca444a66f3ab4e69d6be8da22164aaeb01de"
+  },
+  {
+   "path": "wave_domain/wave_domain/hdl/fpga_prototype.py",
+   "source_path": "wave_domain/wave_domain/hdl/fpga_prototype.py",
+   "size": 14069,
+   "source_sha256": "a3b8c8373e88b9525b78156b36531d712205bc8bbc103dd9a608c27f95a11227",
+   "sha256": "a3b8c8373e88b9525b78156b36531d712205bc8bbc103dd9a608c27f95a11227"
+  },
+  {
+   "path": "wave_domain/wave_domain/hdl/pcu_mesh_gen.py",
+   "source_path": "wave_domain/wave_domain/hdl/pcu_mesh_gen.py",
+   "size": 29988,
+   "source_sha256": "02ffaca0e10999369d5a5434e3ef908f67a99bade389b420a3f3532ab869a35c",
+   "sha256": "02ffaca0e10999369d5a5434e3ef908f67a99bade389b420a3f3532ab869a35c"
+  },
+  {
+   "path": "wave_domain/wave_domain/hdl/timing_optimizer.py",
+   "source_path": "wave_domain/wave_domain/hdl/timing_optimizer.py",
+   "size": 19845,
+   "source_sha256": "87206d9e26a11992f6ca9babfb5cabd0fd1cf38668066e18bfad0d90b8ff9ec6",
+   "sha256": "87206d9e26a11992f6ca9babfb5cabd0fd1cf38668066e18bfad0d90b8ff9ec6"
+  },
+  {
+   "path": "wave_domain/wave_domain/hdl/verilog_gen.py",
+   "source_path": "wave_domain/wave_domain/hdl/verilog_gen.py",
+   "size": 52299,
+   "source_sha256": "7dd98d3a2bef6da7d6c0edfb3ff520228aeed5d31d9db4f7f5d9c4b6076e4b50",
+   "sha256": "7dd98d3a2bef6da7d6c0edfb3ff520228aeed5d31d9db4f7f5d9c4b6076e4b50"
+  },
+  {
+   "path": "wave_domain/wave_domain/hdl/__init__.py",
+   "source_path": "wave_domain/wave_domain/hdl/__init__.py",
+   "size": 1988,
+   "source_sha256": "7f61d60bcb58b13d80b7675a1676fb18cdaa8bea793c5848f06be766cd0fe664",
+   "sha256": "7f61d60bcb58b13d80b7675a1676fb18cdaa8bea793c5848f06be766cd0fe664"
+  },
+  {
+   "path": "wave_domain/wave_domain/integration/bridges.py",
+   "source_path": "wave_domain/wave_domain/integration/bridges.py",
+   "size": 20480,
+   "source_sha256": "398674552d83b7dc798a32232a3f4458e131564faee8d19e27dd3714ac9e60bc",
+   "sha256": "398674552d83b7dc798a32232a3f4458e131564faee8d19e27dd3714ac9e60bc"
+  },
+  {
+   "path": "wave_domain/wave_domain/integration/e2e_pipeline.py",
+   "source_path": "wave_domain/wave_domain/integration/e2e_pipeline.py",
+   "size": 18377,
+   "source_sha256": "1a83f7ff40a9050491432212191e6d4b96cbaf5341f487b98c927408269a6831",
+   "sha256": "1a83f7ff40a9050491432212191e6d4b96cbaf5341f487b98c927408269a6831"
+  },
+  {
+   "path": "wave_domain/wave_domain/integration/global_config.py",
+   "source_path": "wave_domain/wave_domain/integration/global_config.py",
+   "size": 11448,
+   "source_sha256": "67a20d93e71bfd6569fd5be9a3f189aa643458a90d00eac3e62821ff54dd87b8",
+   "sha256": "67a20d93e71bfd6569fd5be9a3f189aa643458a90d00eac3e62821ff54dd87b8"
+  },
+  {
+   "path": "wave_domain/wave_domain/integration/global_state.py",
+   "source_path": "wave_domain/wave_domain/integration/global_state.py",
+   "size": 13982,
+   "source_sha256": "86b889a2156696a3553fe08259de12a01fed28352de5dbe07c4d76570995e8ce",
+   "sha256": "86b889a2156696a3553fe08259de12a01fed28352de5dbe07c4d76570995e8ce"
+  },
+  {
+   "path": "wave_domain/wave_domain/integration/__init__.py",
+   "source_path": "wave_domain/wave_domain/integration/__init__.py",
+   "size": 1605,
+   "source_sha256": "52b43da58a4fba1a114163de80507d5ccd2898b20ad9f34477e1995132812d7a",
+   "sha256": "52b43da58a4fba1a114163de80507d5ccd2898b20ad9f34477e1995132812d7a"
+  },
+  {
+   "path": "wave_domain/wave_domain/pcu/distributed_cluster.py",
+   "source_path": "wave_domain/wave_domain/pcu/distributed_cluster.py",
+   "size": 25415,
+   "source_sha256": "c94244bdebfc035ef52ca10dee3ccce2304d616a5a029075f83ba6478c22581d",
+   "sha256": "c94244bdebfc035ef52ca10dee3ccce2304d616a5a029075f83ba6478c22581d"
+  },
+  {
+   "path": "wave_domain/wave_domain/pcu/pcu_executor.py",
+   "source_path": "wave_domain/wave_domain/pcu/pcu_executor.py",
+   "size": 22441,
+   "source_sha256": "55f9dac7e44870cdc1a47a8dcb4d80e3242d9356943cdc4bcf4d17ae548377fd",
+   "sha256": "55f9dac7e44870cdc1a47a8dcb4d80e3242d9356943cdc4bcf4d17ae548377fd"
+  },
+  {
+   "path": "wave_domain/wave_domain/pcu/shared_batch_nn.py",
+   "source_path": "wave_domain/wave_domain/pcu/shared_batch_nn.py",
+   "size": 7668,
+   "source_sha256": "e9bd781daee42922388b38ec46ae9791e08ae00c20337cada6138e78e08009bb",
+   "sha256": "e9bd781daee42922388b38ec46ae9791e08ae00c20337cada6138e78e08009bb"
+  },
+  {
+   "path": "wave_domain/wave_domain/pcu/sparse_memory.py",
+   "source_path": "wave_domain/wave_domain/pcu/sparse_memory.py",
+   "size": 22043,
+   "source_sha256": "802f798f5aefff2bc7052002e128b17726a89393af9728ab2e925cfdfa5f0d0b",
+   "sha256": "802f798f5aefff2bc7052002e128b17726a89393af9728ab2e925cfdfa5f0d0b"
+  },
+  {
+   "path": "wave_domain/wave_domain/pcu/__init__.py",
+   "source_path": "wave_domain/wave_domain/pcu/__init__.py",
+   "size": 746,
+   "source_sha256": "fc9a7b02c6442708d93a161feb3ae4c642cc63f31b1bb6f7a844f361409fa326",
+   "sha256": "fc9a7b02c6442708d93a161feb3ae4c642cc63f31b1bb6f7a844f361409fa326"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/audio.py",
+   "source_path": "wave_domain/wave_domain/perception/audio.py",
+   "size": 13253,
+   "source_sha256": "f1a6340ab1f7fd601e6e706814b781dc03712504db10bf0d86c3552bf5d7fab8",
+   "sha256": "f1a6340ab1f7fd601e6e706814b781dc03712504db10bf0d86c3552bf5d7fab8"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/fusion.py",
+   "source_path": "wave_domain/wave_domain/perception/fusion.py",
+   "size": 16223,
+   "source_sha256": "fb5cb05e87f6d231b5853032feb8651fd070b8335bcb3954257eb895579ef89f",
+   "sha256": "fb5cb05e87f6d231b5853032feb8651fd070b8335bcb3954257eb895579ef89f"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/tactile.py",
+   "source_path": "wave_domain/wave_domain/perception/tactile.py",
+   "size": 12815,
+   "source_sha256": "29ee548b465701e6d906d37587466504c91df26b8228ad63aa6de09d05822074",
+   "sha256": "29ee548b465701e6d906d37587466504c91df26b8228ad63aa6de09d05822074"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/text.py",
+   "source_path": "wave_domain/wave_domain/perception/text.py",
+   "size": 11368,
+   "source_sha256": "3472cfd7095feea086390e289cc499a701cd9524d49edfb6cd1566d29f7fc0f3",
+   "sha256": "3472cfd7095feea086390e289cc499a701cd9524d49edfb6cd1566d29f7fc0f3"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/vision.py",
+   "source_path": "wave_domain/wave_domain/perception/vision.py",
+   "size": 12857,
+   "source_sha256": "2878f2a41a5eba2b9c6a7645ec4312674155d7b5be3d8f8dc551cf6e9136b5cd",
+   "sha256": "2878f2a41a5eba2b9c6a7645ec4312674155d7b5be3d8f8dc551cf6e9136b5cd"
+  },
+  {
+   "path": "wave_domain/wave_domain/perception/__init__.py",
+   "source_path": "wave_domain/wave_domain/perception/__init__.py",
+   "size": 1571,
+   "source_sha256": "8bced7cc3a395eb7f8be5f6e274f3d6c421768a4f10de23f36c4d0fab115d7db",
+   "sha256": "8bced7cc3a395eb7f8be5f6e274f3d6c421768a4f10de23f36c4d0fab115d7db"
+  },
+  {
+   "path": "wave_domain/wave_domain/physics/world_engine.py",
+   "source_path": "wave_domain/wave_domain/physics/world_engine.py",
+   "size": 10866,
+   "source_sha256": "99d9eae095d3e570eca24ec855eaa52621f1ac2d76f7c08838c9abafea860675",
+   "sha256": "99d9eae095d3e570eca24ec855eaa52621f1ac2d76f7c08838c9abafea860675"
+  },
+  {
+   "path": "wave_domain/wave_domain/physics/__init__.py",
+   "source_path": "wave_domain/wave_domain/physics/__init__.py",
+   "size": 50,
+   "source_sha256": "709f68d89ad5f65acb1cac8074705a4806ff6d1b610688d111e596c7e8ad3c2c",
+   "sha256": "709f68d89ad5f65acb1cac8074705a4806ff6d1b610688d111e596c7e8ad3c2c"
+  },
+  {
+   "path": "wave_domain/wave_domain/quantum/qbridge.py",
+   "source_path": "wave_domain/wave_domain/quantum/qbridge.py",
+   "size": 17298,
+   "source_sha256": "9056843a9094007dda2d8be6178a0ec2339f45878f48f7162bf1ed72f644c1fe",
+   "sha256": "9056843a9094007dda2d8be6178a0ec2339f45878f48f7162bf1ed72f644c1fe"
+  },
+  {
+   "path": "wave_domain/wave_domain/quantum/qcircuit.py",
+   "source_path": "wave_domain/wave_domain/quantum/qcircuit.py",
+   "size": 15839,
+   "source_sha256": "335513bfa8b72030c4bc265148fb21c03535452d5a871e0097b2e25be60e6f70",
+   "sha256": "335513bfa8b72030c4bc265148fb21c03535452d5a871e0097b2e25be60e6f70"
+  },
+  {
+   "path": "wave_domain/wave_domain/quantum/qiskit_compat.py",
+   "source_path": "wave_domain/wave_domain/quantum/qiskit_compat.py",
+   "size": 6876,
+   "source_sha256": "192c5505443574b1ef76d9499af2f31fbbbb96f9806f55a080e70d4f7e82c479",
+   "sha256": "192c5505443574b1ef76d9499af2f31fbbbb96f9806f55a080e70d4f7e82c479"
+  },
+  {
+   "path": "wave_domain/wave_domain/quantum/__init__.py",
+   "source_path": "wave_domain/wave_domain/quantum/__init__.py",
+   "size": 956,
+   "source_sha256": "cccb765d80a4c7211ce448208f3c0da540c6ecc89f3f304683e27968f04965f2",
+   "sha256": "cccb765d80a4c7211ce448208f3c0da540c6ecc89f3f304683e27968f04965f2"
+  },
+  {
+   "path": "wave_domain/wave_domain/scheduler/wave_scheduler.py",
+   "source_path": "wave_domain/wave_domain/scheduler/wave_scheduler.py",
+   "size": 25903,
+   "source_sha256": "2e91901966be41756a91e0aa7c70c9c7fcfb4875c63062048cf002337ea0e517",
+   "sha256": "2e91901966be41756a91e0aa7c70c9c7fcfb4875c63062048cf002337ea0e517"
+  },
+  {
+   "path": "wave_domain/wave_domain/scheduler/__init__.py",
+   "source_path": "wave_domain/wave_domain/scheduler/__init__.py",
+   "size": 46,
+   "source_sha256": "568052a346559e73988ce69b31c277050b67df49791585cf6d9462bad2ef6e4c",
+   "sha256": "568052a346559e73988ce69b31c277050b67df49791585cf6d9462bad2ef6e4c"
+  },
+  {
+   "path": "wave_domain/wave_domain/sync/kuramoto.py",
+   "source_path": "wave_domain/wave_domain/sync/kuramoto.py",
+   "size": 11605,
+   "source_sha256": "a66be7f191f3211ffc857d6748e6b250ab9f64be82c518a68f140f38dbba61b7",
+   "sha256": "a66be7f191f3211ffc857d6748e6b250ab9f64be82c518a68f140f38dbba61b7"
+  },
+  {
+   "path": "wave_domain/wave_domain/sync/__init__.py",
+   "source_path": "wave_domain/wave_domain/sync/__init__.py",
+   "size": 41,
+   "source_sha256": "7b8043c94c91e79b0d6330655da0e4454f6241a17452fc729946d31c82a13245",
+   "sha256": "7b8043c94c91e79b0d6330655da0e4454f6241a17452fc729946d31c82a13245"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_apps.py",
+   "source_path": "wave_domain/wave_domain/tests/test_apps.py",
+   "size": 20087,
+   "source_sha256": "f0e8a64a14a998808b930296f69dac063464c132915e783b704d669d634d47a6",
+   "sha256": "f0e8a64a14a998808b930296f69dac063464c132915e783b704d669d634d47a6"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_benchmark.py",
+   "source_path": "wave_domain/wave_domain/tests/test_benchmark.py",
+   "size": 9591,
+   "source_sha256": "3a58c650673a08979ffb36ac70d6fa2137d8edfd8322a0b654993b8640a716db",
+   "sha256": "3a58c650673a08979ffb36ac70d6fa2137d8edfd8322a0b654993b8640a716db"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_benchmarks.py",
+   "source_path": "wave_domain/wave_domain/tests/test_benchmarks.py",
+   "size": 10498,
+   "source_sha256": "9bf483202c3c68f1d8b2841d2a8666ab50f6b7689d7c0cd54e3b372bc2b45eff",
+   "sha256": "9bf483202c3c68f1d8b2841d2a8666ab50f6b7689d7c0cd54e3b372bc2b45eff"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_emergence_scenarios.py",
+   "source_path": "wave_domain/wave_domain/tests/test_emergence_scenarios.py",
+   "size": 19647,
+   "source_sha256": "9e41d474f2855cf452d33ea0a50f7d074ba0eeca40c66d1d75b1fe98bd00fc82",
+   "sha256": "9e41d474f2855cf452d33ea0a50f7d074ba0eeca40c66d1d75b1fe98bd00fc82"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_evolution.py",
+   "source_path": "wave_domain/wave_domain/tests/test_evolution.py",
+   "size": 21511,
+   "source_sha256": "9460d129fb19afccddc19a2aa37d6190b94d3847439283559b39daa8a134a2fc",
+   "sha256": "9460d129fb19afccddc19a2aa37d6190b94d3847439283559b39daa8a134a2fc"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_federated.py",
+   "source_path": "wave_domain/wave_domain/tests/test_federated.py",
+   "size": 31744,
+   "source_sha256": "f6c8fd3d66c78009bbdf3011a262b306b777abfe0c4d78fd364b99714ec28cbe",
+   "sha256": "f6c8fd3d66c78009bbdf3011a262b306b777abfe0c4d78fd364b99714ec28cbe"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_hdl.py",
+   "source_path": "wave_domain/wave_domain/tests/test_hdl.py",
+   "size": 18347,
+   "source_sha256": "7625b4799d28990ab5a59b68cb8aeeb9a96d917ce01b7fb3fc54a4cf66e8e876",
+   "sha256": "7625b4799d28990ab5a59b68cb8aeeb9a96d917ce01b7fb3fc54a4cf66e8e876"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_integration.py",
+   "source_path": "wave_domain/wave_domain/tests/test_integration.py",
+   "size": 9152,
+   "source_sha256": "2f28c91952b092f84192553e0a9cea032ab172e91bf5903195ae441df9b73f25",
+   "sha256": "2f28c91952b092f84192553e0a9cea032ab172e91bf5903195ae441df9b73f25"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_integration_robust.py",
+   "source_path": "wave_domain/wave_domain/tests/test_integration_robust.py",
+   "size": 22997,
+   "source_sha256": "5da4a5d6ed96f6484582c6fadddbbd511a6c6c161f2cef8469b445f6775e7384",
+   "sha256": "5da4a5d6ed96f6484582c6fadddbbd511a6c6c161f2cef8469b445f6775e7384"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_noc_mesh.py",
+   "source_path": "wave_domain/wave_domain/tests/test_noc_mesh.py",
+   "size": 24635,
+   "source_sha256": "71bd8b792d2c8292766e7cb36379785e6affc94438e1a73fe19ff5135fd76544",
+   "sha256": "71bd8b792d2c8292766e7cb36379785e6affc94438e1a73fe19ff5135fd76544"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_pcu_mesh_gen.py",
+   "source_path": "wave_domain/wave_domain/tests/test_pcu_mesh_gen.py",
+   "size": 17017,
+   "source_sha256": "0a80e360d2d8775e88ddb3d4375dec162f271a3a8798d41110ff46da10ad5851",
+   "sha256": "0a80e360d2d8775e88ddb3d4375dec162f271a3a8798d41110ff46da10ad5851"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_perception.py",
+   "source_path": "wave_domain/wave_domain/tests/test_perception.py",
+   "size": 19330,
+   "source_sha256": "b638b1a4579d1aac98aadde95fc703b89bbf51e465b19c6338b64a989dba0331",
+   "sha256": "b638b1a4579d1aac98aadde95fc703b89bbf51e465b19c6338b64a989dba0331"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_phase7_integration.py",
+   "source_path": "wave_domain/wave_domain/tests/test_phase7_integration.py",
+   "size": 20313,
+   "source_sha256": "2dac0b92b4d2bf1390355e9aa9ea5f676978224fe9401fbe2bf4a2e4be0af7ab",
+   "sha256": "2dac0b92b4d2bf1390355e9aa9ea5f676978224fe9401fbe2bf4a2e4be0af7ab"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_phase7_route4.py",
+   "source_path": "wave_domain/wave_domain/tests/test_phase7_route4.py",
+   "size": 17493,
+   "source_sha256": "fedc8146167d6b278d719af70b8096f91e1762d942a108956534acfb9cc81d0c",
+   "sha256": "fedc8146167d6b278d719af70b8096f91e1762d942a108956534acfb9cc81d0c"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_quantum.py",
+   "source_path": "wave_domain/wave_domain/tests/test_quantum.py",
+   "size": 12490,
+   "source_sha256": "132b9d2589fb72ef8da295303f27cb5f560de8c7eaf728aa4fe633cfa80924b3",
+   "sha256": "132b9d2589fb72ef8da295303f27cb5f560de8c7eaf728aa4fe633cfa80924b3"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_rtl_comm.py",
+   "source_path": "wave_domain/wave_domain/tests/test_rtl_comm.py",
+   "size": 16734,
+   "source_sha256": "58d848451bbe42e7a1b2992c021f30b3729d7f7f9bd8653e793f4c8c7367acc7",
+   "sha256": "58d848451bbe42e7a1b2992c021f30b3729d7f7f9bd8653e793f4c8c7367acc7"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_safety_robustness.py",
+   "source_path": "wave_domain/wave_domain/tests/test_safety_robustness.py",
+   "size": 19612,
+   "source_sha256": "af3ebeb7b5c148d12f92a774a165276691d61f8e30ff046b780cd41e497d3684",
+   "sha256": "af3ebeb7b5c148d12f92a774a165276691d61f8e30ff046b780cd41e497d3684"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_scale_10k.py",
+   "source_path": "wave_domain/wave_domain/tests/test_scale_10k.py",
+   "size": 23177,
+   "source_sha256": "f19badd8640b53722e27612f4973570c2c62f8d2b16b5d4ef0bd06e442dcad6f",
+   "sha256": "f19badd8640b53722e27612f4973570c2c62f8d2b16b5d4ef0bd06e442dcad6f"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_viz.py",
+   "source_path": "wave_domain/wave_domain/tests/test_viz.py",
+   "size": 14043,
+   "source_sha256": "c10b175dd8179bc7fb10c069ea7e71de9613fe68e6b16d23ed16b272a2bd312e",
+   "sha256": "c10b175dd8179bc7fb10c069ea7e71de9613fe68e6b16d23ed16b272a2bd312e"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/test_wave_tensor_bridge.py",
+   "source_path": "wave_domain/wave_domain/tests/test_wave_tensor_bridge.py",
+   "size": 26919,
+   "source_sha256": "8e365f6f1bccbceb597031f783832793b5f4f0d20884f61cf590d602c16dda3a",
+   "sha256": "8e365f6f1bccbceb597031f783832793b5f4f0d20884f61cf590d602c16dda3a"
+  },
+  {
+   "path": "wave_domain/wave_domain/tests/__init__.py",
+   "source_path": "wave_domain/wave_domain/tests/__init__.py",
+   "size": 41,
+   "source_sha256": "91248bb5a492c30a1aa9cab49366bd6e2ec293acf206cee0a780b89d97eb74d1",
+   "sha256": "91248bb5a492c30a1aa9cab49366bd6e2ec293acf206cee0a780b89d97eb74d1"
+  },
+  {
+   "path": "wave_domain/wave_domain/utils/monitor.py",
+   "source_path": "wave_domain/wave_domain/utils/monitor.py",
+   "size": 2742,
+   "source_sha256": "c6d4d4bece4626618c22a60d81e02f8780d90e12f9abe03d5cfd844a58154b0c",
+   "sha256": "c6d4d4bece4626618c22a60d81e02f8780d90e12f9abe03d5cfd844a58154b0c"
+  },
+  {
+   "path": "wave_domain/wave_domain/utils/visualization.py",
+   "source_path": "wave_domain/wave_domain/utils/visualization.py",
+   "size": 31659,
+   "source_sha256": "db71d5a5c11a301a8f5ea25b5eda2288f381333880ca0561ba5e1ef7b3f3cff8",
+   "sha256": "db71d5a5c11a301a8f5ea25b5eda2288f381333880ca0561ba5e1ef7b3f3cff8"
+  },
+  {
+   "path": "wave_domain/wave_domain/utils/__init__.py",
+   "source_path": "wave_domain/wave_domain/utils/__init__.py",
+   "size": 42,
+   "source_sha256": "5780dfbaaaa86bc7d8674eacb86520277e8a9c07441189348bfe58f442fa5f8f",
+   "sha256": "5780dfbaaaa86bc7d8674eacb86520277e8a9c07441189348bfe58f442fa5f8f"
+  },
+  {
+   "path": "wave_domain/wave_domain/viz/viz_bridge.py",
+   "source_path": "wave_domain/wave_domain/viz/viz_bridge.py",
+   "size": 5624,
+   "source_sha256": "c4a25fcd93be74f7bcb0fa9dcc6ebc4266ad69c8d17d33601b21e30aac4ea5d7",
+   "sha256": "c4a25fcd93be74f7bcb0fa9dcc6ebc4266ad69c8d17d33601b21e30aac4ea5d7"
+  },
+  {
+   "path": "wave_domain/wave_domain/viz/ws_server.py",
+   "source_path": "wave_domain/wave_domain/viz/ws_server.py",
+   "size": 11080,
+   "source_sha256": "b24587577024bc49ccbad706736ace337b6a355905a463bbdf3caa26d3d66972",
+   "sha256": "b24587577024bc49ccbad706736ace337b6a355905a463bbdf3caa26d3d66972"
+  },
+  {
+   "path": "wave_domain/wave_domain/viz/__init__.py",
+   "source_path": "wave_domain/wave_domain/viz/__init__.py",
+   "size": 401,
+   "source_sha256": "6a82482c6c528e939d5733f6dcef1efdfb17d1c55adc3e577b9d39d7ea87679c",
+   "sha256": "6a82482c6c528e939d5733f6dcef1efdfb17d1c55adc3e577b9d39d7ea87679c"
+  },
+  {
+   "path": "wave_domain/wave_domain/viz/static/dashboard.html",
+   "source_path": "wave_domain/wave_domain/viz/static/dashboard.html",
+   "size": 16150,
+   "source_sha256": "72f55cc331af174cb4760122c13d7176b7f2db96d853a07bae44e32e78dc1d70",
+   "sha256": "72f55cc331af174cb4760122c13d7176b7f2db96d853a07bae44e32e78dc1d70"
+  },
+  {
+   "path": "weave_bridge/README.md",
+   "source_path": "weave_bridge/README.md",
+   "size": 10821,
+   "source_sha256": "12b76c36620170702122cc5cfc3294bb968a1e06a01123836fd8ee7b811fd5bc",
+   "sha256": "12b76c36620170702122cc5cfc3294bb968a1e06a01123836fd8ee7b811fd5bc"
+  },
+  {
+   "path": "weave_bridge/__init__.py",
+   "source_path": "weave_bridge/__init__.py",
+   "size": 3591,
+   "source_sha256": "7dec0e0c8433682c98457ba5b548f545781ba4bc34d2df22a8d6ef1859db7a51",
+   "sha256": "7dec0e0c8433682c98457ba5b548f545781ba4bc34d2df22a8d6ef1859db7a51"
+  },
+  {
+   "path": "weave_bridge/__main__.py",
+   "source_path": "weave_bridge/__main__.py",
+   "size": 3160,
+   "source_sha256": "663c9217e9e54a74114ff02b919805b600d61cfbf12c36048974ce475165ba01",
+   "sha256": "663c9217e9e54a74114ff02b919805b600d61cfbf12c36048974ce475165ba01"
+  },
+  {
+   "path": "weave_bridge/affect/emotion_to_sync.py",
+   "source_path": "weave_bridge/affect/emotion_to_sync.py",
+   "size": 12988,
+   "source_sha256": "df613214cf0eb947c63fc46a197b598080d9adac81c4613b05c94251c49fd42d",
+   "sha256": "df613214cf0eb947c63fc46a197b598080d9adac81c4613b05c94251c49fd42d"
+  },
+  {
+   "path": "weave_bridge/affect/__init__.py",
+   "source_path": "weave_bridge/affect/__init__.py",
+   "size": 495,
+   "source_sha256": "3cd60fcf869cd2faccd1c604f778ed733c8c42a0eb320d9188dbc99eaffcb0b1",
+   "sha256": "3cd60fcf869cd2faccd1c604f778ed733c8c42a0eb320d9188dbc99eaffcb0b1"
+  },
+  {
+   "path": "weave_bridge/benchmark/cross_paradigm_compare.py",
+   "source_path": "weave_bridge/benchmark/cross_paradigm_compare.py",
+   "size": 20690,
+   "source_sha256": "1c5e42109582da99fbe22fd8fb3f7f0633454f847e28782a1988ce52679e05e6",
+   "sha256": "1c5e42109582da99fbe22fd8fb3f7f0633454f847e28782a1988ce52679e05e6"
+  },
+  {
+   "path": "weave_bridge/benchmark/wave_kpi.py",
+   "source_path": "weave_bridge/benchmark/wave_kpi.py",
+   "size": 5025,
+   "source_sha256": "bcfdb7c57b99786a582b66a7c026fd984212a44724de774995d1a0482f33c0f8",
+   "sha256": "bcfdb7c57b99786a582b66a7c026fd984212a44724de774995d1a0482f33c0f8"
+  },
+  {
+   "path": "weave_bridge/benchmark/__init__.py",
+   "source_path": "weave_bridge/benchmark/__init__.py",
+   "size": 94,
+   "source_sha256": "b16015d0494ade9da04538911b3a0fc8e268922b31e6e99eec21827c95be9585",
+   "sha256": "b16015d0494ade9da04538911b3a0fc8e268922b31e6e99eec21827c95be9585"
+  },
+  {
+   "path": "weave_bridge/calabi/cy_wave_embedding.py",
+   "source_path": "weave_bridge/calabi/cy_wave_embedding.py",
+   "size": 5228,
+   "source_sha256": "bef358fa314914cac991c18da7774372a64f7383d276dbe31e979dbd02fcfbc5",
+   "sha256": "bef358fa314914cac991c18da7774372a64f7383d276dbe31e979dbd02fcfbc5"
+  },
+  {
+   "path": "weave_bridge/calabi/__init__.py",
+   "source_path": "weave_bridge/calabi/__init__.py",
+   "size": 138,
+   "source_sha256": "25d1764cc24a6b3dce0614bc0a1f782efc55bceacaefb594c9f2744e8dbc9437",
+   "sha256": "25d1764cc24a6b3dce0614bc0a1f782efc55bceacaefb594c9f2744e8dbc9437"
+  },
+  {
+   "path": "weave_bridge/compiler/bridge.py",
+   "source_path": "weave_bridge/compiler/bridge.py",
+   "size": 22035,
+   "source_sha256": "015f0ff8d9a5ae4c2b4eea3c82dfd7a62054b5a26ac17eaf407fc00e796a4521",
+   "sha256": "015f0ff8d9a5ae4c2b4eea3c82dfd7a62054b5a26ac17eaf407fc00e796a4521"
+  },
+  {
+   "path": "weave_bridge/compiler/__init__.py",
+   "source_path": "weave_bridge/compiler/__init__.py",
+   "size": 473,
+   "source_sha256": "ceb53d2cad04e95b9b05a4a0ce5902855c8ca5aadb0ca9a4cbadcfcd81de52b3",
+   "sha256": "ceb53d2cad04e95b9b05a4a0ce5902855c8ca5aadb0ca9a4cbadcfcd81de52b3"
+  },
+  {
+   "path": "weave_bridge/core/operators.py",
+   "source_path": "weave_bridge/core/operators.py",
+   "size": 12670,
+   "source_sha256": "bcdeab6d6dcfeea7f82df71c507c1413e9cf85d89b2483e60884a7f608ed84ac",
+   "sha256": "bcdeab6d6dcfeea7f82df71c507c1413e9cf85d89b2483e60884a7f608ed84ac"
+  },
+  {
+   "path": "weave_bridge/core/registry.py",
+   "source_path": "weave_bridge/core/registry.py",
+   "size": 3632,
+   "source_sha256": "43b7b7d3e6a202ae61ec0c8162df066bf51ae71a6f64f9b3bf4e39fe3711fad4",
+   "sha256": "43b7b7d3e6a202ae61ec0c8162df066bf51ae71a6f64f9b3bf4e39fe3711fad4"
+  },
+  {
+   "path": "weave_bridge/core/wave_packet.py",
+   "source_path": "weave_bridge/core/wave_packet.py",
+   "size": 6172,
+   "source_sha256": "a3b234892a8cfde7ffc922c5d2bda0fc0347680659f15f11f061408ea1e4dc31",
+   "sha256": "a3b234892a8cfde7ffc922c5d2bda0fc0347680659f15f11f061408ea1e4dc31"
+  },
+  {
+   "path": "weave_bridge/core/__init__.py",
+   "source_path": "weave_bridge/core/__init__.py",
+   "size": 461,
+   "source_sha256": "4a4f2f82eaae9a31cd49c19187c2fef3fe25f2a21c2e277ad683c91789eb75aa",
+   "sha256": "4a4f2f82eaae9a31cd49c19187c2fef3fe25f2a21c2e277ad683c91789eb75aa"
+  },
+  {
+   "path": "weave_bridge/integrations/papercrane_native.py",
+   "source_path": "weave_bridge/integrations/papercrane_native.py",
+   "size": 8892,
+   "source_sha256": "7b1f797cbd2a00a0cfb5b3963d30c96c92954202fcb807dd7c212111887010e9",
+   "sha256": "7b1f797cbd2a00a0cfb5b3963d30c96c92954202fcb807dd7c212111887010e9"
+  },
+  {
+   "path": "weave_bridge/integrations/papercrane_real.py",
+   "source_path": "weave_bridge/integrations/papercrane_real.py",
+   "size": 18599,
+   "source_sha256": "e83d7f904eedfa7733325add5ca0acc7eab4700ca960f05897c489405d985654",
+   "sha256": "e83d7f904eedfa7733325add5ca0acc7eab4700ca960f05897c489405d985654"
+  },
+  {
+   "path": "weave_bridge/integrations/wos_real.py",
+   "source_path": "weave_bridge/integrations/wos_real.py",
+   "size": 2034,
+   "source_sha256": "3c6900df0601dc6ed605f1170a3a5fdfcd8dd31c9c6542b2129cc2eb3d1afaed",
+   "sha256": "3c6900df0601dc6ed605f1170a3a5fdfcd8dd31c9c6542b2129cc2eb3d1afaed"
+  },
+  {
+   "path": "weave_bridge/integrations/__init__.py",
+   "source_path": "weave_bridge/integrations/__init__.py",
+   "size": 154,
+   "source_sha256": "1a036d10402fa51a26e70bb88bdba0ee3d0939ec3f3b3d01cbc48cf057f369b3",
+   "sha256": "1a036d10402fa51a26e70bb88bdba0ee3d0939ec3f3b3d01cbc48cf057f369b3"
+  },
+  {
+   "path": "weave_bridge/quantum/prob_native_bridge.py",
+   "source_path": "weave_bridge/quantum/prob_native_bridge.py",
+   "size": 7805,
+   "source_sha256": "5d8928c68a0bdd4a99f8101fdf7ef8946ac955ec3f662dea0bdd4aea3fae14e7",
+   "sha256": "5d8928c68a0bdd4a99f8101fdf7ef8946ac955ec3f662dea0bdd4aea3fae14e7"
+  },
+  {
+   "path": "weave_bridge/quantum/__init__.py",
+   "source_path": "weave_bridge/quantum/__init__.py",
+   "size": 151,
+   "source_sha256": "fe4c4f40321a9c193bcd81e11e6c182c2add7a5aa4477af5fd9229bde80b261b",
+   "sha256": "fe4c4f40321a9c193bcd81e11e6c182c2add7a5aa4477af5fd9229bde80b261b"
+  },
+  {
+   "path": "weave_bridge/rhythm/brain_to_chrono.py",
+   "source_path": "weave_bridge/rhythm/brain_to_chrono.py",
+   "size": 13210,
+   "source_sha256": "0e64e7cc459dba82953838102d4c2a139968aece36adeca3169c8dc0df4002b3",
+   "sha256": "0e64e7cc459dba82953838102d4c2a139968aece36adeca3169c8dc0df4002b3"
+  },
+  {
+   "path": "weave_bridge/rhythm/__init__.py",
+   "source_path": "weave_bridge/rhythm/__init__.py",
+   "size": 386,
+   "source_sha256": "26e98352a1631d7724172bcd66c86d566733241948854e1cd22be3d54801310c",
+   "sha256": "26e98352a1631d7724172bcd66c86d566733241948854e1cd22be3d54801310c"
+  },
+  {
+   "path": "weave_bridge/sync/kuramoto_shared.py",
+   "source_path": "weave_bridge/sync/kuramoto_shared.py",
+   "size": 7305,
+   "source_sha256": "02066e5a61ad66c4b49bb3863a5a1a9b23dfa71b34bca28a663bd74fce1cdaa3",
+   "sha256": "02066e5a61ad66c4b49bb3863a5a1a9b23dfa71b34bca28a663bd74fce1cdaa3"
+  },
+  {
+   "path": "weave_bridge/sync/__init__.py",
+   "source_path": "weave_bridge/sync/__init__.py",
+   "size": 128,
+   "source_sha256": "1e373d0471b8752033d25c073262dcc838a5cc02e891422835e4dc9d3696880a",
+   "sha256": "1e373d0471b8752033d25c073262dcc838a5cc02e891422835e4dc9d3696880a"
+  }
+ ]
+}

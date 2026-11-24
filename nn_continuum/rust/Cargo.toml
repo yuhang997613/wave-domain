@@ -1,0 +1,16 @@
+[package]
+name = "nn_continuum"
+version = "0.1.0"
+edition = "2021"
+description = "nn_continuum — NN 连续化创构: 弦/布洛赫球连续化 × 唯象驱动 × 泛域波场 × QTM 双解释 × nnqs 工具链 (Rust 完整实现, 零依赖)"
+
+[[bin]]
+name = "nn_continuum"
+path = "src/main.rs"
+
+[lib]
+name = "nn_continuum"
+path = "src/lib.rs"
+
+# 独立 crate: 脱离 WeaveSummer 根 workspace
+[workspace]

@@ -1,0 +1,316 @@
+{
+  "P1_pdg_spectrum": {
+    "dataset": "PDG rho-meson spectrum (data_cache/pdg_rho_dataset.json)",
+    "states": [
+      {
+        "name": "rho(770)",
+        "n": 1,
+        "m_exp_GeV": 0.77526,
+        "err_GeV": 0.00023,
+        "tier": 1
+      },
+      {
+        "name": "rho(1450)",
+        "n": 2,
+        "m_exp_GeV": 1.465,
+        "err_GeV": 0.025,
+        "tier": 1
+      },
+      {
+        "name": "rho(1700)",
+        "n": 3,
+        "m_exp_GeV": 1.72,
+        "err_GeV": 0.02,
+        "tier": 2
+      },
+      {
+        "name": "rho(1900)",
+        "n": 4,
+        "m_exp_GeV": 1.909,
+        "err_GeV": 0.017,
+        "tier": 2
+      },
+      {
+        "name": "rho(2150)",
+        "n": 5,
+        "m_exp_GeV": 2.007,
+        "err_GeV": 0.03,
+        "tier": 2
+      }
+    ],
+    "hard_wall_default": {
+      "Lambda_QCD_GeV": 0.3,
+      "m_pred_GeV": [
+        0.7214,
+        1.656,
+        2.5961,
+        3.5374,
+        4.4793
+      ],
+      "rms_rel_dev": 0.7108220814474344
+    },
+    "soft_wall_default": {
+      "c_GeV2": 0.5,
+      "m_pred_GeV": [
+        1.7321,
+        2.2361,
+        2.6458,
+        3.0,
+        3.3166
+      ],
+      "rms_rel_dev": 0.7539569966647907
+    },
+    "fits": {
+      "A": {
+        "error_floor": 0.0,
+        "hard_wall_fit": {
+          "Lambda_QCD_GeV": 0.32102,
+          "sigma_GeV": 9.5e-05,
+          "m_pred_GeV": [
+            0.772,
+            1.7721,
+            2.778,
+            3.7853,
+            4.7932
+          ],
+          "chi2": 23958.3,
+          "chi2_per_dof": 5989.58,
+          "p_value": 0.0,
+          "rms_rel_dev": 0.814320095477156
+        },
+        "soft_wall_fit": {
+          "c_GeV2": 0.10023,
+          "sigma_GeV2": 5.9e-05,
+          "m_pred_GeV": [
+            0.7755,
+            1.0012,
+            1.1846,
+            1.3432,
+            1.485
+          ],
+          "chi2": 1788.76,
+          "chi2_per_dof": 447.19,
+          "p_value": 0.0,
+          "rms_rel_dev": 0.26557159187526574
+        }
+      },
+      "B": {
+        "error_floor": 0.05,
+        "hard_wall_fit": {
+          "Lambda_QCD_GeV": 0.17941,
+          "sigma_GeV": 0.004317,
+          "m_pred_GeV": [
+            0.4315,
+            0.9904,
+            1.5526,
+            2.1155,
+            2.6788
+          ],
+          "chi2": 165.54,
+          "chi2_per_dof": 41.39,
+          "p_value": 0.0,
+          "rms_rel_dev": 0.2949071445727423
+        },
+        "soft_wall_fit": {
+          "c_GeV2": 0.14864,
+          "sigma_GeV2": 0.007229,
+          "m_pred_GeV": [
+            0.9444,
+            1.2192,
+            1.4426,
+            1.6357,
+            1.8084
+          ],
+          "chi2": 50.32,
+          "chi2_per_dof": 12.58,
+          "p_value": 3.09e-10,
+          "rms_rel_dev": 0.1625107420622306
+        }
+      }
+    }
+  },
+  "P2_uncertainty": {
+    "rng_seed": 2027,
+    "n_samples": 20000,
+    "eta_over_s_finite_coupling": {
+      "input": "lambda ~ Normal(10, 3), truncated at 0.5; formula (1/4pi)(1 + 135 zeta(3)/(8 lambda^(3/2)))",
+      "median": 0.13047,
+      "ci68_lo": 0.11384,
+      "ci68_hi": 0.1657,
+      "kss_bound": 0.079577,
+      "frac_above_kss": 1.0,
+      "frac_above_rhic_0p12": 0.7091,
+      "correction_eq_10pct_at_lambda": 34.52,
+      "correction_eq_25pct_at_lambda": 18.74,
+      "lambda_points": {
+        "10.0": 0.13062,
+        "30.0": 0.0894,
+        "100.0": 0.08119
+      }
+    },
+    "hard_wall_m1": {
+      "input": "Lambda_QCD ~ Normal(0.3, 0.02) GeV; m1 = gamma_1 * Lambda_QCD, gamma_1 = 2.4048",
+      "median": 0.7216,
+      "ci68_lo": 0.6744,
+      "ci68_hi": 0.7699
+    }
+  },
+  "P3_golden_vector": {
+    "tolerance_rel": 0.001,
+    "overall_pass": true,
+    "checks": {
+      "hard_wall_m1_GeV": {
+        "golden": 0.721,
+        "recomputed": 0.7215,
+        "rel_dev": 0.000693,
+        "pass": true
+      },
+      "soft_wall_m1_GeV": {
+        "golden": 1.732,
+        "recomputed": 1.732051,
+        "rel_dev": 2.9e-05,
+        "pass": true
+      },
+      "regge_slope_GeV2": {
+        "golden": 2.0,
+        "recomputed": 2.0,
+        "rel_dev": 0.0,
+        "pass": true
+      },
+      "entropy_density_GeV3": {
+        "golden": 1.199,
+        "recomputed": 1.199157,
+        "rel_dev": 0.000131,
+        "pass": true
+      },
+      "energy_density_GeV4": {
+        "golden": 0.27,
+        "recomputed": 0.26981,
+        "rel_dev": 0.000703,
+        "pass": true
+      },
+      "pressure_GeV4": {
+        "golden": 0.09,
+        "recomputed": 0.089937,
+        "rel_dev": 0.000703,
+        "pass": true
+      },
+      "eta_over_s": {
+        "golden": 0.0796,
+        "recomputed": 0.079577,
+        "rel_dev": 0.000283,
+        "pass": true
+      },
+      "jet_quenching_GeV2_per_fm": {
+        "golden": 1.07,
+        "recomputed": 1.06896,
+        "rel_dev": 0.000972,
+        "pass": true
+      },
+      "cv_slope": {
+        "golden": 0.6366,
+        "recomputed": 0.63662,
+        "rel_dev": 3.1e-05,
+        "pass": true
+      },
+      "cv_r2": {
+        "golden": 1.0,
+        "recomputed": 1.0,
+        "rel_dev": 0.0,
+        "pass": true
+      },
+      "rhic_chi2_per_dof": {
+        "golden": 1.611,
+        "recomputed": 1.611409,
+        "rel_dev": 0.000254,
+        "pass": true
+      },
+      "lhc_chi2_per_dof": {
+        "golden": 1.809,
+        "recomputed": 1.808917,
+        "rel_dev": 4.6e-05,
+        "pass": true
+      },
+      "ligo_chi2_per_dof": {
+        "golden": 0.002667,
+        "recomputed": 0.002667,
+        "rel_dev": 0.000125,
+        "pass": true
+      }
+    },
+    "recomputed": {
+      "hard_wall_m1_GeV": 0.7215,
+      "soft_wall_m1_GeV": 1.732051,
+      "regge_slope_GeV2": 2.0,
+      "entropy_density_GeV3": 1.199157,
+      "energy_density_GeV4": 0.26981,
+      "pressure_GeV4": 0.089937,
+      "eta_over_s": 0.079577,
+      "jet_quenching_GeV2_per_fm": 1.06896,
+      "cv_slope": 0.63662,
+      "cv_r2": 1.0,
+      "rhic_chi2_per_dof": 1.611409,
+      "lhc_chi2_per_dof": 1.808917,
+      "ligo_chi2_per_dof": 0.002667
+    }
+  },
+  "meta": {
+    "paper": "2027-3 Holographic phenomenological open-source toolchain (AdS/QCD)",
+    "run_date": "2026-08-23",
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0",
+    "host": "LAPTOP-UH3TSCLD",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "core_scripts_verified": [
+      {
+        "script": "qcd_holographic_experiments.py",
+        "exit_code": 0,
+        "log": "qcd_experiments_run.log"
+      },
+      {
+        "script": "experimental_data_comparison.py",
+        "exit_code": 0,
+        "log": "comparison_run.log"
+      }
+    ],
+    "pdg_dataset": {
+      "file": "data_cache/pdg_rho_dataset.json",
+      "tier1_points": 2,
+      "tier2_points": 3,
+      "sources": {
+        "rho770": {
+          "value": "775.26 +/- 0.23 MeV",
+          "edition": "PDG 2024 Review of Particle Physics, S. Navas et al., Phys. Rev. D 110, 030001 (2024)",
+          "table": "Light unflavored mesons summary table (rpp2024-tab-mesons-light.pdf, line: 'rho0 mass (Breit-Wigner) = 775.26 +/- 0.23 MeV')",
+          "url": "https://pdg.lbl.gov/2024/tables/rpp2024-tab-mesons-light.pdf",
+          "tier": 1,
+          "retrieval": "downloaded official PDG PDF; mass extracted from summary table text"
+        },
+        "rho1450": {
+          "value": "1465 +/- 25 MeV",
+          "edition": "PDG Live API (pdglive.lbl.gov), edition 2026, PDG ID M105, type OUR AVERAGE",
+          "url": "https://pdglive.lbl.gov/api/summaries/M105",
+          "tier": 1,
+          "retrieval": "live REST query of PDG API, request_timestamp 2026-08-23 08:03:33 PST, comment: 'This is only an educated guess; the error given is larger than the error on the average of the published values.'"
+        },
+        "rho1700": {
+          "value": "1720 +/- 20 MeV",
+          "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+          "tier": 2
+        },
+        "rho1900": {
+          "value": "1909 +/- 17 MeV",
+          "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+          "tier": 2
+        },
+        "rho2150": {
+          "value": "2007 +/- 30 MeV",
+          "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+          "tier": 2
+        }
+      }
+    }
+  }
+}

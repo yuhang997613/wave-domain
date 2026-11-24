@@ -1,0 +1,105 @@
+// nn_continuum P2 C2a cosim - QIS-1 v3.0 wave-op urgency stream (trace.qis2)
+// source: weights/wave_policy_deep_quick.npz theta -> mixed(seed0,60tick) decision trace
+// encoding: one micro-batch per 5 ticks = one wave-net policy forward pass;
+//   each instruction imm = lane urgency Q1.6 (int(mult*64), mult = batch mean);
+//   rd=2 = wave register psi (net program); MRT rd=0 reads urgency to scheduler
+// opcode check: WCONV/WATT/WPOOL/WNORM/MRT/HLT in toolchain.QIS_TABLE;
+//   ACT_CU 0x2E = complex-quantized CU proposed pseudo instr (toolchain._emit_qis)
+
+// batch t=0..4 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9262]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=123']  <-- per-lane urgency Q1.6 quantization
+00  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+01  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+02  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+03  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+04  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+05  0x07B02024  MRT        rd=0 rs1=2 rs2=0 imm=123
+// batch t=5..9 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+06  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+07  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+08  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+09  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+10  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+11  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=10..14 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+12  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+13  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+14  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+15  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+16  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+17  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=15..19 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+18  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+19  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+20  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+21  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+22  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+23  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=20..24 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+24  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+25  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+26  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+27  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+28  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+29  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=25..29 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+30  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+31  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+32  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+33  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+34  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+35  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=30..34 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+36  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+37  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+38  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+39  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+40  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+41  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=35..39 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+42  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+43  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+44  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+45  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+46  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+47  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=40..44 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+48  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+49  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+50  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+51  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+52  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+53  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=45..49 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+54  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+55  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+56  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+57  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+58  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+59  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=50..54 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+60  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+61  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+62  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+63  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+64  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+65  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+// batch t=55..59 (5 ticks)  avg_mult=[1.8195, 1.2196, 1.4599, 1.861, 1.1364, 1.9858]
+//   lane imms ['imm=116', 'imm=78', 'imm=93', 'imm=119', 'imm=73', 'imm=127']  <-- per-lane urgency Q1.6 quantization
+66  0x07402210  WCONV      rd=2 rs1=2 rs2=0 imm=116
+67  0x04E02214  WATT       rd=2 rs1=2 rs2=0 imm=78
+68  0x05D02218  WPOOL      rd=2 rs1=2 rs2=0 imm=93
+69  0x0770221C  WNORM      rd=2 rs1=2 rs2=0 imm=119
+70  0x0490222E  ACT_CU     rd=2 rs1=2 rs2=0 imm=73
+71  0x07F02024  MRT        rd=0 rs1=2 rs2=0 imm=127
+72  0x000000FF  HLT        rd=0 rs1=0 rs2=0 imm=0

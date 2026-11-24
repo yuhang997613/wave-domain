@@ -1,0 +1,9 @@
+{
+  "version_id": "demo_workflow_updated",
+  "workflow_name": "demo_workflow",
+  "version_name": "updated",
+  "timestamp": "20260522_181429",
+  "message": "添加 task4",
+  "hash": "a5066429c9671720",
+  "task_count": 4
+}

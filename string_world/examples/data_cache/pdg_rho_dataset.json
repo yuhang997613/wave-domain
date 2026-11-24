@@ -1,0 +1,76 @@
+{
+  "dataset": "PDG rho-meson spectrum (curated subset)",
+  "purpose": "Real experimental reference for validating the holographic meson spectrum models in the AdS/QCD toolkit",
+  "retrieved": "2026-08-23",
+  "sources": {
+    "rho770": {
+      "value": "775.26 +/- 0.23 MeV",
+      "edition": "PDG 2024 Review of Particle Physics, S. Navas et al., Phys. Rev. D 110, 030001 (2024)",
+      "table": "Light unflavored mesons summary table (rpp2024-tab-mesons-light.pdf, line: 'rho0 mass (Breit-Wigner) = 775.26 +/- 0.23 MeV')",
+      "url": "https://pdg.lbl.gov/2024/tables/rpp2024-tab-mesons-light.pdf",
+      "tier": 1,
+      "retrieval": "downloaded official PDG PDF; mass extracted from summary table text"
+    },
+    "rho1450": {
+      "value": "1465 +/- 25 MeV",
+      "edition": "PDG Live API (pdglive.lbl.gov), edition 2026, PDG ID M105, type OUR AVERAGE",
+      "url": "https://pdglive.lbl.gov/api/summaries/M105",
+      "tier": 1,
+      "retrieval": "live REST query of PDG API, request_timestamp 2026-08-23 08:03:33 PST, comment: 'This is only an educated guess; the error given is larger than the error on the average of the published values.'"
+    },
+    "rho1700": {
+      "value": "1720 +/- 20 MeV",
+      "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+      "tier": 2
+    },
+    "rho1900": {
+      "value": "1909 +/- 17 MeV",
+      "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+      "tier": 2
+    },
+    "rho2150": {
+      "value": "2007 +/- 30 MeV",
+      "edition": "PDG 2022 Review of Particle Physics, R.L. Workman et al., PTEP 2022, 083C01 (literature value; not re-fetched)",
+      "tier": 2
+    }
+  },
+  "states": [
+    {
+      "name": "rho(770)",
+      "n": 1,
+      "mass_GeV": 0.77526,
+      "err_GeV": 0.00023,
+      "width_GeV": 0.1474,
+      "tier": 1
+    },
+    {
+      "name": "rho(1450)",
+      "n": 2,
+      "mass_GeV": 1.465,
+      "err_GeV": 0.025,
+      "tier": 1
+    },
+    {
+      "name": "rho(1700)",
+      "n": 3,
+      "mass_GeV": 1.72,
+      "err_GeV": 0.02,
+      "tier": 2
+    },
+    {
+      "name": "rho(1900)",
+      "n": 4,
+      "mass_GeV": 1.909,
+      "err_GeV": 0.017,
+      "tier": 2
+    },
+    {
+      "name": "rho(2150)",
+      "n": 5,
+      "mass_GeV": 2.007,
+      "err_GeV": 0.03,
+      "tier": 2
+    }
+  ],
+  "quantum_numbers": "I^G(J^PC) = 1+(1--) for all five states (PDG 2024 List of Mesons, rpp2024-qtab-mesons.pdf)"
+}
