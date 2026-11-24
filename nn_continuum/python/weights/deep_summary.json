@@ -1,0 +1,137 @@
+{
+ "cfg": {
+  "horizon": 100,
+  "pop": 14,
+  "epochs_sh": 6,
+  "epochs_dp": 6,
+  "adapt_epochs": 4,
+  "n_jit": 3,
+  "n_rand": 4
+ },
+ "n_params_shallow": 53,
+ "n_params_deep": 73,
+ "train_pairs": 17,
+ "battery_n": 8,
+ "baseline_battery": -80.38095238095238,
+ "baseline_test": {
+  "reward": -152.66666666666666,
+  "missed": 22.666666666666668,
+  "miss_ratio": 0.299227806467824,
+  "completed": 40.666666666666664,
+  "util": 0.9233333333333333,
+  "throttled": 85.66666666666667
+ },
+ "shallow_battery": -75.23809523809526,
+ "shallow_canon": 104.2,
+ "shallow_stress": {
+  "reward": -101.66666666666667,
+  "missed": 20.666666666666668,
+  "miss_ratio": 0.271570976924202,
+  "completed": 42.333333333333336,
+  "util": 0.9233333333333333,
+  "throttled": 85.66666666666667
+ },
+ "deep_battery": -73.47619047619048,
+ "deep_canon": 110.53333333333333,
+ "unseen_before_adapt": {
+  "reward": -94.0,
+  "missed": 21.0,
+  "miss_ratio": 0.2762420164789625,
+  "completed": 41.0,
+  "util": 0.9233333333333333,
+  "throttled": 85.66666666666667
+ },
+ "unseen_after_adapt": {
+  "reward": -87.66666666666667,
+  "missed": 21.0,
+  "miss_ratio": 0.27703708704147495,
+  "completed": 41.666666666666664,
+  "util": 0.9233333333333333,
+  "throttled": 85.66666666666667
+ },
+ "adapt_guard_used": true,
+ "shallow_curve": [
+  {
+   "epoch": 1,
+   "best": 454.0,
+   "mean": 293.7857142857143,
+   "sigma": 0.528
+  },
+  {
+   "epoch": 2,
+   "best": 457.0,
+   "mean": 329.57142857142856,
+   "sigma": 0.46464
+  },
+  {
+   "epoch": 3,
+   "best": 514.0,
+   "mean": 376.57142857142856,
+   "sigma": 0.4088832
+  },
+  {
+   "epoch": 4,
+   "best": 471.0,
+   "mean": 396.7142857142857,
+   "sigma": 0.359817216
+  },
+  {
+   "epoch": 5,
+   "best": 495.0,
+   "mean": 407.57142857142856,
+   "sigma": 0.31663915008
+  },
+  {
+   "epoch": 6,
+   "best": 488.0,
+   "mean": 398.7857142857143,
+   "sigma": 0.2786424520704
+  }
+ ],
+ "deep_curve": [
+  {
+   "epoch": 1,
+   "best": 421.0,
+   "mean": 303.7142857142857,
+   "sigma": 0.528
+  },
+  {
+   "epoch": 2,
+   "best": 424.0,
+   "mean": 308.2142857142857,
+   "sigma": 0.46464
+  },
+  {
+   "epoch": 3,
+   "best": 523.0,
+   "mean": 377.2142857142857,
+   "sigma": 0.4088832
+  },
+  {
+   "epoch": 4,
+   "best": 490.0,
+   "mean": 387.07142857142856,
+   "sigma": 0.359817216
+  },
+  {
+   "epoch": 5,
+   "best": 497.0,
+   "mean": 386.85714285714283,
+   "sigma": 0.31663915008
+  },
+  {
+   "epoch": 6,
+   "best": 509.0,
+   "mean": 397.92857142857144,
+   "sigma": 0.2786424520704
+  }
+ ],
+ "deltas": {
+  "deep_vs_baseline_battery": 6.905,
+  "deep_vs_shallow_battery": 1.762,
+  "shallow_vs_baseline_battery": 5.143,
+  "deep_gap": 184.01,
+  "shallow_gap": 179.438,
+  "adapt_gain": 6.333
+ }
+}

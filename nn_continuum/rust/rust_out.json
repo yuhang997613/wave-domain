@@ -1,0 +1,16 @@
+{
+  "rabi_pi_pop": 1.000000000,
+  "roundtrip_fid": 1.000000000,
+  "arc": 8.1545,
+  "tokens": 32,
+  "p1_h_discrete": 0.5000,
+  "p1_h_continuous": 0.5000,
+  "fid_h": 1.0000,
+  "p1_x_discrete": 0.9999,
+  "p1_x_continuous": 1.0000,
+  "kernel_gain": 0.7430,
+  "kernel_mean": 0.8609,
+  "self_parse_ok": true,
+  "qtm_dual_ok": true,
+  "all_ok": true
+}

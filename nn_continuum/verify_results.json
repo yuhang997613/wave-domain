@@ -1,0 +1,947 @@
+[
+ {
+  "v": "V1 弦连续化往返",
+  "ok": true,
+  "detail": "fidelity=1.00000000 arc=8.155 tokens=32",
+  "metric": {
+   "fidelity": 1.0,
+   "arc_len": 8.154523179686423,
+   "n_tokens": 32,
+   "ok": true
+  }
+ },
+ {
+  "v": "V2 唯象驱动",
+  "ok": true,
+  "detail": "rabi_p1=1.000000 flux_p1=0.000000 pho_p1=0.229767 tun_p1=0.000000",
+  "metric": {
+   "rabi": {
+    "p1": 1.0,
+    "rot_budget": 1.570796326794897,
+    "traj_len": 67
+   },
+   "flux": {
+    "p1": 0.0,
+    "rot_budget": 0.5,
+    "traj_len": 36
+   },
+   "photonic": {
+    "p1": 0.22976690142724895,
+    "rot_budget": 0.5,
+    "traj_len": 67
+   },
+   "tunnel": {
+    "p1": 0.0,
+    "rot_budget": 1.0,
+    "traj_len": 65
+   }
+  }
+ },
+ {
+  "v": "V3 泛域波场",
+  "ok": true,
+  "detail": "E0=1.0000 E1=1.000000 coh=0.0034 shape=(6, 40, 40)",
+  "metric": {
+   "energy0": 0.9999999999999998,
+   "energy1": 1.0000000000000002,
+   "q_amp_peak": 0.10840285892708955,
+   "q_spectrum_peak": 3.236938251507562,
+   "coherence": 0.0033810776489320068,
+   "shape": [
+    6,
+    40,
+    40
+   ]
+  }
+ },
+ {
+  "v": "V4 复域激活/不定像元",
+  "ok": true,
+  "detail": "capture: drift=0.009 uniform=0.003 gain_vs_uniform=3.45x",
+  "metric": {
+   "act": {
+    "modrelu": {
+     "norm_ratio": 1.129448810105774,
+     "phase_shift": 1.544311963831791e-17,
+     "sparsity": 0.0
+    },
+    "crelu": {
+     "norm_ratio": 0.5071945830293948,
+     "phase_shift": 0.9795948216869019,
+     "sparsity": 0.2451171875
+    },
+    "zrelu": {
+     "norm_ratio": 0.5097209429032635,
+     "phase_shift": 0.7795864121834438,
+     "sparsity": 0.501220703125
+    },
+    "ampgate": {
+     "norm_ratio": 0.3089936135665242,
+     "phase_shift": 1.628758056099922e-17,
+     "sparsity": 0.0
+    }
+   },
+   "pixels": {
+    "capture_initial": 0.0012893629272580942,
+    "capture_drifted": 0.008967226137957291,
+    "capture_uniform": 0.002600925924611854,
+    "gain_vs_uniform": 3.4477053164424527,
+    "gain_vs_initial": 6.954772739609183
+   }
+  }
+ },
+ {
+  "v": "V5 连续 kernel-OS",
+  "ok": true,
+  "detail": "served=36 missed=0 err_final=0.0098 gain 1.0→0.6396 mean=0.8598",
+  "metric": {
+   "served": 36,
+   "missed": 0,
+   "gain_final": 0.6396,
+   "gain_trace": [
+    1.0,
+    0.9499,
+    0.9007,
+    0.8537,
+    0.81,
+    0.7707,
+    0.7363,
+    0.7073,
+    0.6836,
+    0.6654,
+    0.6522,
+    0.6438
+   ],
+   "q_p1_final": 0.7183,
+   "stream_q_mean": 0.8598,
+   "target": 0.85,
+   "err_final": 0.0098
+  }
+ },
+ {
+  "v": "V6 QTM 双解释互通",
+  "ok": true,
+  "detail": "H: p1_d=0.5000 p1_c=0.5000 fid=1.0000 | Xπ: p1_d=0.9807 p1_c=1.0000",
+  "metric": {
+   "H": {
+    "p1_discrete": 0.5,
+    "p1_continuous": 0.5,
+    "p1_replayed_from_string": 0.6496,
+    "state_fidelity": 1.0,
+    "ok": true
+   },
+   "Xpi": {
+    "p1_discrete_replay": 0.9807,
+    "p1_continuous": 1.0,
+    "n_tokens": 128,
+    "arc": 3.1416,
+    "ok": true
+   }
+  }
+ },
+ {
+  "v": "V7 nnqs→QSL/QIS 工具链",
+  "ok": true,
+  "detail": "ins=4 codes=['0x50', '0x38', '0xf0', '0xff'] qsl_ok=434",
+  "metric": {
+   "qis": [
+    {
+     "op": "EMQ_RABI",
+     "code": 80,
+     "rd": 1,
+     "rs1": 1,
+     "rs2": 0,
+     "imm": 402,
+     "quantized": true
+    },
+    {
+     "op": "TTQ",
+     "code": 56,
+     "rd": 15,
+     "rs1": 1,
+     "rs2": 0,
+     "imm": 0
+    },
+    {
+     "op": "BARRIER",
+     "code": 240,
+     "rd": 0,
+     "rs1": 0,
+     "rs2": 0,
+     "imm": 0
+    },
+    {
+     "op": "HLT",
+     "code": 255,
+     "rd": 0,
+     "rs1": 0,
+     "rs2": 0,
+     "imm": 0
+    }
+   ],
+   "qsl": "fn main() {\n    let psi: wave;\n    let c0: wave;\n    // mapper bootstrap: nnqs has no wave source, add real qq init so readout has an operand\n    psi = qq(0);\n    // nnqs-only: qubit q0 @Q - no QSL value form (QIS target binds it to a gpr)\n    // nnqs-only: drive q0 rabi amp=3.14159265 dur=1.0 (qubit drive has no real-QSL builtin; QIS EMQ_RABI 0x50 imm-quantized path = round-trip B)\n    c0 = mrt(psi);\n    barrier;\n    return c0;\n}"
+  }
+ },
+ {
+  "v": "V8 自我指涉解耦",
+  "ok": true,
+  "detail": "meta=14 fixed_point=True acyclic=True spec_qis=5/29",
+  "metric": {
+   "rt": {
+    "n_meta": 14,
+    "errs": [],
+    "fixed_point": true
+   },
+   "graph": {
+    "acyclic": true,
+    "order": [
+     "bloch_string",
+     "kernel_os",
+     "wavefield",
+     "complex_act",
+     "phenomenology",
+     "qtm_dual",
+     "toolchain",
+     "selfref"
+    ]
+   },
+   "meta": {
+    "qis_entries_in_spec": 5,
+    "prod_entries_in_spec": 6,
+    "qis_entries_in_builtin": 29,
+    "spec_subset_of_builtin": true
+   }
+  }
+ },
+ {
+  "v": "V9 既有资产耦合核对",
+  "ok": true,
+  "detail": "20/20 项存在且含关键符号",
+  "metric": null
+ },
+ {
+  "v": "V10 Rust↔Python 跨语言一致性",
+  "ok": true,
+  "detail": "py_p1=1.000000 rs_p1=1.000000 diff=0.00e+00 rs_selfparse=True rs_qtm=True",
+  "metric": {
+   "rabi_pi_pop": 1.0,
+   "roundtrip_fid": 1.0,
+   "arc": 8.1545,
+   "tokens": 32,
+   "p1_h_discrete": 0.5,
+   "p1_h_continuous": 0.5,
+   "fid_h": 1.0,
+   "p1_x_discrete": 0.9999,
+   "p1_x_continuous": 1.0,
+   "kernel_gain": 0.743,
+   "kernel_mean": 0.8609,
+   "self_parse_ok": true,
+   "qtm_dual_ok": true,
+   "all_ok": true
+  }
+ },
+ {
+  "v": "V11 虚拟PCU环境/压力剖面",
+  "ok": true,
+  "detail": "compute_burst: miss=0.00 | quantum_io: miss=0.00 | thermal_wave: miss=0.00 | photonic_stream: miss=0.00 | mixed: miss=0.00 | stress_variance: miss=0.29",
+  "metric": {
+   "compute_burst": {
+    "profile": "compute_burst",
+    "t": 60,
+    "arrived": 54,
+    "completed": 33,
+    "missed": 0,
+    "miss_ratio": 0.0,
+    "reward": 74.0,
+    "util": 0.9861111111111112,
+    "throttled": 57
+   },
+   "quantum_io": {
+    "profile": "quantum_io",
+    "t": 60,
+    "arrived": 38,
+    "completed": 26,
+    "missed": 0,
+    "miss_ratio": 0.0,
+    "reward": 77.0,
+    "util": 0.8805555555555554,
+    "throttled": 39
+   },
+   "thermal_wave": {
+    "profile": "thermal_wave",
+    "t": 60,
+    "arrived": 35,
+    "completed": 25,
+    "missed": 0,
+    "miss_ratio": 0.0,
+    "reward": 54.0,
+    "util": 0.8972222222222223,
+    "throttled": 47
+   },
+   "photonic_stream": {
+    "profile": "photonic_stream",
+    "t": 60,
+    "arrived": 33,
+    "completed": 28,
+    "missed": 0,
+    "miss_ratio": 0.0,
+    "reward": 73.0,
+    "util": 0.8444444444444444,
+    "throttled": 39
+   },
+   "mixed": {
+    "profile": "mixed",
+    "t": 60,
+    "arrived": 38,
+    "completed": 29,
+    "missed": 0,
+    "miss_ratio": 0.0,
+    "reward": 69.0,
+    "util": 0.9305555555555556,
+    "throttled": 52
+   },
+   "stress_variance": {
+    "profile": "stress_variance",
+    "t": 60,
+    "arrived": 55,
+    "completed": 27,
+    "missed": 16,
+    "miss_ratio": 0.2909090909090909,
+    "reward": -83.0,
+    "util": 0.9583333333333334,
+    "throttled": 55
+   }
+  }
+ },
+ {
+  "v": "V12 波网络训练收益",
+  "ok": true,
+  "detail": "争用剖面 gain=+7.75 miss_delta=+0.50 epoch 952->956",
+  "metric": {
+   "cfg": {
+    "horizon": 100,
+    "pop": 14,
+    "epochs": 6,
+    "adapt_epochs": 5
+   },
+   "net": "policy",
+   "n_params": 53,
+   "baseline_train": {
+    "compute_burst": {
+     "reward": 119.33333333333333,
+     "missed": 1.0,
+     "miss_ratio": 0.014084507042253521,
+     "completed": 57.666666666666664,
+     "util": 0.96,
+     "throttled": 90.0
+    },
+    "quantum_io": {
+     "reward": 106.66666666666667,
+     "missed": 2.3333333333333335,
+     "miss_ratio": 0.03873517786561265,
+     "completed": 46.333333333333336,
+     "util": 0.9211111111111112,
+     "throttled": 74.66666666666667
+    },
+    "thermal_wave": {
+     "reward": 100.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 41.666666666666664,
+     "util": 0.8561111111111112,
+     "throttled": 65.0
+    },
+    "photonic_stream": {
+     "reward": 113.0,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 43.0,
+     "util": 0.7977777777777778,
+     "throttled": 53.666666666666664
+    },
+    "mixed": {
+     "reward": 103.66666666666667,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 42.0,
+     "util": 0.7811111111111114,
+     "throttled": 50.666666666666664
+    }
+   },
+   "trained_train": {
+    "compute_burst": {
+     "reward": 115.0,
+     "missed": 1.6666666666666667,
+     "miss_ratio": 0.023308819267578357,
+     "completed": 58.666666666666664,
+     "util": 0.9616666666666666,
+     "throttled": 90.66666666666667
+    },
+    "quantum_io": {
+     "reward": 119.0,
+     "missed": 1.6666666666666667,
+     "miss_ratio": 0.029073342116820375,
+     "completed": 47.666666666666664,
+     "util": 0.9188888888888891,
+     "throttled": 71.0
+    },
+    "thermal_wave": {
+     "reward": 97.66666666666667,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 41.0,
+     "util": 0.8583333333333334,
+     "throttled": 64.0
+    },
+    "photonic_stream": {
+     "reward": 115.0,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 44.0,
+     "util": 0.8066666666666668,
+     "throttled": 54.333333333333336
+    },
+    "mixed": {
+     "reward": 104.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 42.666666666666664,
+     "util": 0.7866666666666667,
+     "throttled": 50.333333333333336
+    }
+   },
+   "baseline_test": {
+    "reward": -152.66666666666666,
+    "missed": 22.666666666666668,
+    "miss_ratio": 0.299227806467824,
+    "completed": 40.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "unseen_before_adapt": {
+    "reward": -147.0,
+    "missed": 23.0,
+    "miss_ratio": 0.30310377546007206,
+    "completed": 39.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "unseen_after_adapt": {
+    "reward": -108.66666666666667,
+    "missed": 22.0,
+    "miss_ratio": 0.29068079792081547,
+    "completed": 41.333333333333336,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "baseline_contention": {
+    "compute_burst": {
+     "reward": 111.5,
+     "missed": 2.5,
+     "miss_ratio": 0.02976190476190476,
+     "completed": 60.0,
+     "util": 0.9575,
+     "throttled": 87.0
+    },
+    "quantum_io": {
+     "reward": 98.0,
+     "missed": 2.0,
+     "miss_ratio": 0.03389830508474576,
+     "completed": 41.0,
+     "util": 0.8116666666666668,
+     "throttled": 54.5
+    }
+   },
+   "trained_contention": {
+    "compute_burst": {
+     "reward": 126.5,
+     "missed": 1.5,
+     "miss_ratio": 0.017857142857142856,
+     "completed": 61.0,
+     "util": 0.9641666666666667,
+     "throttled": 89.5
+    },
+    "quantum_io": {
+     "reward": 98.5,
+     "missed": 2.0,
+     "miss_ratio": 0.03389830508474576,
+     "completed": 41.5,
+     "util": 0.8008333333333334,
+     "throttled": 51.5
+    }
+   },
+   "train_curve": [
+    {
+     "epoch": 1,
+     "best": 952.0,
+     "mean": 910.7142857142857,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 965.0,
+     "mean": 923.3571428571429,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 957.0,
+     "mean": 925.4285714285714,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 948.0,
+     "mean": 919.8571428571429,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 970.0,
+     "mean": 926.5714285714286,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 956.0,
+     "mean": 916.0,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "adapt_curve": [
+    {
+     "epoch": 1,
+     "best": -226.0,
+     "mean": -253.71428571428572,
+     "sigma": 0.264
+    },
+    {
+     "epoch": 2,
+     "best": -225.0,
+     "mean": -239.0,
+     "sigma": 0.23232
+    },
+    {
+     "epoch": 3,
+     "best": -226.0,
+     "mean": -247.64285714285714,
+     "sigma": 0.2044416
+    },
+    {
+     "epoch": 4,
+     "best": -225.0,
+     "mean": -248.07142857142858,
+     "sigma": 0.179908608
+    },
+    {
+     "epoch": 5,
+     "best": -225.0,
+     "mean": -232.28571428571428,
+     "sigma": 0.15831957504
+    }
+   ],
+   "deltas": {
+    "train_reward_gain": 1.6,
+    "train_miss_delta": 0.0,
+    "contention_reward_gain": 7.75,
+    "contention_miss_delta": 0.5,
+    "test_reward_gain_pre": 5.667,
+    "adapt_gain": 38.333
+   }
+  }
+ },
+ {
+  "v": "V13 未见剖面自适应",
+  "ok": true,
+  "detail": "基线=-152.7 泛化=-147.0 -> 自适应=-108.7 (adapt_gain=+38.33)",
+  "metric": {
+   "cfg": {
+    "horizon": 100,
+    "pop": 14,
+    "epochs": 6,
+    "adapt_epochs": 5
+   },
+   "net": "policy",
+   "n_params": 53,
+   "baseline_train": {
+    "compute_burst": {
+     "reward": 119.33333333333333,
+     "missed": 1.0,
+     "miss_ratio": 0.014084507042253521,
+     "completed": 57.666666666666664,
+     "util": 0.96,
+     "throttled": 90.0
+    },
+    "quantum_io": {
+     "reward": 106.66666666666667,
+     "missed": 2.3333333333333335,
+     "miss_ratio": 0.03873517786561265,
+     "completed": 46.333333333333336,
+     "util": 0.9211111111111112,
+     "throttled": 74.66666666666667
+    },
+    "thermal_wave": {
+     "reward": 100.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 41.666666666666664,
+     "util": 0.8561111111111112,
+     "throttled": 65.0
+    },
+    "photonic_stream": {
+     "reward": 113.0,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 43.0,
+     "util": 0.7977777777777778,
+     "throttled": 53.666666666666664
+    },
+    "mixed": {
+     "reward": 103.66666666666667,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 42.0,
+     "util": 0.7811111111111114,
+     "throttled": 50.666666666666664
+    }
+   },
+   "trained_train": {
+    "compute_burst": {
+     "reward": 115.0,
+     "missed": 1.6666666666666667,
+     "miss_ratio": 0.023308819267578357,
+     "completed": 58.666666666666664,
+     "util": 0.9616666666666666,
+     "throttled": 90.66666666666667
+    },
+    "quantum_io": {
+     "reward": 119.0,
+     "missed": 1.6666666666666667,
+     "miss_ratio": 0.029073342116820375,
+     "completed": 47.666666666666664,
+     "util": 0.9188888888888891,
+     "throttled": 71.0
+    },
+    "thermal_wave": {
+     "reward": 97.66666666666667,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 41.0,
+     "util": 0.8583333333333334,
+     "throttled": 64.0
+    },
+    "photonic_stream": {
+     "reward": 115.0,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 44.0,
+     "util": 0.8066666666666668,
+     "throttled": 54.333333333333336
+    },
+    "mixed": {
+     "reward": 104.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "completed": 42.666666666666664,
+     "util": 0.7866666666666667,
+     "throttled": 50.333333333333336
+    }
+   },
+   "baseline_test": {
+    "reward": -152.66666666666666,
+    "missed": 22.666666666666668,
+    "miss_ratio": 0.299227806467824,
+    "completed": 40.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "unseen_before_adapt": {
+    "reward": -147.0,
+    "missed": 23.0,
+    "miss_ratio": 0.30310377546007206,
+    "completed": 39.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "unseen_after_adapt": {
+    "reward": -108.66666666666667,
+    "missed": 22.0,
+    "miss_ratio": 0.29068079792081547,
+    "completed": 41.333333333333336,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "baseline_contention": {
+    "compute_burst": {
+     "reward": 111.5,
+     "missed": 2.5,
+     "miss_ratio": 0.02976190476190476,
+     "completed": 60.0,
+     "util": 0.9575,
+     "throttled": 87.0
+    },
+    "quantum_io": {
+     "reward": 98.0,
+     "missed": 2.0,
+     "miss_ratio": 0.03389830508474576,
+     "completed": 41.0,
+     "util": 0.8116666666666668,
+     "throttled": 54.5
+    }
+   },
+   "trained_contention": {
+    "compute_burst": {
+     "reward": 126.5,
+     "missed": 1.5,
+     "miss_ratio": 0.017857142857142856,
+     "completed": 61.0,
+     "util": 0.9641666666666667,
+     "throttled": 89.5
+    },
+    "quantum_io": {
+     "reward": 98.5,
+     "missed": 2.0,
+     "miss_ratio": 0.03389830508474576,
+     "completed": 41.5,
+     "util": 0.8008333333333334,
+     "throttled": 51.5
+    }
+   },
+   "train_curve": [
+    {
+     "epoch": 1,
+     "best": 952.0,
+     "mean": 910.7142857142857,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 965.0,
+     "mean": 923.3571428571429,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 957.0,
+     "mean": 925.4285714285714,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 948.0,
+     "mean": 919.8571428571429,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 970.0,
+     "mean": 926.5714285714286,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 956.0,
+     "mean": 916.0,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "adapt_curve": [
+    {
+     "epoch": 1,
+     "best": -226.0,
+     "mean": -253.71428571428572,
+     "sigma": 0.264
+    },
+    {
+     "epoch": 2,
+     "best": -225.0,
+     "mean": -239.0,
+     "sigma": 0.23232
+    },
+    {
+     "epoch": 3,
+     "best": -226.0,
+     "mean": -247.64285714285714,
+     "sigma": 0.2044416
+    },
+    {
+     "epoch": 4,
+     "best": -225.0,
+     "mean": -248.07142857142858,
+     "sigma": 0.179908608
+    },
+    {
+     "epoch": 5,
+     "best": -225.0,
+     "mean": -232.28571428571428,
+     "sigma": 0.15831957504
+    }
+   ],
+   "deltas": {
+    "train_reward_gain": 1.6,
+    "train_miss_delta": 0.0,
+    "contention_reward_gain": 7.75,
+    "contention_miss_delta": 0.5,
+    "test_reward_gain_pre": 5.667,
+    "adapt_gain": 38.333
+   }
+  }
+ },
+ {
+  "v": "V14 全栈深度特征",
+  "ok": true,
+  "detail": "deep F=12 shape=(6, 12) shallow F=7 shape=(6, 7) ring_var=0.3450",
+  "metric": {
+   "deep_shape": [
+    6,
+    12
+   ],
+   "shallow_shape": [
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "v": "V15 泛化强化(深度接入+随机化)",
+  "ok": true,
+  "detail": "零样本电池: 基线=-80.4 浅=-75.2 深度=-73.5 (deep-vs-base +6.9 deep-vs-shallow +1.8) | stress: 基线=-152.7 深度泛化=-94.0 自适应=-87.7",
+  "metric": {
+   "cfg": {
+    "horizon": 100,
+    "pop": 14,
+    "epochs_sh": 6,
+    "epochs_dp": 6,
+    "adapt_epochs": 4,
+    "n_jit": 3,
+    "n_rand": 4
+   },
+   "n_params_shallow": 53,
+   "n_params_deep": 73,
+   "train_pairs": 17,
+   "battery_n": 8,
+   "baseline_battery": -80.38095238095238,
+   "baseline_test": {
+    "reward": -152.66666666666666,
+    "missed": 22.666666666666668,
+    "miss_ratio": 0.299227806467824,
+    "completed": 40.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "shallow_battery": -75.23809523809526,
+   "shallow_canon": 104.2,
+   "shallow_stress": {
+    "reward": -101.66666666666667,
+    "missed": 20.666666666666668,
+    "miss_ratio": 0.271570976924202,
+    "completed": 42.333333333333336,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "deep_battery": -73.47619047619048,
+   "deep_canon": 110.53333333333333,
+   "unseen_before_adapt": {
+    "reward": -94.0,
+    "missed": 21.0,
+    "miss_ratio": 0.2762420164789625,
+    "completed": 41.0,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "unseen_after_adapt": {
+    "reward": -87.66666666666667,
+    "missed": 21.0,
+    "miss_ratio": 0.27703708704147495,
+    "completed": 41.666666666666664,
+    "util": 0.9233333333333333,
+    "throttled": 85.66666666666667
+   },
+   "adapt_guard_used": true,
+   "shallow_curve": [
+    {
+     "epoch": 1,
+     "best": 454.0,
+     "mean": 293.7857142857143,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 457.0,
+     "mean": 329.57142857142856,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 514.0,
+     "mean": 376.57142857142856,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 471.0,
+     "mean": 396.7142857142857,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 495.0,
+     "mean": 407.57142857142856,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 488.0,
+     "mean": 398.7857142857143,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "deep_curve": [
+    {
+     "epoch": 1,
+     "best": 421.0,
+     "mean": 303.7142857142857,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 424.0,
+     "mean": 308.2142857142857,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 523.0,
+     "mean": 377.2142857142857,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 490.0,
+     "mean": 387.07142857142856,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 497.0,
+     "mean": 386.85714285714283,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 509.0,
+     "mean": 397.92857142857144,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "deltas": {
+    "deep_vs_baseline_battery": 6.905,
+    "deep_vs_shallow_battery": 1.762,
+    "shallow_vs_baseline_battery": 5.143,
+    "deep_gap": 184.01,
+    "shallow_gap": 179.438,
+    "adapt_gain": 6.333
+   }
+  }
+ }
+]

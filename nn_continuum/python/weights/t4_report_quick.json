@@ -1,0 +1,122 @@
+{
+ "t4": {
+  "accel12": {
+   "mode_pass": {
+    "mode0_wconv": true,
+    "mode1_wpool": true,
+    "mode2_wnorm": true,
+    "mode3_act_cu": true
+   },
+   "unit": "rtl/tb_wave_accel12.v 4-mode PASS (5 checks)"
+  },
+  "inner_loop": {
+   "policy": "wave_policy_deep_quick.npz theta (F=12) on mixed/seed0/60tick",
+   "frames": {
+    "source": "decision state_field real (im=0 simplified)",
+    "batch_ticks": 5,
+    "quant": "Q1.7 counts = round(f*128) clip[-128,127]",
+    "frame_max_abs": [
+     43.0,
+     81.0
+    ]
+   },
+   "params_q17": {
+    "kc_re": [
+     -45,
+     -116,
+     -86
+    ],
+    "b1": -25,
+    "b1_float": -0.19638897183053258
+   },
+   "fixed_chain": [
+    "mode0_wconv",
+    "mode3_act_cu",
+    "mode1_wpool",
+    "mode2_wnorm"
+   ],
+   "dev_vs_floatRaw_lsb": {
+    "stage1_s1_wconv": [
+     0.97,
+     0.96
+    ],
+    "stage2_s2_act": [
+     0.68,
+     0.96
+    ],
+    "stage3_s3_pool": [
+     0.68,
+     0.96
+    ],
+    "stage4_s4_norm": [
+     34.64,
+     25.93
+    ]
+   },
+   "dev_vs_floatQ_lsb": {
+    "stage1_s1_wconv": [
+     0.5,
+     0.5
+    ],
+    "stage2_s2_act": [
+     0.48,
+     0.5
+    ],
+    "stage3_s3_pool": [
+     0.48,
+     0.5
+    ],
+    "stage4_s4_norm": [
+     37.47,
+     26.75
+    ]
+   },
+   "final_max_dev_lsb": {
+    "batch1": 34.64,
+    "batch2": 25.93
+   },
+   "stats": {
+    "reward": 75.0,
+    "missed": 0,
+    "util": 0.9305555555555556
+   },
+   "trace_mult_ctx": {
+    "batch1": [
+     1.8195,
+     1.2196,
+     1.4599,
+     1.861,
+     1.1364,
+     1.9262
+    ],
+    "batch2": [
+     1.8195,
+     1.2196,
+     1.4599,
+     1.861,
+     1.1364,
+     1.9858
+    ]
+   },
+   "policy_forward_ctx": {
+    "batch1": [
+     1.8195,
+     1.2196,
+     1.4599,
+     1.861,
+     1.1364,
+     1.9858
+    ],
+    "batch2": [
+     1.8195,
+     1.2196,
+     1.4599,
+     1.861,
+     1.1364,
+     1.9858
+    ]
+   }
+  },
+  "rtl_tb_inner": true
+ }
+}

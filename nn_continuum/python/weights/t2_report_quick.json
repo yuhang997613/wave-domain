@@ -1,0 +1,621 @@
+{
+ "task": "T2 decorrelation readout variants + F12 primitives ablation retest",
+ "config": {
+  "main": {
+   "pop": 14,
+   "epochs": 6,
+   "horizon": 100
+  },
+  "abl": {
+   "pop": 8,
+   "epochs": 4,
+   "horizon": 80
+  },
+  "train_pairs": 17,
+  "train_prof_seed": 123,
+  "eval_seeds": [
+   0,
+   1,
+   2
+  ],
+  "battery": "make_battery(77,8) name-grouped (deep_summary semantics)"
+ },
+ "baseline_edf_h100": {
+  "battery": -80.38095238095238,
+  "battery_names": [
+   "compute_burst_jit",
+   "quantum_io_jit",
+   "rand_onoff",
+   "rand_sin",
+   "rand_spike",
+   "rand_walk",
+   "thermal_wave_jit"
+  ],
+  "stress_pre": -152.66666666666666,
+  "canon": 108.6
+ },
+ "deep_summary_flat_reference": {
+  "battery": -73.47619047619048,
+  "stress_pre": -94.0,
+  "canon": 110.53333333333333,
+  "n_params": 73
+ },
+ "modes": {
+  "flat": {
+   "battery": -89.71428571428571,
+   "battery_names": [
+    "compute_burst_jit",
+    "quantum_io_jit",
+    "rand_onoff",
+    "rand_sin",
+    "rand_spike",
+    "rand_walk",
+    "thermal_wave_jit"
+   ],
+   "battery_detail": {
+    "compute_burst_jit": {
+     "reward": -38.666666666666664,
+     "missed": 16.333333333333332,
+     "miss_ratio": 0.20479470116493712,
+     "util": 0.971111111111111
+    },
+    "rand_spike": {
+     "reward": -149.66666666666666,
+     "missed": 25.666666666666668,
+     "miss_ratio": 0.26398367456175564,
+     "util": 0.9755555555555556
+    },
+    "thermal_wave_jit": {
+     "reward": 85.0,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "util": 0.7027777777777776
+    },
+    "rand_walk": {
+     "reward": 46.666666666666664,
+     "missed": 5.666666666666667,
+     "miss_ratio": 0.06659368728334246,
+     "util": 0.9355555555555556
+    },
+    "quantum_io_jit": {
+     "reward": 39.666666666666664,
+     "missed": 7.666666666666667,
+     "miss_ratio": 0.12999306175042125,
+     "util": 0.965
+    },
+    "rand_sin": {
+     "reward": -349.0,
+     "missed": 49.333333333333336,
+     "miss_ratio": 0.35444122576277204,
+     "util": 0.9805555555555556
+    },
+    "rand_onoff": {
+     "reward": -262.0,
+     "missed": 46.0,
+     "miss_ratio": 0.3654940185672351,
+     "util": 0.9855555555555555
+    }
+   },
+   "stress_pre": -115.0,
+   "canon": 108.93333333333332,
+   "canon_detail": {
+    "compute_burst": 113.66666666666667,
+    "quantum_io": 114.33333333333333,
+    "thermal_wave": 97.66666666666667,
+    "photonic_stream": 115.33333333333333,
+    "mixed": 103.66666666666667
+   },
+   "mode": "flat",
+   "n_params": 73,
+   "train17_sum": 505.0,
+   "curve": [
+    {
+     "epoch": 1,
+     "best": 421.0,
+     "mean": 302.0,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 374.0,
+     "mean": 292.2857142857143,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 476.0,
+     "mean": 368.2857142857143,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 505.0,
+     "mean": 376.64285714285717,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 505.0,
+     "mean": 410.42857142857144,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 452.0,
+     "mean": 402.35714285714283,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "seconds": 153.4,
+   "cem_seed": 41
+  },
+  "percol": {
+   "battery": -72.09523809523809,
+   "battery_names": [
+    "compute_burst_jit",
+    "quantum_io_jit",
+    "rand_onoff",
+    "rand_sin",
+    "rand_spike",
+    "rand_walk",
+    "thermal_wave_jit"
+   ],
+   "battery_detail": {
+    "compute_burst_jit": {
+     "reward": -7.0,
+     "missed": 15.0,
+     "miss_ratio": 0.1869212155056075,
+     "util": 0.9672222222222221
+    },
+    "rand_spike": {
+     "reward": -109.33333333333333,
+     "missed": 24.666666666666668,
+     "miss_ratio": 0.2534384654320772,
+     "util": 0.9755555555555556
+    },
+    "thermal_wave_jit": {
+     "reward": 85.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "util": 0.7161111111111108
+    },
+    "rand_walk": {
+     "reward": 62.666666666666664,
+     "missed": 5.666666666666667,
+     "miss_ratio": 0.06513409961685825,
+     "util": 0.9466666666666667
+    },
+    "quantum_io_jit": {
+     "reward": 44.666666666666664,
+     "missed": 8.0,
+     "miss_ratio": 0.13545445534740808,
+     "util": 0.965
+    },
+    "rand_sin": {
+     "reward": -345.3333333333333,
+     "missed": 51.333333333333336,
+     "miss_ratio": 0.36807215766360707,
+     "util": 0.9805555555555556
+    },
+    "rand_onoff": {
+     "reward": -235.66666666666666,
+     "missed": 44.0,
+     "miss_ratio": 0.35007009504600295,
+     "util": 0.9855555555555555
+    }
+   },
+   "stress_pre": -113.0,
+   "canon": 107.53333333333333,
+   "canon_detail": {
+    "compute_burst": 110.33333333333333,
+    "quantum_io": 110.66666666666667,
+    "thermal_wave": 96.0,
+    "photonic_stream": 115.0,
+    "mixed": 105.66666666666667
+   },
+   "mode": "percol",
+   "n_params": 157,
+   "train17_sum": 498.0,
+   "curve": [
+    {
+     "epoch": 1,
+     "best": 374.0,
+     "mean": 181.5,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 450.0,
+     "mean": 289.57142857142856,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 482.0,
+     "mean": 332.0,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 451.0,
+     "mean": 402.42857142857144,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 498.0,
+     "mean": 416.7857142857143,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 489.0,
+     "mean": 398.7857142857143,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "seconds": 149.0,
+   "cem_seed": 41
+  },
+  "attn_pool": {
+   "battery": -75.66666666666666,
+   "battery_names": [
+    "compute_burst_jit",
+    "quantum_io_jit",
+    "rand_onoff",
+    "rand_sin",
+    "rand_spike",
+    "rand_walk",
+    "thermal_wave_jit"
+   ],
+   "battery_detail": {
+    "compute_burst_jit": {
+     "reward": 4.666666666666667,
+     "missed": 13.0,
+     "miss_ratio": 0.16193944188499543,
+     "util": 0.9672222222222221
+    },
+    "rand_spike": {
+     "reward": -151.33333333333334,
+     "missed": 25.333333333333332,
+     "miss_ratio": 0.2586005271150053,
+     "util": 0.9755555555555556
+    },
+    "thermal_wave_jit": {
+     "reward": 85.33333333333333,
+     "missed": 0.0,
+     "miss_ratio": 0.0,
+     "util": 0.7177777777777777
+    },
+    "rand_walk": {
+     "reward": 67.66666666666667,
+     "missed": 4.0,
+     "miss_ratio": 0.04597701149425287,
+     "util": 0.9322222222222223
+    },
+    "quantum_io_jit": {
+     "reward": 60.333333333333336,
+     "missed": 6.666666666666667,
+     "miss_ratio": 0.11313807116661712,
+     "util": 0.965
+    },
+    "rand_sin": {
+     "reward": -377.6666666666667,
+     "missed": 54.0,
+     "miss_ratio": 0.38758180815917304,
+     "util": 0.9805555555555556
+    },
+    "rand_onoff": {
+     "reward": -218.66666666666666,
+     "missed": 43.0,
+     "miss_ratio": 0.3411989785241636,
+     "util": 0.9855555555555555
+    }
+   },
+   "stress_pre": -99.0,
+   "canon": 107.93333333333332,
+   "canon_detail": {
+    "compute_burst": 105.33333333333333,
+    "quantum_io": 118.66666666666667,
+    "thermal_wave": 98.0,
+    "photonic_stream": 115.33333333333333,
+    "mixed": 102.33333333333333
+   },
+   "mode": "attn_pool",
+   "n_params": 61,
+   "train17_sum": 531.0,
+   "curve": [
+    {
+     "epoch": 1,
+     "best": 511.0,
+     "mean": 376.2142857142857,
+     "sigma": 0.528
+    },
+    {
+     "epoch": 2,
+     "best": 504.0,
+     "mean": 365.2857142857143,
+     "sigma": 0.46464
+    },
+    {
+     "epoch": 3,
+     "best": 531.0,
+     "mean": 392.7142857142857,
+     "sigma": 0.4088832
+    },
+    {
+     "epoch": 4,
+     "best": 501.0,
+     "mean": 412.42857142857144,
+     "sigma": 0.359817216
+    },
+    {
+     "epoch": 5,
+     "best": 474.0,
+     "mean": 417.14285714285717,
+     "sigma": 0.31663915008
+    },
+    {
+     "epoch": 6,
+     "best": 485.0,
+     "mean": 422.2857142857143,
+     "sigma": 0.2786424520704
+    }
+   ],
+   "seconds": 154.5,
+   "cem_seed": 41
+  }
+ },
+ "mode_table": [
+  {
+   "mode": "flat",
+   "battery": -89.714,
+   "stress_pre": -115.0,
+   "canon": 108.933,
+   "n_params": 73,
+   "train17_sum": 505.0,
+   "seconds": 153.4
+  },
+  {
+   "mode": "percol",
+   "battery": -72.095,
+   "stress_pre": -113.0,
+   "canon": 107.533,
+   "n_params": 157,
+   "train17_sum": 498.0,
+   "seconds": 149.0
+  },
+  {
+   "mode": "attn_pool",
+   "battery": -75.667,
+   "stress_pre": -99.0,
+   "canon": 107.933,
+   "n_params": 61,
+   "train17_sum": 531.0,
+   "seconds": 154.5
+  }
+ ],
+ "selection": {
+  "winner": "percol",
+  "beats_flat": true,
+  "battery": {
+   "flat": -89.714,
+   "percol": -72.095,
+   "attn_pool": -75.667
+  },
+  "note": "chose percol: reworked readout beats flat on battery -> ablation tests the unlock"
+ },
+ "ablation": {
+  "winner": {
+   "mode": "percol",
+   "family": "primitives",
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "budget": {
+    "pop": 8,
+    "epochs": 4,
+    "horizon": 80
+   },
+   "offsets": [
+    0,
+    1,
+    2
+   ],
+   "per_offset": [
+    {
+     "offset": 0,
+     "control": {
+      "battery": -26.524,
+      "stress_pre": -66.667,
+      "canon": 89.867
+     },
+     "ablated": {
+      "battery": -31.429,
+      "stress_pre": -74.0,
+      "canon": 91.133
+     },
+     "delta_battery": 4.905,
+     "delta_stress_pre": 7.333,
+     "delta_canon": -1.267,
+     "curves_equal": false,
+     "mask_calls": 53680
+    },
+    {
+     "offset": 1,
+     "control": {
+      "battery": -32.286,
+      "stress_pre": -80.333,
+      "canon": 89.333
+     },
+     "ablated": {
+      "battery": -29.905,
+      "stress_pre": -51.0,
+      "canon": 91.0
+     },
+     "delta_battery": -2.381,
+     "delta_stress_pre": -29.333,
+     "delta_canon": -1.667,
+     "curves_equal": false,
+     "mask_calls": 53680
+    },
+    {
+     "offset": 2,
+     "control": {
+      "battery": -25.238,
+      "stress_pre": -56.0,
+      "canon": 91.6
+     },
+     "ablated": {
+      "battery": -28.048,
+      "stress_pre": -64.667,
+      "canon": 89.333
+     },
+     "delta_battery": 2.81,
+     "delta_stress_pre": 8.667,
+     "delta_canon": 2.267,
+     "curves_equal": false,
+     "mask_calls": 53680
+    }
+   ],
+   "deltas": {
+    "battery": [
+     4.905,
+     -2.381,
+     2.81
+    ],
+    "stress_pre": [
+     7.333,
+     -29.333,
+     8.667
+    ]
+   },
+   "signs": {
+    "battery": [
+     1,
+     -1,
+     1
+    ],
+    "stress_pre": [
+     1,
+     -1,
+     1
+    ]
+   },
+   "unlock_evidence": {
+    "battery": false,
+    "stress": false,
+    "any": true
+   }
+  },
+  "flat_negative_control": {
+   "mode": "flat",
+   "family": "primitives",
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "budget": {
+    "pop": 8,
+    "epochs": 4,
+    "horizon": 80
+   },
+   "offsets": [
+    0,
+    1,
+    2
+   ],
+   "per_offset": [
+    {
+     "offset": 0,
+     "control": {
+      "battery": -27.429,
+      "stress_pre": -70.0,
+      "canon": 89.267
+     },
+     "ablated": {
+      "battery": -27.762,
+      "stress_pre": -41.0,
+      "canon": 87.6
+     },
+     "delta_battery": 0.333,
+     "delta_stress_pre": -29.0,
+     "delta_canon": 1.667,
+     "curves_equal": false,
+     "mask_calls": 53680
+    },
+    {
+     "offset": 1,
+     "control": {
+      "battery": -25.0,
+      "stress_pre": -72.667,
+      "canon": 89.333
+     },
+     "ablated": {
+      "battery": -21.571,
+      "stress_pre": -48.667,
+      "canon": 89.533
+     },
+     "delta_battery": -3.429,
+     "delta_stress_pre": -24.0,
+     "delta_canon": -0.2,
+     "curves_equal": false,
+     "mask_calls": 53680
+    },
+    {
+     "offset": 2,
+     "control": {
+      "battery": -32.667,
+      "stress_pre": -82.333,
+      "canon": 89.933
+     },
+     "ablated": {
+      "battery": -25.952,
+      "stress_pre": -44.667,
+      "canon": 90.0
+     },
+     "delta_battery": -6.714,
+     "delta_stress_pre": -37.667,
+     "delta_canon": -0.067,
+     "curves_equal": false,
+     "mask_calls": 53680
+    }
+   ],
+   "deltas": {
+    "battery": [
+     0.333,
+     -3.429,
+     -6.714
+    ],
+    "stress_pre": [
+     -29.0,
+     -24.0,
+     -37.667
+    ]
+   },
+   "signs": {
+    "battery": [
+     1,
+     -1,
+     -1
+    ],
+    "stress_pre": [
+     -1,
+     -1,
+     -1
+    ]
+   },
+   "unlock_evidence": {
+    "battery": false,
+    "stress": true,
+    "any": true
+   }
+  }
+ },
+ "elapsed_seconds": 327.1
+}

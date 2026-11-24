@@ -1,0 +1,104 @@
+{
+ "methods": [
+  {
+   "method": "EDF-baseline",
+   "episodes": 0,
+   "runs": 0,
+   "battery_reward": -80.38095238095238,
+   "battery_missed": NaN,
+   "stress_reward": -152.66666666666666,
+   "stress_missed": 22.666666666666668,
+   "final_train_reward": NaN,
+   "canon_mean": NaN,
+   "wall_s": NaN
+  },
+  {
+   "method": "CEM-MLP-F7",
+   "episodes": 782,
+   "runs": 782,
+   "battery_reward": -114.28571428571429,
+   "battery_missed": 23.714285714285715,
+   "stress_reward": -143.0,
+   "stress_missed": 23.666666666666668,
+   "final_train_reward": 343.0,
+   "canon_mean": 99.93333333333334,
+   "wall_s": 35.887372099998174
+  },
+  {
+   "method": "CEM-MLP-F12",
+   "episodes": 782,
+   "runs": 782,
+   "battery_reward": -98.71428571428571,
+   "battery_missed": 22.380952380952383,
+   "stress_reward": -126.0,
+   "stress_missed": 23.0,
+   "final_train_reward": 314.0,
+   "canon_mean": 101.13333333333333,
+   "wall_s": 82.62145589999272
+  },
+  {
+   "method": "REINFORCE-F7",
+   "episodes": 700,
+   "runs": 819,
+   "battery_reward": -106.04761904761904,
+   "battery_missed": 23.9047619047619,
+   "stress_reward": -128.33333333333334,
+   "stress_missed": 23.666666666666668,
+   "final_train_reward": 263.0,
+   "canon_mean": 103.93333333333332,
+   "wall_s": 41.319191399990814
+  },
+  {
+   "method": "REINFORCE-F12",
+   "episodes": 800,
+   "runs": 936,
+   "battery_reward": -112.14285714285714,
+   "battery_missed": 24.095238095238095,
+   "stress_reward": -145.66666666666666,
+   "stress_missed": 25.333333333333332,
+   "final_train_reward": 65.0,
+   "canon_mean": 102.0,
+   "wall_s": 91.45872830000008
+  },
+  {
+   "method": "REINFORCE-temporal16-F12",
+   "episodes": 400,
+   "runs": 468,
+   "battery_reward": -95.80952380952382,
+   "battery_missed": 23.190476190476186,
+   "stress_reward": -121.33333333333333,
+   "stress_missed": 22.333333333333332,
+   "final_train_reward": 117.0,
+   "canon_mean": 100.93333333333334,
+   "wall_s": 65.18094960000599
+  },
+  {
+   "method": "PPO-temporal16-F12",
+   "episodes": 450,
+   "runs": 518,
+   "battery_reward": -89.47619047619048,
+   "battery_missed": 21.142857142857142,
+   "stress_reward": -158.33333333333334,
+   "stress_missed": 23.0,
+   "final_train_reward": 178.0,
+   "canon_mean": 106.0,
+   "wall_s": 97.73773019999499
+  },
+  {
+   "method": "PPO-lite-F12",
+   "episodes": 450,
+   "runs": 518,
+   "battery_reward": -74.66666666666666,
+   "battery_missed": 20.714285714285715,
+   "stress_reward": -94.33333333333333,
+   "stress_missed": 21.0,
+   "final_train_reward": 438.0,
+   "canon_mean": 105.86666666666667,
+   "wall_s": 68.3534247999778
+  }
+ ],
+ "meta": {
+  "horizon": 100,
+  "gamma": 0.99
+ }
+}
